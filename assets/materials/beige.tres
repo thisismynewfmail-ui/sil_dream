@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_ps3j4"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_env.jpg" id="2_2eunq"]
+[ext_resource type="Texture2D" path="res://assets/textures/polish.jpg" id="3_wbmj7"]
+
+[resource]
+resource_name = "beige"
+render_priority = 0
+shader = ExtResource("1_ps3j4")
+shader_parameter/albedo = Color(0.8392157, 0.8039216, 0.7058824, 1)
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.46
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = null
+shader_parameter/uv_mode = null
+shader_parameter/polish_tex = ExtResource("3_wbmj7")
+shader_parameter/wear = 0.5
+shader_parameter/env_tex = ExtResource("2_2eunq")
+shader_parameter/env_strength = 0.12
+shader_parameter/clearcoat_amount = 0.6
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

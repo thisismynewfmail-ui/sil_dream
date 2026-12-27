@@ -16,5 +16,6 @@ shader_parameter/marble_scale = null
 shader_parameter/refl_on = null
 shader_parameter/refl_f0 = null
 shader_parameter/glow = null
+shader_parameter/presence = null
 shader_parameter/rim_color = null
 shader_parameter/fade_radius = null

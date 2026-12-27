@@ -24,7 +24,7 @@ void fragment() {
 	vec3 r = texture(refl_tex, vec2(SCREEN_UV.x, 1.0 - SCREEN_UV.y) + c.bevel * 0.0022).rgb * refl_on;
 	vec3 base = mix(vec3(0.42), c.albedo, sd_textures);
 	// a shadow is lit only by what little is left, plus a breath of its own so you can trust it
-	EMISSION = base * (sd_ambient.rgb * 1.15 + vec3(0.030, 0.024, 0.052) * glow) + r * f;
+	EMISSION = base * (sd_ambient.rgb * 1.15 + vec3(0.150, 0.130, 0.205) * glow) + r * f;
 	ALBEDO = vec3(0.0);
 	ALPHA = FRONT_FACING ? 1.0 : 0.85;
 	ALPHA *= 1.0 - smoothstep(fade_radius * 0.8, fade_radius, length(wp.xz - CAMERA_POSITION_WORLD.xz));

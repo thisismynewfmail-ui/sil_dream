@@ -1,7 +1,7 @@
 shader_type sky;
 // Vacuum. Resolution-independent stars, plus the faintest dust so black is never dead.
-uniform float star_density : hint_range(0.0, 1.0) = 0.20;
-uniform float star_gain = 0.62;
+uniform float star_density : hint_range(0.0, 1.0) = 0.13;
+uniform float star_gain = 0.55;
 uniform vec3 dust_color : source_color = vec3(0.10, 0.09, 0.20);
 uniform vec3 radiance_top : source_color = vec3(0.03, 0.035, 0.06);
 uniform vec3 radiance_bottom : source_color = vec3(0.07, 0.10, 0.18);
@@ -44,6 +44,20 @@ void sky() {
 		c += stars(d, 42.0, star_density * 0.55, star_gain, px);
 		c += stars(d, 95.0, star_density * 0.50, star_gain * 0.42, px * 0.85);
 		c += stars(d, 170.0, star_density * 0.40, star_gain * 0.20, px * 0.8);
+		if (LIGHT0_ENABLED) {              // a small, hard, white sun with the flare every render of that year had
+			float a = acos(clamp(dot(d, LIGHT0_DIRECTION), -1.0, 1.0));
+			vec3 sc = LIGHT0_COLOR;
+			float disc = 1.0 - smoothstep(0.0135, 0.0150, a);
+			c = mix(c, sc * 9.0, disc);
+			c += sc * (0.55 * exp(-a * 46.0) + 0.050 * exp(-a * 9.0));
+			vec3 up = normalize(cross(LIGHT0_DIRECTION, vec3(0.0, 1.0, 0.0))), side = cross(LIGHT0_DIRECTION, up);
+			vec2 q = vec2(dot(d, up), dot(d, side));
+			float ang = atan(q.y, q.x);
+			float rays = pow(abs(cos(ang * 4.0 + 0.3)), 90.0) + 0.55 * pow(abs(cos(ang * 6.0 + 1.1)), 140.0);
+			c += sc * rays * exp(-a * 15.0) * 0.32 * step(0.0, dot(d, LIGHT0_DIRECTION));
+			float ring = smoothstep(0.006, 0.0, abs(a - 0.21)) * 0.030;
+			c += vec3(0.75, 0.35, 0.95) * ring;
+		}
 		COLOR = c;
 	}
 }

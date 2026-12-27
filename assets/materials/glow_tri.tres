@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_emdtj"]
+
+[resource]
+resource_name = "glow_tri"
+render_priority = 0
+shader = ExtResource("1_emdtj")
+shader_parameter/albedo = Color(0.078431375, 0.3529412, 0.29803923, 1)
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.3
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = null
+shader_parameter/uv_mode = null
+shader_parameter/wear = null
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = Color(0.27450982, 1, 0.8039216, 1)
+shader_parameter/emission_energy = 0.55
+shader_parameter/rim = null

@@ -27,12 +27,13 @@ global uniform sampler3D sd_probe_px;
 global uniform sampler3D sd_probe_nx;
 global uniform vec3 sd_probe_min;
 global uniform vec3 sd_probe_inv;
-instance uniform int lm_layer = -1;               // >=0 reads the baked radiosity
-instance uniform float use_probes = 0.0;          // moving things read the light grid instead
-instance uniform float reveal = 1.0;              // 0 not rendered .. 1 finished
-instance uniform vec2 reveal_y = vec2(0.0, 1.0);  // object-space height range
-instance uniform vec4 tint : source_color = vec4(1.0);
-instance uniform float glow = 1.0;
+instance uniform int lm_layer : instance_index(6) = -1;               // >=0 reads the baked radiosity
+instance uniform float use_probes : instance_index(5) = 0.0;          // moving things read the light grid instead
+instance uniform float reveal : instance_index(0) = 1.0;              // 0 not rendered .. 1 finished
+instance uniform vec2 reveal_y : instance_index(1) = vec2(0.0, 1.0);  // object-space height range
+instance uniform vec4 tint : source_color, instance_index(2) = vec4(1.0);
+instance uniform float glow : instance_index(3) = 1.0;
+instance uniform float viewmodel : instance_index(4) = 0.0;
 varying vec3 op;
 varying vec3 on;
 varying vec3 wp;
@@ -43,13 +44,14 @@ void vertex() {
 	on = NORMAL;
 	wp = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xyz;
 	wn = normalize(MODEL_NORMAL_MATRIX * NORMAL);
+	POSITION = sd_viewmodel(PROJECTION_MATRIX * MODELVIEW_MATRIX * vec4(VERTEX, 1.0), PROJECTION_MATRIX, viewmodel);
 }
 
 void fragment() {
 	if (sd_mirror_clip(CAMERA_VISIBLE_LAYERS, wp)) discard;
 	vec3 gn = normalize(cross(dFdy(VERTEX), dFdx(VERTEX)));
 	if (dot(gn, VIEW) < 0.0) gn = -gn;
-	vec3 n = FRONT_FACING ? normalize(NORMAL) : -normalize(NORMAL);
+	vec3 n = normalize(NORMAL);
 	n = normalize(mix(gn, n, sd_smooth));
 	vec2 uv = UV;
 	if (uv_mode == 1) uv = sd_box_uv(wp, wn);

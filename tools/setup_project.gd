@@ -102,6 +102,10 @@ func _initialize() -> void:
 	g.call("sd_probe_nx", "sampler3D", "")
 	g.call("sd_ambient", "color", Color(0.05, 0.055, 0.075))
 
+	for a: Array in [["Settings", "core/settings"], ["Audio", "core/audio_director"], ["Clock", "core/dream_clock"], ["Curtain", "core/curtain"], ["Game", "core/game"], ["Fx", "core/fx"], ["Hud", "ui/hud"]]:
+		ProjectSettings.set_setting("autoload/" + a[0], "*res://scripts/%s.gd" % a[1])
+	_buses()
+
 	ProjectSettings.set_setting("importer_defaults/scene", {
 		"import_script/path": "res://tools/post_import.gd",
 		"meshes/generate_lods": true,
@@ -117,3 +121,30 @@ func _initialize() -> void:
 	})
 	print("save: ", ProjectSettings.save())
 	quit()
+
+
+func _buses() -> void:
+	while AudioServer.bus_count > 1:
+		AudioServer.remove_bus(1)
+	for n: String in ["Music", "SFX", "Ambience", "Voice", "UI"]:
+		AudioServer.add_bus()
+		AudioServer.set_bus_name(AudioServer.bus_count - 1, n)
+		AudioServer.set_bus_send(AudioServer.bus_count - 1, "Master")
+	var r := AudioEffectReverb.new()
+	r.room_size = 0.62
+	r.damping = 0.45
+	r.wet = 0.14
+	r.dry = 1.0
+	r.hipass = 0.12
+	AudioServer.add_bus_effect(AudioServer.get_bus_index("SFX"), r)
+	var v := AudioEffectReverb.new()
+	v.room_size = 0.45
+	v.wet = 0.09
+	v.dry = 1.0
+	AudioServer.add_bus_effect(AudioServer.get_bus_index("Voice"), v)
+	var l := AudioEffectLimiter.new()
+	l.ceiling_db = -0.8
+	l.threshold_db = -4.0
+	AudioServer.add_bus_effect(0, l)
+	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path("res://assets/audio"))
+	ResourceSaver.save(AudioServer.generate_bus_layout(), "res://assets/audio/bus_layout.tres")

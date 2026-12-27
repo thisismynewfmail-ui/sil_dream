@@ -52,7 +52,8 @@ for nm, a0, a1, sd in (("arch_piece_a", 0, 46, 6), ("arch_piece_b", 46, 96, 7), 
     arch(nm, a0, a1, 16)
 
 # --- a tile that got away: one solid cube of floor
-box("floor_cube", 1, 1, .5, "checker_cube", .008, 1, base=False)
+box("floor_cube_grey", 1, 1, .5, "block_grey", .008, 1, base=False)
+box("floor_cube_rust", 1, 1, .5, "block_rust", .008, 1, base=False)
 
 # --- pillar the original camera was standing on
 P = [(0, 0), (.92, 0), (.95, .03), (.96, .09), (.94, .15), (.86, .20), (.84, .23), (.87, .26), (.88, .31), (.85, .35), (.80, .38)]

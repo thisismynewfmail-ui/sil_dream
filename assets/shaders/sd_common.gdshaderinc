@@ -31,3 +31,11 @@ vec2 sd_box_uv(vec3 p, vec3 n) {
 	if (a.x >= a.z) return vec2(-p.z * sign(n.x), -p.y);
 	return vec2(p.x * sign(n.z), -p.y);
 }
+
+// Tools are drawn with their own 54 degree lens and squeezed against the near plane.
+vec4 sd_viewmodel(vec4 clip, mat4 proj, float on) {
+	if (on < 0.5) return clip;
+	clip.xy *= (1.0 / tan(radians(27.0))) / abs(proj[1][1]);
+	clip.z = clip.w * 0.93 + clip.z * 0.07;
+	return clip;
+}

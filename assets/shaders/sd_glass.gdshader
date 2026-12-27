@@ -6,9 +6,13 @@ uniform sampler2D env_tex : source_color, filter_linear_mipmap, repeat_enable;
 uniform float env_strength = 1.0;
 uniform float edge = 0.55;
 uniform float roughness = 0.04;
-instance uniform float reveal = 1.0;
+instance uniform float reveal : instance_index(0) = 1.0;
+instance uniform vec2 reveal_y : instance_index(1) = vec2(0.0, 1.0);
+instance uniform float viewmodel : instance_index(4) = 0.0;
+instance uniform float use_probes : instance_index(5) = 0.0;
+void vertex() { POSITION = sd_viewmodel(PROJECTION_MATRIX * MODELVIEW_MATRIX * vec4(VERTEX, 1.0), PROJECTION_MATRIX, viewmodel); }
 void fragment() {
-	vec3 n = FRONT_FACING ? normalize(NORMAL) : -normalize(NORMAL);
+	vec3 n = normalize(NORMAL);   // the engine has already turned back faces round
 	NORMAL = n;
 	float nv = clamp(dot(n, VIEW), 0.0, 1.0);
 	float f = 0.04 + 0.96 * pow(1.0 - nv, 4.0);

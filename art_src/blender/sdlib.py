@@ -104,6 +104,12 @@ def boolean(o, cutter, op="DIFFERENCE", delete=True, solver="EXACT"):
 
 def join(objs, name=None):
     objs = [o for o in objs if o]
+    for o in objs:                       # one UV layer, one name, or joining scrambles them
+        uv = o.data.uv_layers
+        while len(uv) > 1:
+            uv.remove(uv[-1])
+        if len(uv):
+            uv[0].name = "UVMap"
     for x in bpy.context.selected_objects:
         x.select_set(False)
     for o in objs:

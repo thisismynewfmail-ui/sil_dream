@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_glass.gdshader" id="1_5ykco"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_env.jpg" id="2_157xd"]
+
+[resource]
+resource_name = "glass_lens"
+render_priority = 0
+shader = ExtResource("1_5ykco")
+shader_parameter/tint_color = Color(0.4, 0.8, 1, 0.3)
+shader_parameter/env_tex = ExtResource("2_157xd")
+shader_parameter/env_strength = 1.6
+shader_parameter/edge = null
+shader_parameter/roughness = null

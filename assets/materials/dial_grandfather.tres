@@ -8,7 +8,7 @@
 resource_name = "dial_grandfather"
 render_priority = 0
 shader = ExtResource("1_u6mk2")
-shader_parameter/albedo = null
+shader_parameter/albedo = Color(0.6, 0.6, 0.6, 1)
 shader_parameter/albedo_tex = ExtResource("2_cxi4m")
 shader_parameter/normal_strength = null
 shader_parameter/roughness = 0.18

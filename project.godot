@@ -24,6 +24,16 @@ config/icon="res://assets/ui/icon.png"
 buses/default_bus_layout="res://assets/audio/bus_layout.tres"
 general/3d_panning_strength=0.7
 
+[autoload]
+
+Settings="*res://scripts/core/settings.gd"
+Audio="*res://scripts/core/audio_director.gd"
+Clock="*res://scripts/core/dream_clock.gd"
+Curtain="*res://scripts/core/curtain.gd"
+Game="*res://scripts/core/game.gd"
+Fx="*res://scripts/core/fx.gd"
+Hud="*res://scripts/ui/hud.gd"
+
 [display]
 
 window/size/viewport_width=1600

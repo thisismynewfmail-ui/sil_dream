@@ -59,6 +59,7 @@ static func make_mesh(list: Array[Vector2i], t: float) -> ArrayMesh:
 
 
 func _ready() -> void:
+	add_to_group("slabs")
 	rebuild()
 
 
