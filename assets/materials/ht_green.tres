@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_g7fun"]
+
+[resource]
+resource_name = "ht_green"
+render_priority = 0
+shader = ExtResource("1_g7fun")
+shader_parameter/albedo = Color(0.17254902, 0.627451, 0.20392157, 1)
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.85
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.3
+shader_parameter/uv_scale = null
+shader_parameter/uv_mode = 1
+shader_parameter/wear = null
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

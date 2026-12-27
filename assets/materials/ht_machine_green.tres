@@ -1,0 +1,27 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_f6m4q"]
+[ext_resource type="Texture2D" path="res://assets/textures/concrete.jpg" id="2_acnv3"]
+[ext_resource type="Texture2D" path="res://assets/textures/concrete_n.jpg" id="3_pe8ji"]
+[ext_resource type="Texture2D" path="res://assets/textures/polish.jpg" id="4_n3mfe"]
+
+[resource]
+resource_name = "ht_machine_green"
+render_priority = 0
+shader = ExtResource("1_f6m4q")
+shader_parameter/albedo = Color(0.45490196, 0.59607846, 0.5254902, 1)
+shader_parameter/albedo_tex = ExtResource("2_acnv3")
+shader_parameter/normal_tex = ExtResource("3_pe8ji")
+shader_parameter/normal_strength = 0.6
+shader_parameter/roughness = 0.55
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = Vector2(0.38, 0.38)
+shader_parameter/uv_mode = 1
+shader_parameter/polish_tex = ExtResource("4_n3mfe")
+shader_parameter/wear = 0.4
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

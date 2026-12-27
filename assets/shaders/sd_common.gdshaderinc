@@ -5,10 +5,15 @@ global uniform float sd_smooth;      // 1 smooth shading, 0 faceted
 global uniform float sd_radiosity;   // 1 baked bounce light, 0 flat ambient
 global uniform vec3 sd_sun_dir;      // direction light travels
 global uniform vec4 sd_ambient : source_color;
-global uniform vec4 sd_mirror_plane; // xyz normal, w distance: mirror cameras drop whatever is behind the glass
+// xyz normal, w distance: mirror cameras drop whatever is behind the glass. Three can be live at once.
+global uniform vec4 sd_mirror_plane;
+global uniform vec4 sd_mirror_plane_b;
+global uniform vec4 sd_mirror_plane_c;
 
 bool sd_mirror_clip(uint camera_layers, vec3 world) {
-	return (camera_layers & 524288u) != 0u && dot(sd_mirror_plane.xyz, world) < sd_mirror_plane.w - 0.003;
+	if ((camera_layers & 917504u) == 0u) return false;
+	vec4 p = (camera_layers & 524288u) != 0u ? sd_mirror_plane : ((camera_layers & 262144u) != 0u ? sd_mirror_plane_b : sd_mirror_plane_c);
+	return dot(p.xyz, world) < p.w - 0.003;
 }
 
 float sd_hash1(vec2 p) { p = fract(p * vec2(443.897, 441.423)); p += dot(p, p.yx + 19.19); return fract((p.x + p.y) * p.x); }

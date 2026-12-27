@@ -105,7 +105,9 @@ for n in names:
     if n.endswith("_r"):
         d = np.where(Vv[:, 0] > 0, d + 1, d)
     if n.startswith(("arm", "fore", "hand")):            # arms do not pull on the ribs or hips
-        d = np.where(np.abs(Vv[:, 0]) < .148, d + .12, d)
+        d = np.where(np.abs(Vv[:, 0]) < np.where(Vv[:, 2] < 1.02, .214, .148), d + .30, d)
+    elif not n.startswith(("chest", "neck", "head")):   # and hips do not pull on the hands
+        d = np.where((np.abs(Vv[:, 0]) > .214) & (Vv[:, 2] > .70), d + .30, d)
     W.append(1 / d ** 4)
 W = np.array(W).T
 W /= W.sum(1, keepdims=True)

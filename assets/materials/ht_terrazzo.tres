@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_1d8ky"]
+[ext_resource type="Texture2D" path="res://assets/textures/terrazzo.jpg" id="2_he586"]
+[ext_resource type="Texture2D" path="res://assets/textures/polish.jpg" id="3_4tu4o"]
+
+[resource]
+resource_name = "ht_terrazzo"
+render_priority = 0
+shader = ExtResource("1_1d8ky")
+shader_parameter/albedo = null
+shader_parameter/albedo_tex = ExtResource("2_he586")
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.16
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = Vector2(0.42, 0.42)
+shader_parameter/uv_mode = 1
+shader_parameter/polish_tex = ExtResource("3_4tu4o")
+shader_parameter/wear = 0.35
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

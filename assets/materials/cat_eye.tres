@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_q1ucu"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_env.jpg" id="2_xlj4u"]
+
+[resource]
+resource_name = "cat_eye"
+render_priority = 0
+shader = ExtResource("1_q1ucu")
+shader_parameter/albedo = Color(0.078431375, 0.13333334, 0.101960786, 1)
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.05
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = null
+shader_parameter/uv_mode = null
+shader_parameter/wear = null
+shader_parameter/env_tex = ExtResource("2_xlj4u")
+shader_parameter/env_strength = 0.6
+shader_parameter/clearcoat_amount = 1.0
+shader_parameter/emission = Color(0.47058824, 1, 0.6666667, 1)
+shader_parameter/emission_energy = 0.25
+shader_parameter/rim = null

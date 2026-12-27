@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_wdy51"]
+
+[resource]
+resource_name = "ht_neon_amber"
+render_priority = 0
+shader = ExtResource("1_wdy51")
+shader_parameter/albedo = Color(1, 0.78431374, 0.43137255, 1)
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.5
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = null
+shader_parameter/uv_mode = null
+shader_parameter/wear = null
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = Color(1, 0.6666667, 0.27450982, 1)
+shader_parameter/emission_energy = 3.0
+shader_parameter/rim = null

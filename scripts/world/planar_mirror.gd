@@ -5,7 +5,8 @@ extends Node3D
 ## Things on the ReflectionOnly layer exist here and nowhere else.
 
 const LAYER_REFLECTION_ONLY := 1 << 3
-const LAYER_MIRROR_PASS := 1 << 19
+const LAYER_MIRROR_PASS := [1 << 19, 1 << 18, 1 << 17]
+const PLANES := ["sd_mirror_plane", "sd_mirror_plane_b", "sd_mirror_plane_c"]
 
 ## Share of the main view's resolution.
 @export_range(0.1, 1.0) var resolution_scale := 0.6
@@ -18,6 +19,8 @@ const LAYER_MIRROR_PASS := 1 << 19
 ## World layers a mirror can see.
 @export_flags_3d_render var visible_layers := 0b100011
 @export var enabled := true
+## Up to three mirrors can be live in one view; give each its own slot.
+@export_range(0, 2) var slot := 0
 
 var viewport: SubViewport
 var eye: Camera3D
@@ -39,7 +42,7 @@ func _ready() -> void:
 	add_child(viewport)
 	eye = Camera3D.new()
 	eye.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
-	eye.cull_mask = visible_layers | LAYER_REFLECTION_ONLY | LAYER_MIRROR_PASS
+	eye.cull_mask = visible_layers | LAYER_REFLECTION_ONLY | LAYER_MIRROR_PASS[slot]
 	viewport.add_child(eye)
 	get_viewport().size_changed.connect(_resize)
 	_resize()
@@ -97,7 +100,7 @@ func _process(_dt: float) -> void:
 	eye.near = cam.near
 	eye.far = cam.far
 	eye.keep_aspect = cam.keep_aspect
-	RenderingServer.global_shader_parameter_set("sd_mirror_plane", Vector4(plane_n.x, plane_n.y, plane_n.z, plane_n.dot(global_position)))
+	RenderingServer.global_shader_parameter_set(PLANES[slot], Vector4(plane_n.x, plane_n.y, plane_n.z, plane_n.dot(global_position)))
 
 
 func _flip(v: Vector3, n: Vector3) -> Vector3:

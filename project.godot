@@ -936,3 +936,11 @@ sd_probe_nx={
 "type": "sampler3D",
 "value": ""
 }
+sd_mirror_plane_b={
+"type": "vec4",
+"value": Vector4(0, 1, 0, -1000000)
+}
+sd_mirror_plane_c={
+"type": "vec4",
+"value": Vector4(0, 1, 0, -1000000)
+}

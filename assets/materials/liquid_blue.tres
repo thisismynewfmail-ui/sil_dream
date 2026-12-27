@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_liquid.gdshader" id="1_pgrgr"]
+
+[resource]
+resource_name = "liquid_blue"
+render_priority = 0
+shader = ExtResource("1_pgrgr")
+shader_parameter/color = Color(0.16, 0.36, 0.95, 1)

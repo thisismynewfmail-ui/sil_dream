@@ -1,12 +1,14 @@
 [gd_resource type="ShaderMaterial" format=3]
 
-[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_hxvnf"]
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_hto6n"]
+[ext_resource type="Texture2D" path="res://assets/textures/label_antialias.jpg" id="2_ogdc6"]
 
 [resource]
 resource_name = "label_antialias"
 render_priority = 0
-shader = ExtResource("1_hxvnf")
-shader_parameter/albedo = Color(0.47058824, 0.78431374, 0.76862746, 1)
+shader = ExtResource("1_hto6n")
+shader_parameter/albedo = null
+shader_parameter/albedo_tex = ExtResource("2_ogdc6")
 shader_parameter/normal_strength = null
 shader_parameter/roughness = 0.7
 shader_parameter/metallic = 0.0

@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_ungn3"]
+[ext_resource type="Texture2D" path="res://assets/textures/polish.jpg" id="2_po1kf"]
+
+[resource]
+resource_name = "ht_duct"
+render_priority = 0
+shader = ExtResource("1_ungn3")
+shader_parameter/albedo = Color(0.54901963, 0.57254905, 0.5882353, 1)
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.44
+shader_parameter/metallic = 0.6
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = null
+shader_parameter/uv_mode = 1
+shader_parameter/polish_tex = ExtResource("2_po1kf")
+shader_parameter/wear = 0.8
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

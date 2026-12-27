@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_wi0rv"]
+[ext_resource type="Texture2D" path="res://assets/textures/marble_grey.jpg" id="2_vmyfy"]
+[ext_resource type="Texture2D" path="res://assets/textures/polish.jpg" id="3_kn27p"]
+
+[resource]
+resource_name = "marble_bar"
+render_priority = 0
+shader = ExtResource("1_wi0rv")
+shader_parameter/albedo = Color(1, 0.972549, 0.9411765, 1)
+shader_parameter/albedo_tex = ExtResource("2_vmyfy")
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.1
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = Vector2(0.42, 0.42)
+shader_parameter/uv_mode = 1
+shader_parameter/polish_tex = ExtResource("3_kn27p")
+shader_parameter/wear = 0.3
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

@@ -111,7 +111,9 @@ void fragment() {
 		IRRADIANCE = vec4(mix(vec3(0.34), lm, sd_radiosity), 1.0);
 	} else if (use_probes > 0.5) {
 		// HL2's ambient cube, stored as two volumes: +axes and -axes, one light value per axis plus shared colour
-		vec3 g = clamp((wp + normalize(wn) * 0.15 - sd_probe_min) * sd_probe_inv, 0.004, 0.996);
+		vec3 hs = 0.5 / vec3(textureSize(sd_probe_px, 0));
+		hs.z *= 3.0;
+		vec3 g = clamp((wp + normalize(wn) * 0.15 - sd_probe_min) * sd_probe_inv, hs, 1.0 - hs);
 		vec3 wnn = normalize((INV_VIEW_MATRIX * vec4(n, 0.0)).xyz);
 		vec3 w2 = wnn * wnn;
 		float third = 1.0 / 3.0;

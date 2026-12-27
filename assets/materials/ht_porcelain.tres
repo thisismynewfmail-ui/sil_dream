@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_07566"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_env.jpg" id="2_q3uid"]
+
+[resource]
+resource_name = "ht_porcelain"
+render_priority = 0
+shader = ExtResource("1_07566")
+shader_parameter/albedo = Color(0.95686275, 0.95686275, 0.9411765, 1)
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.08
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = null
+shader_parameter/uv_mode = 1
+shader_parameter/wear = null
+shader_parameter/env_tex = ExtResource("2_q3uid")
+shader_parameter/env_strength = 0.12
+shader_parameter/clearcoat_amount = 1.0
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

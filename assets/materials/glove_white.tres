@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_kgqwn"]
+
+[resource]
+resource_name = "glove_white"
+render_priority = 0
+shader = ExtResource("1_kgqwn")
+shader_parameter/albedo = Color(0.98039216, 0.972549, 0.95686275, 1)
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.6
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = null
+shader_parameter/uv_mode = null
+shader_parameter/wear = null
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = 0.25

@@ -46,6 +46,13 @@ func _input(e: InputEvent) -> void:
 		elif not is_open() and Game.player and not Hud.talking() and not Game.player.dead:
 			journal()
 			get_viewport().set_input_as_handled()
+	elif _open == "keypad" and e is InputEventKey and e.pressed and not e.echo:
+		var n: int = e.physical_keycode - KEY_0
+		if n < 0 or n > 9:
+			n = e.physical_keycode - KEY_KP_0
+		if n >= 0 and n <= 9:
+			_digit(str(n))
+			get_viewport().set_input_as_handled()
 	elif _open == "page" and (e.is_action_pressed("use") or e.is_action_pressed("fire")):
 		if e.is_action_pressed("use"):
 			shut()
@@ -245,3 +252,94 @@ func page(id: String) -> void:
 	p.add_child(t)
 	p.rotation_degrees = randf_range(-1.6, 1.6) if kind != "screen" else 0.0
 	_begin("page", p)
+
+
+## Digits on a plate. The keyboard works too.
+func keypad(title: String, code: String, ok: Callable) -> void:
+	Audio.play("ui_open", -10.0, 1.0, &"UI")
+	var w := W95.window(title, Vector2(270, 0))
+	var v: VBoxContainer = w[1]
+	var out := Label.new()
+	out.add_theme_font_override("font", W95.font("VT323"))
+	out.add_theme_font_size_override("font_size", 46)
+	out.add_theme_color_override("font_color", Color8(60, 255, 130))
+	out.add_theme_stylebox_override("normal", _dark())
+	out.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	out.text = "_".repeat(code.length())
+	v.add_child(out)
+	var g := GridContainer.new()
+	g.columns = 3
+	g.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+	v.add_child(g)
+	_pad = {"code": code, "in": "", "out": out, "ok": ok}
+	for k: String in ["1", "2", "3", "4", "5", "6", "7", "8", "9", "C", "0", "×"]:
+		var b := W95.button(k, func() -> void: _digit(k))
+		b.custom_minimum_size = Vector2(74, 58)
+		b.alignment = HORIZONTAL_ALIGNMENT_CENTER
+		g.add_child(b)
+	_begin("keypad", w[0])
+
+
+var _pad := {}
+
+
+func _dark() -> StyleBoxFlat:
+	var s := StyleBoxFlat.new()
+	s.bg_color = Color8(6, 26, 14)
+	s.set_content_margin_all(6)
+	return s
+
+
+func _digit(k: String) -> void:
+	if _pad.is_empty():
+		return
+	if k == "×":
+		shut()
+		return
+	if k == "C":
+		_pad.in = ""
+	else:
+		_pad.in += k
+	Audio.play("key_beep", -10.0, 1.0 + 0.04 * k.to_int(), &"UI")
+	(_pad.out as Label).text = _pad.in + "_".repeat(maxi(0, _pad.code.length() - _pad.in.length()))
+	if _pad.in.length() >= _pad.code.length():
+		if _pad.in == _pad.code:
+			var f: Callable = _pad.ok
+			_pad = {}
+			Audio.play("key_ok", -4.0, 1.0, &"UI")
+			shut()
+			f.call()
+		else:
+			Audio.play("key_bad", -4.0, 1.0, &"UI")
+			_pad.in = ""
+			(_pad.out as Label).text = "NO"
+
+
+func shop(title: String, entries: Array, sound := "vend") -> void:
+	Audio.play("ui_open", -10.0, 1.0, &"UI")
+	var w := W95.window(title, Vector2(560, 0))
+	var v: VBoxContainer = w[1]
+	var have := Label.new()
+	have.text = "Samples: %d" % Game.stats.samples
+	v.add_child(have)
+	for e: Dictionary in entries:
+		var max_ed: bool = e.cost < 0
+		var b := W95.button("%s%s" % [e.name, "    —    %d samples" % e.cost if not max_ed else "    —    complete"], func() -> void:
+			if Game.stats.samples < e.cost:
+				Audio.play("key_bad", -6.0, 1.0, &"UI")
+				return
+			Game.stats.samples -= e.cost
+			(e.buy as Callable).call()
+			Game.stats_changed.emit()
+			Audio.play(sound, -3.0, 1.0, &"UI")
+			shut())
+		b.disabled = max_ed or Game.stats.samples < e.cost or not (e.can as Callable).call()
+		v.add_child(b)
+		if e.has("note"):
+			var l := Label.new()
+			l.text = e.note
+			l.add_theme_font_override("font", W95.font("PlexSans-Italic"))
+			l.add_theme_color_override("font_color", Color(0.25, 0.25, 0.3))
+			v.add_child(l)
+	v.add_child(W95.button("Close", shut))
+	_begin("shop", w[0])

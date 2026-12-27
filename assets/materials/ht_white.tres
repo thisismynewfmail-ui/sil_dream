@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_2btgr"]
+[ext_resource type="Texture2D" path="res://assets/textures/plaster.jpg" id="2_d2hu4"]
+[ext_resource type="Texture2D" path="res://assets/textures/plaster_n.jpg" id="3_cc1ei"]
+
+[resource]
+resource_name = "ht_white"
+render_priority = 0
+shader = ExtResource("1_2btgr")
+shader_parameter/albedo = Color(0.95686275, 0.9411765, 0.9098039, 1)
+shader_parameter/albedo_tex = ExtResource("2_d2hu4")
+shader_parameter/normal_tex = ExtResource("3_cc1ei")
+shader_parameter/normal_strength = 0.5
+shader_parameter/roughness = 0.62
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.4
+shader_parameter/uv_scale = Vector2(0.55, 0.55)
+shader_parameter/uv_mode = 1
+shader_parameter/wear = null
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

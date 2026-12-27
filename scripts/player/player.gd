@@ -18,6 +18,7 @@ const JUMP := 5.75
 const STEP := 0.52
 const STAND_H := 1.8
 const DUCK_H := 1.0
+const CRAWL_H := 0.62
 const EYE := 1.65
 const EYE_DUCK := 0.88
 const RADIUS := 0.32
@@ -37,6 +38,7 @@ var yaw := 0.0
 var pitch := 0.0
 var lean := 0.0
 var ducked := false
+var crawling := false
 var on_shadow := false
 var dead := false
 var fidelity := 100.0
@@ -211,7 +213,7 @@ func _process(dt: float) -> void:
 
 func _place_camera(dt: float) -> void:
 	var k := 1.0 - exp(-14.0 * dt) if dt > 0.0 else 1.0
-	_eye_h = lerpf(_eye_h, EYE_DUCK if ducked else EYE, 1.0 - exp(-11.0 * dt) if dt > 0.0 else 1.0)
+	_eye_h = lerpf(_eye_h, (0.44 if crawling else EYE_DUCK) if ducked else EYE, 1.0 - exp(-11.0 * dt) if dt > 0.0 else 1.0)
 	_step_offset = lerpf(_step_offset, 0.0, k)
 	var want := 0.0
 	if not locked and not dead and Input.is_action_pressed("lean_left"):
@@ -267,6 +269,7 @@ func _physics_process(dt: float) -> void:
 		_do_mantle(dt)
 		return
 	_duck(dt)
+	_crawl()
 	var grounded := is_on_floor() or on_shadow
 	var wish := Vector3.ZERO
 	if not locked:
@@ -371,6 +374,32 @@ func _step_up(dt: float) -> void:
 		return
 	global_position.y += rise + 0.002
 	_step_offset -= rise
+
+
+## Crouched and pushing into something low, you get lower.
+func _crawl() -> void:
+	if not ducked:
+		crawling = false
+		return
+	var fwd := Vector3(velocity.x, 0, velocity.z)
+	if not crawling and fwd.length() > 0.2 or not crawling and Input.is_action_pressed("move_forward"):
+		var dir := Basis(Vector3.UP, yaw) * Vector3.FORWARD * 0.35
+		if test_move(global_transform, dir):
+			_capsule.height = CRAWL_H + 0.03
+			_shape.position.y = CRAWL_H / 2 + 0.02
+			if test_move(global_transform, dir):
+				_capsule.height = DUCK_H
+				_shape.position.y = DUCK_H / 2
+			else:
+				crawling = true
+	elif crawling:
+		_capsule.height = DUCK_H
+		_shape.position.y = DUCK_H / 2
+		if test_move(global_transform, Vector3.ZERO, null, 0.0005, true) or test_move(global_transform, Basis(Vector3.UP, yaw) * Vector3.FORWARD * 0.3):
+			_capsule.height = CRAWL_H + 0.03
+			_shape.position.y = CRAWL_H / 2 + 0.02
+		else:
+			crawling = false
 
 
 func _duck(_dt: float) -> void:
@@ -557,6 +586,8 @@ func _find_focus() -> void:
 						t = u
 		if t:
 			text = t.use_text(self)
+			if not Game.flag("has_hand") and not t.has_meta("handless"):
+				text = "That needs a hand"
 	if t != focus or text != focus_text:
 		focus = t
 		focus_text = text
@@ -578,6 +609,9 @@ func _use() -> void:
 		hands.drop()
 		return
 	if focus and focus.has_method("use"):
+		if not Game.flag("has_hand") and not focus.has_meta("handless"):
+			Audio.play("use_nothing", -10.0)
+			return
 		focus.use(self)
 	else:
 		Audio.play("use_nothing", -16.0)

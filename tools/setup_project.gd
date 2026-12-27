@@ -96,7 +96,8 @@ func _initialize() -> void:
 	g.call("sd_radiosity", "float", 1.0)
 	g.call("sd_probe_min", "vec3", Vector3.ZERO)
 	g.call("sd_probe_inv", "vec3", Vector3.ZERO)
-	g.call("sd_mirror_plane", "vec4", Vector4(0, 1, 0, -1e6))
+	for k: String in ["", "_b", "_c"]:
+		g.call("sd_mirror_plane" + k, "vec4", Vector4(0, 1, 0, -1e6))
 	g.call("sd_lightmaps", "sampler2DArray", "")
 	g.call("sd_probe_px", "sampler3D", "")
 	g.call("sd_probe_nx", "sampler3D", "")
