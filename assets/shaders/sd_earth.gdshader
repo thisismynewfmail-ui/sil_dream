@@ -27,7 +27,7 @@ void fragment() {
 	g *= 1.0 - 0.55 * smoothstep(0.1, 0.8, shade);
 	vec3 h = normalize(l + v);
 	g += vec3(1.0, 0.86, 0.66) * pow(max(dot(n, h), 0.0), 70.0) * m.g * 0.55 * (1.0 - cl);
-	vec3 c = mix(g, vec3(0.52, 0.68, 0.84), smoothstep(0.12, 0.90, cl) * 0.88) * lit;
+	vec3 c = mix(g, vec3(0.52, 0.68, 0.84), smoothstep(0.12, 0.90, cl) * 0.88) * (vec3(lit) + (1.0 - lit) * vec3(0.045, 0.072, 0.130));      // never quite black: the reference keeps its far limb
 	c += m.b * vec3(1.0, 0.66, 0.30) * (1.0 - smoothstep(-0.18, 0.06, nl)) * (1.0 - 0.8 * cl) * 0.85;
 	float limb = pow(1.0 - nv, 2.6);
 	c = mix(c, air * (0.04 + 0.60 * lit), limb * 0.60);

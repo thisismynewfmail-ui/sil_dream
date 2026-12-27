@@ -483,27 +483,27 @@ radial_segments = 48
 cap_top = false
 cap_bottom = false
 
-[node name="Hub" type="Node3D" unique_id=693526568]
+[node name="Hub" type="Node3D" unique_id=684491879]
 script = ExtResource("1_3rul2")
 
-[node name="BakedLight" type="Node" parent="." unique_id=1881382498]
+[node name="BakedLight" type="Node" parent="." unique_id=863305376]
 script = ExtResource("2_hvq24")
 lightmap = ExtResource("3_jbvaw")
 
-[node name="World" type="WorldEnvironment" parent="." unique_id=1346960350]
+[node name="World" type="WorldEnvironment" parent="." unique_id=988902378]
 environment = SubResource("Environment_jnxh4")
 
-[node name="Building" type="Node3D" parent="." unique_id=925385635]
+[node name="Building" type="Node3D" parent="." unique_id=285225917]
 script = ExtResource("5_c4d5o")
 scene = ExtResource("6_hkamm")
 
-[node name="Outside" type="MeshInstance3D" parent="." unique_id=2026166932]
+[node name="Outside" type="MeshInstance3D" parent="." unique_id=770336877]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.4, 0)
 material_override = SubResource("ShaderMaterial_q24u1")
 cast_shadow = 0
 mesh = SubResource("PlaneMesh_2omxf")
 
-[node name="ProbeAtrium" type="ReflectionProbe" parent="." unique_id=955905367]
+[node name="ProbeAtrium" type="ReflectionProbe" parent="." unique_id=20073740]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.4, 0)
 max_distance = 40.0
 size = Vector3(19.5, 11.900001, 19.5)
@@ -512,7 +512,7 @@ interior = true
 cull_mask = 17
 ambient_mode = 0
 
-[node name="ProbeReception" type="ReflectionProbe" parent="." unique_id=67903975]
+[node name="ProbeReception" type="ReflectionProbe" parent="." unique_id=286489792]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.85, -11.85)
 max_distance = 40.0
 size = Vector3(7.7, 3.8, 4.4)
@@ -521,7 +521,7 @@ interior = true
 cull_mask = 17
 ambient_mode = 0
 
-[node name="ProbeLounge" type="ReflectionProbe" parent="." unique_id=1897669775]
+[node name="ProbeLounge" type="ReflectionProbe" parent="." unique_id=1776062436]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.7, 1.65, 0)
 max_distance = 40.0
 size = Vector3(11.700001, 3.3999999, 11.1)
@@ -530,7 +530,7 @@ interior = true
 cull_mask = 17
 ambient_mode = 0
 
-[node name="ProbeCorridor" type="ReflectionProbe" parent="." unique_id=1279983452]
+[node name="ProbeCorridor" type="ReflectionProbe" parent="." unique_id=66007236]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.9, -19.5)
 max_distance = 40.0
 size = Vector3(2.6999998, 2.6999998, 20.1)
@@ -539,7 +539,7 @@ interior = true
 cull_mask = 17
 ambient_mode = 0
 
-[node name="ProbeRoom1" type="ReflectionProbe" parent="." unique_id=1848129466]
+[node name="ProbeRoom1" type="ReflectionProbe" parent="." unique_id=652665751]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.46, 5.97, -13.8)
 max_distance = 40.0
 size = Vector3(6, 2.85, 5.7)
@@ -548,7 +548,7 @@ interior = true
 cull_mask = 17
 ambient_mode = 0
 
-[node name="ProbeWashroom" type="ReflectionProbe" parent="." unique_id=1368123798]
+[node name="ProbeWashroom" type="ReflectionProbe" parent="." unique_id=2144405547]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.3, 1.35, 8.2)
 max_distance = 40.0
 size = Vector3(5.9, 2.8, 4.9)
@@ -557,7 +557,7 @@ interior = true
 cull_mask = 17
 ambient_mode = 0
 
-[node name="ProbeFarm" type="ReflectionProbe" parent="." unique_id=729344842]
+[node name="ProbeFarm" type="ReflectionProbe" parent="." unique_id=56947989]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, -3.37, -11.5)
 max_distance = 40.0
 size = Vector3(13.1, 3.35, 8.3)
@@ -566,7 +566,7 @@ interior = true
 cull_mask = 17
 ambient_mode = 0
 
-[node name="ProbeOffice" type="ReflectionProbe" parent="." unique_id=407830787]
+[node name="ProbeOffice" type="ReflectionProbe" parent="." unique_id=1248915663]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.65, 1.4, -12.75)
 max_distance = 40.0
 size = Vector3(5.4, 2.8999999, 3.8)
@@ -575,7 +575,7 @@ interior = true
 cull_mask = 17
 ambient_mode = 0
 
-[node name="ProbeVestibule" type="ReflectionProbe" parent="." unique_id=2044687139]
+[node name="ProbeVestibule" type="ReflectionProbe" parent="." unique_id=600604721]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 11.35)
 max_distance = 40.0
 size = Vector3(5.7, 3.5, 3)
@@ -584,28 +584,28 @@ interior = true
 cull_mask = 17
 ambient_mode = 0
 
-[node name="Water" type="MeshInstance3D" parent="." unique_id=588741872]
+[node name="Water" type="MeshInstance3D" parent="." unique_id=1165382344]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
 layers = 4
 material_override = SubResource("ShaderMaterial_l36vf")
 cast_shadow = 0
 mesh = SubResource("CylinderMesh_q8ibg")
 
-[node name="PoolMirror" type="Node3D" parent="." unique_id=1059610303]
+[node name="PoolMirror" type="Node3D" parent="." unique_id=1846819062]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.162, 0)
 script = ExtResource("9_alqh0")
 materials = Array[ShaderMaterial]([SubResource("ShaderMaterial_l36vf")])
 half_extents = Vector2(2.9, 2.9)
 max_distance = 26.0
 
-[node name="DeskMirrorGlass" type="MeshInstance3D" parent="." unique_id=1768542747]
+[node name="DeskMirrorGlass" type="MeshInstance3D" parent="." unique_id=247743592]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1, -13.985)
 layers = 4
 material_override = SubResource("ShaderMaterial_241fm")
 cast_shadow = 0
 mesh = SubResource("QuadMesh_ongak")
 
-[node name="DeskMirror" type="Node3D" parent="." unique_id=270309627]
+[node name="DeskMirror" type="Node3D" parent="." unique_id=189645997]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 2.1, -13.985)
 script = ExtResource("9_alqh0")
 materials = Array[ShaderMaterial]([SubResource("ShaderMaterial_241fm")])
@@ -613,14 +613,14 @@ half_extents = Vector2(2.5, 0.85)
 max_distance = 15.0
 slot = 1
 
-[node name="WashMirrorGlass" type="MeshInstance3D" parent="." unique_id=1891826518]
+[node name="WashMirrorGlass" type="MeshInstance3D" parent="." unique_id=607328267]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 14.2, 1.69, 10.585)
 layers = 4
 material_override = SubResource("ShaderMaterial_od3qg")
 cast_shadow = 0
 mesh = SubResource("QuadMesh_2g2xd")
 
-[node name="WashMirror" type="Node3D" parent="." unique_id=280343581]
+[node name="WashMirror" type="Node3D" parent="." unique_id=109496711]
 transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 14.2, 1.69, 10.585)
 script = ExtResource("9_alqh0")
 materials = Array[ShaderMaterial]([SubResource("ShaderMaterial_od3qg")])
@@ -628,600 +628,600 @@ half_extents = Vector2(2.2, 0.59)
 max_distance = 15.0
 slot = 2
 
-[node name="Use" type="Node3D" parent="." unique_id=701581567]
+[node name="Use" type="Node3D" parent="." unique_id=1066701510]
 
-[node name="Vending" type="Area3D" parent="Use" unique_id=590049691]
+[node name="Vending" type="Area3D" parent="Use" unique_id=1717295673]
 transform = Transform3D(-0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, -0.70710677, 6.15, 1.1, 6.15)
 script = ExtResource("11_wv5l2")
 prompt = "Refreshments"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Vending" unique_id=1870648874]
+[node name="Shape" type="CollisionShape3D" parent="Use/Vending" unique_id=731824490]
 shape = SubResource("BoxShape3D_pcgub")
 
-[node name="Revolving" type="Area3D" parent="Use" unique_id=114084353]
+[node name="Revolving" type="Area3D" parent="Use" unique_id=692420847]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 12.6)
 script = ExtResource("11_wv5l2")
 prompt = "Go outside"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Revolving" unique_id=1653739132]
+[node name="Shape" type="CollisionShape3D" parent="Use/Revolving" unique_id=1057907892]
 shape = SubResource("BoxShape3D_0uags")
 
-[node name="Phone" type="Area3D" parent="Use" unique_id=1321399512]
+[node name="Phone" type="Area3D" parent="Use" unique_id=83402259]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.6, 0.83, 8.15)
 script = ExtResource("11_wv5l2")
 prompt = "Pick up the receiver"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Phone" unique_id=2088972999]
+[node name="Shape" type="CollisionShape3D" parent="Use/Phone" unique_id=691443220]
 shape = SubResource("BoxShape3D_jqvf0")
 
-[node name="TakeHand" type="Area3D" parent="Use" unique_id=2141480326]
+[node name="TakeHand" type="Area3D" parent="Use" unique_id=1045256361]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 1.24, -10.82)
 script = ExtResource("11_wv5l2")
 prompt = "Take the hand"
 metadata/handless = true
 
-[node name="Shape" type="CollisionShape3D" parent="Use/TakeHand" unique_id=1155677993]
+[node name="Shape" type="CollisionShape3D" parent="Use/TakeHand" unique_id=1608687349]
 shape = SubResource("BoxShape3D_6wlo3")
 
-[node name="Bell" type="Area3D" parent="Use" unique_id=2142290662]
+[node name="Bell" type="Area3D" parent="Use" unique_id=897413531]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 1.16, -10.74)
 script = ExtResource("11_wv5l2")
 prompt = "Ring"
 metadata/handless = true
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Bell" unique_id=1409913645]
+[node name="Shape" type="CollisionShape3D" parent="Use/Bell" unique_id=1426852325]
 shape = SubResource("BoxShape3D_d4aa0")
 
-[node name="Register" type="Area3D" parent="Use" unique_id=1599173212]
+[node name="Register" type="Area3D" parent="Use" unique_id=127445463]
 transform = Transform3D(0.9135454, 0, 0.40673664, 0, 1, 0, -0.40673664, 0, 0.9135454, -1.02, 1.15, -10.95)
 script = ExtResource("11_wv5l2")
 prompt = "Read the register"
 cursor = "text"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Register" unique_id=1887227278]
+[node name="Shape" type="CollisionShape3D" parent="Use/Register" unique_id=431243333]
 shape = SubResource("BoxShape3D_crjwe")
 
-[node name="Rules" type="Area3D" parent="Use" unique_id=1760438283]
+[node name="Rules" type="Area3D" parent="Use" unique_id=1028693530]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.1, 1.84, -13.86)
 script = ExtResource("11_wv5l2")
 prompt = "Read the directory"
 cursor = "text"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Rules" unique_id=598134861]
+[node name="Shape" type="CollisionShape3D" parent="Use/Rules" unique_id=608506323]
 shape = SubResource("BoxShape3D_pvm7w")
 
-[node name="OfficePad" type="Area3D" parent="Use" unique_id=1018475402]
+[node name="OfficePad" type="Area3D" parent="Use" unique_id=1034856029]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.74, 1.38, -12.02)
 script = ExtResource("11_wv5l2")
 prompt = "Use the keypad"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/OfficePad" unique_id=528456028]
+[node name="Shape" type="CollisionShape3D" parent="Use/OfficePad" unique_id=2002706237]
 shape = SubResource("BoxShape3D_dunky")
 
-[node name="Knock2" type="Area3D" parent="Use" unique_id=1813968084]
+[node name="Knock2" type="Area3D" parent="Use" unique_id=22664640]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.34, 5.7, -13.6)
 script = ExtResource("11_wv5l2")
 prompt = "Knock on 2"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Knock2" unique_id=1804268981]
+[node name="Shape" type="CollisionShape3D" parent="Use/Knock2" unique_id=2051352307]
 shape = SubResource("BoxShape3D_wiwqq")
 
-[node name="Knock3" type="Area3D" parent="Use" unique_id=377370106]
+[node name="Knock3" type="Area3D" parent="Use" unique_id=1079809558]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.34, 5.7, -18.8)
 script = ExtResource("11_wv5l2")
 prompt = "Knock on 3"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Knock3" unique_id=798622682]
+[node name="Shape" type="CollisionShape3D" parent="Use/Knock3" unique_id=1060428353]
 shape = SubResource("BoxShape3D_52hht")
 
-[node name="Knock4" type="Area3D" parent="Use" unique_id=623102]
+[node name="Knock4" type="Area3D" parent="Use" unique_id=1934866887]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.34, 5.7, -18.8)
 script = ExtResource("11_wv5l2")
 prompt = "Knock on 4"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Knock4" unique_id=1124585786]
+[node name="Shape" type="CollisionShape3D" parent="Use/Knock4" unique_id=1835617367]
 shape = SubResource("BoxShape3D_w531g")
 
-[node name="Knock5" type="Area3D" parent="Use" unique_id=1825507721]
+[node name="Knock5" type="Area3D" parent="Use" unique_id=163318534]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.34, 5.7, -24)
 script = ExtResource("11_wv5l2")
 prompt = "Knock on 5"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Knock5" unique_id=1710265000]
+[node name="Shape" type="CollisionShape3D" parent="Use/Knock5" unique_id=1016604596]
 shape = SubResource("BoxShape3D_2r324")
 
-[node name="Knock6" type="Area3D" parent="Use" unique_id=1748287476]
+[node name="Knock6" type="Area3D" parent="Use" unique_id=141706371]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.34, 5.7, -24)
 script = ExtResource("11_wv5l2")
 prompt = "Knock on 6"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Knock6" unique_id=982780601]
+[node name="Shape" type="CollisionShape3D" parent="Use/Knock6" unique_id=475279304]
 shape = SubResource("BoxShape3D_y7i5e")
 
-[node name="Bed" type="Area3D" parent="Use" unique_id=103419059]
+[node name="Bed" type="Area3D" parent="Use" unique_id=304218189]
 transform = Transform3D(0.9563048, 0, -0.2923717, 0, 1, 0, 0.2923717, 0, 0.9563048, -3.75, 5.22, -15.05)
 script = ExtResource("11_wv5l2")
 prompt = "Lie down and look at the monitor"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Bed" unique_id=767324045]
+[node name="Shape" type="CollisionShape3D" parent="Use/Bed" unique_id=22304570]
 shape = SubResource("BoxShape3D_vbdps")
 
-[node name="Chute" type="Area3D" parent="Use" unique_id=1530714139]
+[node name="Chute" type="Area3D" parent="Use" unique_id=356564042]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.24, 5.7, -27.3)
 script = ExtResource("11_wv5l2")
 prompt = "Laundry. Climb in"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Chute" unique_id=127202986]
+[node name="Shape" type="CollisionShape3D" parent="Use/Chute" unique_id=477492229]
 shape = SubResource("BoxShape3D_okwk4")
 
-[node name="TV" type="Area3D" parent="Use" unique_id=1246819862]
+[node name="TV" type="Area3D" parent="Use" unique_id=1821044103]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0.88, 5.1)
 script = ExtResource("11_wv5l2")
 prompt = "Change the channel"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/TV" unique_id=1436886284]
+[node name="Shape" type="CollisionShape3D" parent="Use/TV" unique_id=2059243046]
 shape = SubResource("BoxShape3D_kipgj")
 
-[node name="Jukebox" type="Area3D" parent="Use" unique_id=987934360]
+[node name="Jukebox" type="Area3D" parent="Use" unique_id=296303687]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.62, 0.8, 4.55)
 script = ExtResource("11_wv5l2")
 prompt = "Play something"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Jukebox" unique_id=457753317]
+[node name="Shape" type="CollisionShape3D" parent="Use/Jukebox" unique_id=547910124]
 shape = SubResource("BoxShape3D_iey4d")
 
-[node name="Key0" type="Area3D" parent="Use" unique_id=821566557]
+[node name="Key0" type="Area3D" parent="Use" unique_id=246431020]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.815, 0.86899996, 4.795)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key0" unique_id=2104371231]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key0" unique_id=790784037]
 shape = SubResource("BoxShape3D_3subm")
 
-[node name="Key1" type="Area3D" parent="Use" unique_id=769168625]
+[node name="Key1" type="Area3D" parent="Use" unique_id=1279383936]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.7925, 0.88399994, 4.83)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key1" unique_id=2139096817]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key1" unique_id=687980120]
 shape = SubResource("BoxShape3D_qprf1")
 
-[node name="Key2" type="Area3D" parent="Use" unique_id=2070923045]
+[node name="Key2" type="Area3D" parent="Use" unique_id=11495344]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.7705, 0.86899996, 4.795)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key2" unique_id=1585025878]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key2" unique_id=984621744]
 shape = SubResource("BoxShape3D_bpw8h")
 
-[node name="Key3" type="Area3D" parent="Use" unique_id=378019495]
+[node name="Key3" type="Area3D" parent="Use" unique_id=1016614299]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.748, 0.88399994, 4.83)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key3" unique_id=1799182435]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key3" unique_id=1841336329]
 shape = SubResource("BoxShape3D_8q2oi")
 
-[node name="Key4" type="Area3D" parent="Use" unique_id=366617423]
+[node name="Key4" type="Area3D" parent="Use" unique_id=479955949]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.726, 0.86899996, 4.795)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key4" unique_id=630524186]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key4" unique_id=368494709]
 shape = SubResource("BoxShape3D_bqkbq")
 
-[node name="Key5" type="Area3D" parent="Use" unique_id=1805446967]
+[node name="Key5" type="Area3D" parent="Use" unique_id=1185245270]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.6815, 0.86899996, 4.795)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key5" unique_id=2085553275]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key5" unique_id=1053520483]
 shape = SubResource("BoxShape3D_c848d")
 
-[node name="Key6" type="Area3D" parent="Use" unique_id=39972023]
+[node name="Key6" type="Area3D" parent="Use" unique_id=1071774793]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.659, 0.88399994, 4.83)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key6" unique_id=49076429]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key6" unique_id=256369339]
 shape = SubResource("BoxShape3D_00t7w")
 
-[node name="Key7" type="Area3D" parent="Use" unique_id=500104090]
+[node name="Key7" type="Area3D" parent="Use" unique_id=1877732398]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.637, 0.86899996, 4.795)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key7" unique_id=1980073309]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key7" unique_id=1271593837]
 shape = SubResource("BoxShape3D_tga5h")
 
-[node name="Key8" type="Area3D" parent="Use" unique_id=1125813171]
+[node name="Key8" type="Area3D" parent="Use" unique_id=789130896]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.6145, 0.88399994, 4.83)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key8" unique_id=336082896]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key8" unique_id=1831968023]
 shape = SubResource("BoxShape3D_uce0k")
 
-[node name="Key9" type="Area3D" parent="Use" unique_id=165350802]
+[node name="Key9" type="Area3D" parent="Use" unique_id=1731525428]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.5925, 0.86899996, 4.795)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key9" unique_id=293552924]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key9" unique_id=2030143355]
 shape = SubResource("BoxShape3D_bt57r")
 
-[node name="Key10" type="Area3D" parent="Use" unique_id=1762240016]
+[node name="Key10" type="Area3D" parent="Use" unique_id=680991564]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.57, 0.88399994, 4.83)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key10" unique_id=1938756609]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key10" unique_id=278006444]
 shape = SubResource("BoxShape3D_1xtdo")
 
-[node name="Key11" type="Area3D" parent="Use" unique_id=1401627414]
+[node name="Key11" type="Area3D" parent="Use" unique_id=2013938927]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.548, 0.86899996, 4.795)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key11" unique_id=930258004]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key11" unique_id=1160434146]
 shape = SubResource("BoxShape3D_wbmbq")
 
-[node name="Key12" type="Area3D" parent="Use" unique_id=541015886]
+[node name="Key12" type="Area3D" parent="Use" unique_id=1989364300]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.5035, 0.86899996, 4.795)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key12" unique_id=1782403393]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key12" unique_id=1270935990]
 shape = SubResource("BoxShape3D_snd1r")
 
-[node name="Key13" type="Area3D" parent="Use" unique_id=309810138]
+[node name="Key13" type="Area3D" parent="Use" unique_id=251175656]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.481, 0.88399994, 4.83)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key13" unique_id=260964932]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key13" unique_id=2029963533]
 shape = SubResource("BoxShape3D_hn7i0")
 
-[node name="Key14" type="Area3D" parent="Use" unique_id=728659249]
+[node name="Key14" type="Area3D" parent="Use" unique_id=106585144]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.459, 0.86899996, 4.795)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key14" unique_id=50889924]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key14" unique_id=1042403129]
 shape = SubResource("BoxShape3D_jxs6x")
 
-[node name="Key15" type="Area3D" parent="Use" unique_id=1703202480]
+[node name="Key15" type="Area3D" parent="Use" unique_id=1884394576]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.4365, 0.88399994, 4.83)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key15" unique_id=532107402]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key15" unique_id=1698226325]
 shape = SubResource("BoxShape3D_wsvvp")
 
-[node name="Key16" type="Area3D" parent="Use" unique_id=1890276486]
+[node name="Key16" type="Area3D" parent="Use" unique_id=1836288371]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.4145, 0.86899996, 4.795)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key16" unique_id=42859575]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key16" unique_id=1925441631]
 shape = SubResource("BoxShape3D_cojwc")
 
-[node name="Key17" type="Area3D" parent="Use" unique_id=1260309900]
+[node name="Key17" type="Area3D" parent="Use" unique_id=1369272860]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.37, 0.86899996, 4.795)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key17" unique_id=543344353]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key17" unique_id=1225516392]
 shape = SubResource("BoxShape3D_pl0jx")
 
-[node name="Key18" type="Area3D" parent="Use" unique_id=669179694]
+[node name="Key18" type="Area3D" parent="Use" unique_id=1710046612]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.3475, 0.88399994, 4.83)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key18" unique_id=2080904403]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key18" unique_id=745529602]
 shape = SubResource("BoxShape3D_iq1fq")
 
-[node name="Key19" type="Area3D" parent="Use" unique_id=383723225]
+[node name="Key19" type="Area3D" parent="Use" unique_id=822043154]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.3255, 0.86899996, 4.795)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key19" unique_id=1728406758]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key19" unique_id=1346459310]
 shape = SubResource("BoxShape3D_opend")
 
-[node name="Key20" type="Area3D" parent="Use" unique_id=563956971]
+[node name="Key20" type="Area3D" parent="Use" unique_id=2079196174]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.303, 0.88399994, 4.83)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key20" unique_id=203011036]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key20" unique_id=1784258867]
 shape = SubResource("BoxShape3D_ap8vl")
 
-[node name="Key21" type="Area3D" parent="Use" unique_id=1930821379]
+[node name="Key21" type="Area3D" parent="Use" unique_id=1667885586]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.281, 0.86899996, 4.795)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key21" unique_id=741021982]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key21" unique_id=42902303]
 shape = SubResource("BoxShape3D_i1afl")
 
-[node name="Key22" type="Area3D" parent="Use" unique_id=172198728]
+[node name="Key22" type="Area3D" parent="Use" unique_id=669582282]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.2585, 0.88399994, 4.83)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key22" unique_id=617594184]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key22" unique_id=2113674525]
 shape = SubResource("BoxShape3D_m3yaq")
 
-[node name="Key23" type="Area3D" parent="Use" unique_id=396265833]
+[node name="Key23" type="Area3D" parent="Use" unique_id=760965441]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.2365, 0.86899996, 4.795)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key23" unique_id=1558587987]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key23" unique_id=529177350]
 shape = SubResource("BoxShape3D_4vmsx")
 
-[node name="Key24" type="Area3D" parent="Use" unique_id=1551693537]
+[node name="Key24" type="Area3D" parent="Use" unique_id=587583424]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.192, 0.86899996, 4.795)
 script = ExtResource("11_wv5l2")
 prompt = "Play"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Key24" unique_id=1395883918]
+[node name="Shape" type="CollisionShape3D" parent="Use/Key24" unique_id=1633778969]
 shape = SubResource("BoxShape3D_dv84u")
 
-[node name="Menu" type="Area3D" parent="Use" unique_id=1894048205]
+[node name="Menu" type="Area3D" parent="Use" unique_id=864044650]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.6, 1.16, -3.12)
 script = ExtResource("11_wv5l2")
 prompt = "Read the menu"
 cursor = "text"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Menu" unique_id=197937094]
+[node name="Shape" type="CollisionShape3D" parent="Use/Menu" unique_id=271121831]
 shape = SubResource("BoxShape3D_35ug4")
 
-[node name="Tap0" type="Area3D" parent="Use" unique_id=800213015]
+[node name="Tap0" type="Area3D" parent="Use" unique_id=1632943375]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.9, 1.02, 10.4)
 script = ExtResource("11_wv5l2")
 prompt = "Turn on the tap"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Tap0" unique_id=1077293877]
+[node name="Shape" type="CollisionShape3D" parent="Use/Tap0" unique_id=172999149]
 shape = SubResource("BoxShape3D_18hqp")
 
-[node name="Water" type="MeshInstance3D" parent="Use/Tap0" unique_id=1306936292]
+[node name="Water" type="MeshInstance3D" parent="Use/Tap0" unique_id=685606332]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.075, -0.06)
 visible = false
 material_override = ExtResource("12_m4ffb")
 mesh = SubResource("CylinderMesh_f8g71")
 
-[node name="Tap1" type="Area3D" parent="Use" unique_id=1190702619]
+[node name="Tap1" type="Area3D" parent="Use" unique_id=1538966546]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.2, 1.02, 10.4)
 script = ExtResource("11_wv5l2")
 prompt = "Turn on the tap"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Tap1" unique_id=1797229282]
+[node name="Shape" type="CollisionShape3D" parent="Use/Tap1" unique_id=1696515040]
 shape = SubResource("BoxShape3D_mq7cs")
 
-[node name="Water" type="MeshInstance3D" parent="Use/Tap1" unique_id=1857407692]
+[node name="Water" type="MeshInstance3D" parent="Use/Tap1" unique_id=70989200]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.075, -0.06)
 visible = false
 material_override = ExtResource("12_m4ffb")
 mesh = SubResource("CylinderMesh_nloq7")
 
-[node name="Tap2" type="Area3D" parent="Use" unique_id=681527533]
+[node name="Tap2" type="Area3D" parent="Use" unique_id=1227094307]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.5, 1.02, 10.4)
 script = ExtResource("11_wv5l2")
 prompt = "Turn on the tap"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Tap2" unique_id=957347796]
+[node name="Shape" type="CollisionShape3D" parent="Use/Tap2" unique_id=1390233177]
 shape = SubResource("BoxShape3D_r8liq")
 
-[node name="Water" type="MeshInstance3D" parent="Use/Tap2" unique_id=1535942374]
+[node name="Water" type="MeshInstance3D" parent="Use/Tap2" unique_id=1409913617]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.075, -0.06)
 visible = false
 material_override = ExtResource("12_m4ffb")
 mesh = SubResource("CylinderMesh_pcu5h")
 
-[node name="Toilet0" type="Area3D" parent="Use" unique_id=928124740]
+[node name="Toilet0" type="Area3D" parent="Use" unique_id=1398839011]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.35, 0.62, 6.05)
 script = ExtResource("11_wv5l2")
 prompt = "Flush"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Toilet0" unique_id=2032894015]
+[node name="Shape" type="CollisionShape3D" parent="Use/Toilet0" unique_id=94677305]
 shape = SubResource("BoxShape3D_c13jy")
 
-[node name="Toilet1" type="Area3D" parent="Use" unique_id=225690770]
+[node name="Toilet1" type="Area3D" parent="Use" unique_id=121836295]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.56, 0.62, 6.05)
 script = ExtResource("11_wv5l2")
 prompt = "Flush"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Toilet1" unique_id=1696104274]
+[node name="Shape" type="CollisionShape3D" parent="Use/Toilet1" unique_id=1047094494]
 shape = SubResource("BoxShape3D_5h8es")
 
-[node name="Dryer" type="Area3D" parent="Use" unique_id=729242728]
+[node name="Dryer" type="Area3D" parent="Use" unique_id=170794669]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.6, 1.25, 8.6)
 script = ExtResource("11_wv5l2")
 prompt = "Dry your hand"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Dryer" unique_id=1204448382]
+[node name="Shape" type="CollisionShape3D" parent="Use/Dryer" unique_id=1993593444]
 shape = SubResource("BoxShape3D_s1pd8")
 
-[node name="OfficePC" type="Area3D" parent="Use" unique_id=2022085457]
+[node name="OfficePC" type="Area3D" parent="Use" unique_id=443144560]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.62, 0.98, -12.95)
 script = ExtResource("11_wv5l2")
 prompt = "Read the screen"
 cursor = "text"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/OfficePC" unique_id=869733892]
+[node name="Shape" type="CollisionShape3D" parent="Use/OfficePC" unique_id=1036900294]
 shape = SubResource("BoxShape3D_ged5d")
 
-[node name="Safe" type="Area3D" parent="Use" unique_id=1716331079]
+[node name="Safe" type="Area3D" parent="Use" unique_id=1106004368]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.7, 0.3, -11.32)
 script = ExtResource("11_wv5l2")
 prompt = "Open the safe"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Safe" unique_id=1798226477]
+[node name="Shape" type="CollisionShape3D" parent="Use/Safe" unique_id=1455743003]
 shape = SubResource("BoxShape3D_u7sij")
 
-[node name="Lever0" type="Area3D" parent="Use" unique_id=2002360719]
+[node name="Lever0" type="Area3D" parent="Use" unique_id=551601073]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.99, -3.62, -11.1)
 script = ExtResource("11_wv5l2")
 prompt = "TEXTURES"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Lever0" unique_id=193807054]
+[node name="Shape" type="CollisionShape3D" parent="Use/Lever0" unique_id=1265770997]
 shape = SubResource("BoxShape3D_r1xv1")
 
-[node name="Lever1" type="Area3D" parent="Use" unique_id=1200823090]
+[node name="Lever1" type="Area3D" parent="Use" unique_id=1421863202]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.99, -3.62, -11.3)
 script = ExtResource("11_wv5l2")
 prompt = "RADIOSITY"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Lever1" unique_id=205162544]
+[node name="Shape" type="CollisionShape3D" parent="Use/Lever1" unique_id=1524409689]
 shape = SubResource("BoxShape3D_injla")
 
-[node name="Lever2" type="Area3D" parent="Use" unique_id=1368087752]
+[node name="Lever2" type="Area3D" parent="Use" unique_id=87903848]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.99, -3.62, -11.5)
 script = ExtResource("11_wv5l2")
 prompt = "SMOOTHING"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Lever2" unique_id=120397511]
+[node name="Shape" type="CollisionShape3D" parent="Use/Lever2" unique_id=2107847886]
 shape = SubResource("BoxShape3D_v2ivf")
 
-[node name="Lever3" type="Area3D" parent="Use" unique_id=1229287913]
+[node name="Lever3" type="Area3D" parent="Use" unique_id=335047281]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.99, -3.62, -11.7)
 script = ExtResource("11_wv5l2")
 prompt = "GRAVITY"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Lever3" unique_id=632368283]
+[node name="Shape" type="CollisionShape3D" parent="Use/Lever3" unique_id=405996387]
 shape = SubResource("BoxShape3D_fdlre")
 
-[node name="Lever4" type="Area3D" parent="Use" unique_id=1644109529]
+[node name="Lever4" type="Area3D" parent="Use" unique_id=162808761]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.99, -3.62, -11.9)
 script = ExtResource("11_wv5l2")
 prompt = "GUESTS"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Lever4" unique_id=485988072]
+[node name="Shape" type="CollisionShape3D" parent="Use/Lever4" unique_id=94358812]
 shape = SubResource("BoxShape3D_77q17")
 
-[node name="Settings" type="Area3D" parent="Use" unique_id=489146416]
+[node name="Settings" type="Area3D" parent="Use" unique_id=401250397]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2, -3.86, -14.95)
 script = ExtResource("11_wv5l2")
 prompt = "Render Settings"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/Settings" unique_id=908463821]
+[node name="Shape" type="CollisionShape3D" parent="Use/Settings" unique_id=726734207]
 shape = SubResource("BoxShape3D_j25wl")
 
-[node name="LiftCall" type="Area3D" parent="Use" unique_id=1791576367]
+[node name="LiftCall" type="Area3D" parent="Use" unique_id=137248828]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.76, 1.12, -10.8)
 script = ExtResource("11_wv5l2")
 prompt = "Call the lift"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/LiftCall" unique_id=1230806110]
+[node name="Shape" type="CollisionShape3D" parent="Use/LiftCall" unique_id=878129424]
 shape = SubResource("BoxShape3D_74fa3")
 
-[node name="LiftUp" type="Area3D" parent="Use" unique_id=1591231218]
+[node name="LiftUp" type="Area3D" parent="Use" unique_id=118828785]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.52, 1.42, -10.78)
 script = ExtResource("11_wv5l2")
 prompt = "Floors 1 to 9"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/LiftUp" unique_id=2062076436]
+[node name="Shape" type="CollisionShape3D" parent="Use/LiftUp" unique_id=1087764280]
 shape = SubResource("BoxShape3D_shgpn")
 
-[node name="LiftL" type="Area3D" parent="Use" unique_id=376846431]
+[node name="LiftL" type="Area3D" parent="Use" unique_id=492614253]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.52, 1.32, -10.78)
 script = ExtResource("11_wv5l2")
 prompt = "Lobby"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/LiftL" unique_id=102234924]
+[node name="Shape" type="CollisionShape3D" parent="Use/LiftL" unique_id=276503948]
 shape = SubResource("BoxShape3D_0sx03")
 
-[node name="LiftB" type="Area3D" parent="Use" unique_id=146656514]
+[node name="LiftB" type="Area3D" parent="Use" unique_id=1507716238]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.52, 1.22, -10.78)
 script = ExtResource("11_wv5l2")
 prompt = "Basement. Staff only"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/LiftB" unique_id=1250208328]
+[node name="Shape" type="CollisionShape3D" parent="Use/LiftB" unique_id=303995608]
 shape = SubResource("BoxShape3D_quixx")
 
-[node name="LiftCallB" type="Area3D" parent="Use" unique_id=1285528056]
+[node name="LiftCallB" type="Area3D" parent="Use" unique_id=1408681117]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.76, -3.88, -10.8)
 script = ExtResource("11_wv5l2")
 prompt = "Call the lift"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/LiftCallB" unique_id=1468212438]
+[node name="Shape" type="CollisionShape3D" parent="Use/LiftCallB" unique_id=390002034]
 shape = SubResource("BoxShape3D_x27u3")
 
-[node name="LiftUp2" type="Area3D" parent="Use" unique_id=1009196943]
+[node name="LiftUp2" type="Area3D" parent="Use" unique_id=151359799]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.52, -3.58, -10.78)
 script = ExtResource("11_wv5l2")
 prompt = "Floors 1 to 9"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/LiftUp2" unique_id=1675687451]
+[node name="Shape" type="CollisionShape3D" parent="Use/LiftUp2" unique_id=359310597]
 shape = SubResource("BoxShape3D_h7bph")
 
-[node name="LiftL2" type="Area3D" parent="Use" unique_id=1616927970]
+[node name="LiftL2" type="Area3D" parent="Use" unique_id=196135248]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.52, -3.68, -10.78)
 script = ExtResource("11_wv5l2")
 prompt = "Lobby"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/LiftL2" unique_id=556952777]
+[node name="Shape" type="CollisionShape3D" parent="Use/LiftL2" unique_id=864584468]
 shape = SubResource("BoxShape3D_hgl4h")
 
-[node name="LiftB2" type="Area3D" parent="Use" unique_id=1557870675]
+[node name="LiftB2" type="Area3D" parent="Use" unique_id=861678545]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.52, -3.78, -10.78)
 script = ExtResource("11_wv5l2")
 prompt = "Basement. Staff only"
 
-[node name="Shape" type="CollisionShape3D" parent="Use/LiftB2" unique_id=774563863]
+[node name="Shape" type="CollisionShape3D" parent="Use/LiftB2" unique_id=1502273943]
 shape = SubResource("BoxShape3D_tagxr")
 
-[node name="Props" type="Node3D" parent="." unique_id=1388626649]
+[node name="Props" type="Node3D" parent="." unique_id=2085765756]
 
-[node name="Suitcase" type="RigidBody3D" parent="Props" unique_id=1754076868]
+[node name="Suitcase" type="RigidBody3D" parent="Props" unique_id=1901543732]
 transform = Transform3D(0.17364822, 0, 0.9848077, 0, 1, 0, -0.9848077, 0, 0.17364822, 2.05, 0.01, 10.9)
 mass = 14.0
 script = ExtResource("13_8da26")
 surf = "wood"
 label = "the suitcase"
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Suitcase" unique_id=962199042]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Suitcase" unique_id=1533988377]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("14_sxq3y")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Suitcase" unique_id=600630586]
+[node name="Shape" type="CollisionShape3D" parent="Props/Suitcase" unique_id=58103843]
 shape = SubResource("ConvexPolygonShape3D_mttdt")
 
-[node name="SuitcaseSmall" type="RigidBody3D" parent="Props" unique_id=643899669]
+[node name="SuitcaseSmall" type="RigidBody3D" parent="Props" unique_id=1732490626]
 transform = Transform3D(-0.1736482, 0, 0.9848077, 0, 1, 0, -0.9848077, 0, -0.1736482, 2.05, 0.01, 11.6)
 mass = 7.0
 script = ExtResource("13_8da26")
 surf = "wood"
 label = "the case"
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/SuitcaseSmall" unique_id=1245551947]
+[node name="Mesh" type="MeshInstance3D" parent="Props/SuitcaseSmall" unique_id=158160594]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("15_nhjv2")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/SuitcaseSmall" unique_id=1768865081]
+[node name="Shape" type="CollisionShape3D" parent="Props/SuitcaseSmall" unique_id=1541275541]
 shape = SubResource("ConvexPolygonShape3D_6wcu5")
 
-[node name="Suitcase2" type="RigidBody3D" parent="Props" unique_id=1358230176]
+[node name="Suitcase2" type="RigidBody3D" parent="Props" unique_id=105462438]
 transform = Transform3D(0.42261824, 0, 0.9063078, 0, 1, 0, -0.9063078, 0, 0.42261824, 2.15, 0.44, 10.95)
 mass = 14.0
 script = ExtResource("13_8da26")
 surf = "wood"
 label = "the suitcase"
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Suitcase2" unique_id=849433271]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Suitcase2" unique_id=1802653516]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("14_sxq3y")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Suitcase2" unique_id=1473282199]
+[node name="Shape" type="CollisionShape3D" parent="Props/Suitcase2" unique_id=570706190]
 shape = SubResource("ConvexPolygonShape3D_dvc7d")
 
-[node name="Vase" type="RigidBody3D" parent="Props" unique_id=661552056]
+[node name="Vase" type="RigidBody3D" parent="Props" unique_id=1078049751]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0.01, -3.7)
 mass = 3.0
 script = ExtResource("13_8da26")
@@ -1229,21 +1229,21 @@ surf = "glass"
 label = "the vase"
 hp = 8.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Vase" unique_id=474228774]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Vase" unique_id=555927102]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("16_1cwtr")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Vase" unique_id=377063676]
+[node name="Shape" type="CollisionShape3D" parent="Props/Vase" unique_id=1350954398]
 shape = SubResource("ConvexPolygonShape3D_ipxrb")
 
-[node name="Hand" type="MeshInstance3D" parent="Props" unique_id=1900835019]
+[node name="Hand" type="MeshInstance3D" parent="Props" unique_id=2109325234]
 transform = Transform3D(-0.9063078, -0.39184484, -0.15831561, 0, 0.37460664, -0.92718387, 0.42261827, -0.840314, -0.33950892, 0.63, 1.26, -10.86)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("17_ulfo3")
 
-[node name="VentGrille" type="RigidBody3D" parent="Props" unique_id=1005369643]
+[node name="VentGrille" type="RigidBody3D" parent="Props" unique_id=816412984]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.775, 0.4, -11.5)
 mass = 4.0
 freeze = true
@@ -1251,15 +1251,15 @@ script = ExtResource("18_2q0te")
 surf = "metal"
 label = "the grille"
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/VentGrille" unique_id=627194842]
+[node name="Mesh" type="MeshInstance3D" parent="Props/VentGrille" unique_id=1833580050]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("19_2lnff")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/VentGrille" unique_id=1933376879]
+[node name="Shape" type="CollisionShape3D" parent="Props/VentGrille" unique_id=142013530]
 shape = SubResource("ConvexPolygonShape3D_ppejw")
 
-[node name="Ashtray" type="RigidBody3D" parent="Props" unique_id=525757059]
+[node name="Ashtray" type="RigidBody3D" parent="Props" unique_id=601937132]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.18, 5.357, -15.18)
 mass = 0.6
 script = ExtResource("13_8da26")
@@ -1267,15 +1267,15 @@ surf = "glass"
 label = "the ashtray"
 hp = 6.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Ashtray" unique_id=60365490]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Ashtray" unique_id=43392134]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("20_blqaw")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Ashtray" unique_id=1528450096]
+[node name="Shape" type="CollisionShape3D" parent="Props/Ashtray" unique_id=253470451]
 shape = SubResource("ConvexPolygonShape3D_ssh0x")
 
-[node name="Teacup" type="RigidBody3D" parent="Props" unique_id=1063885889]
+[node name="Teacup" type="RigidBody3D" parent="Props" unique_id=549185047]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.98, 5.357, -15.24)
 mass = 0.3
 script = ExtResource("13_8da26")
@@ -1283,15 +1283,15 @@ surf = "enamel"
 label = "the cup"
 hp = 3.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Teacup" unique_id=924675438]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Teacup" unique_id=1892053381]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("21_ko4e4")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Teacup" unique_id=1851884948]
+[node name="Shape" type="CollisionShape3D" parent="Props/Teacup" unique_id=880927196]
 shape = SubResource("ConvexPolygonShape3D_khnse")
 
-[node name="BottleA" type="RigidBody3D" parent="Props" unique_id=1928352842]
+[node name="BottleA" type="RigidBody3D" parent="Props" unique_id=1890567287]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 1.125, -3.42)
 mass = 0.9
 script = ExtResource("13_8da26")
@@ -1299,15 +1299,15 @@ surf = "glass"
 label = "the bottle"
 hp = 4.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/BottleA" unique_id=1359097968]
+[node name="Mesh" type="MeshInstance3D" parent="Props/BottleA" unique_id=1304255173]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/BottleA" unique_id=2109168739]
+[node name="Shape" type="CollisionShape3D" parent="Props/BottleA" unique_id=446582090]
 shape = SubResource("ConvexPolygonShape3D_kvhm3")
 
-[node name="BottleB" type="RigidBody3D" parent="Props" unique_id=1890326081]
+[node name="BottleB" type="RigidBody3D" parent="Props" unique_id=1308950499]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.42, 1.125, -3.42)
 mass = 0.9
 script = ExtResource("13_8da26")
@@ -1315,15 +1315,15 @@ surf = "glass"
 label = "the bottle"
 hp = 4.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/BottleB" unique_id=395138120]
+[node name="Mesh" type="MeshInstance3D" parent="Props/BottleB" unique_id=437965957]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/BottleB" unique_id=125422688]
+[node name="Shape" type="CollisionShape3D" parent="Props/BottleB" unique_id=840669531]
 shape = SubResource("ConvexPolygonShape3D_70ctm")
 
-[node name="BottleC" type="RigidBody3D" parent="Props" unique_id=1117588279]
+[node name="BottleC" type="RigidBody3D" parent="Props" unique_id=981086630]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.84, 1.125, -3.42)
 mass = 0.9
 script = ExtResource("13_8da26")
@@ -1331,15 +1331,15 @@ surf = "glass"
 label = "the bottle"
 hp = 4.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/BottleC" unique_id=648686303]
+[node name="Mesh" type="MeshInstance3D" parent="Props/BottleC" unique_id=447346388]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/BottleC" unique_id=1281848681]
+[node name="Shape" type="CollisionShape3D" parent="Props/BottleC" unique_id=282109206]
 shape = SubResource("ConvexPolygonShape3D_vaqih")
 
-[node name="BottleA2" type="RigidBody3D" parent="Props" unique_id=981888193]
+[node name="BottleA2" type="RigidBody3D" parent="Props" unique_id=1003157414]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.26, 1.125, -3.42)
 mass = 0.9
 script = ExtResource("13_8da26")
@@ -1347,15 +1347,15 @@ surf = "glass"
 label = "the bottle"
 hp = 4.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/BottleA2" unique_id=1459203003]
+[node name="Mesh" type="MeshInstance3D" parent="Props/BottleA2" unique_id=413696060]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/BottleA2" unique_id=264590580]
+[node name="Shape" type="CollisionShape3D" parent="Props/BottleA2" unique_id=1063616679]
 shape = SubResource("ConvexPolygonShape3D_uldps")
 
-[node name="BottleB2" type="RigidBody3D" parent="Props" unique_id=724670046]
+[node name="BottleB2" type="RigidBody3D" parent="Props" unique_id=2087296293]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.68, 1.125, -3.42)
 mass = 0.9
 script = ExtResource("13_8da26")
@@ -1363,15 +1363,15 @@ surf = "glass"
 label = "the bottle"
 hp = 4.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/BottleB2" unique_id=1296716891]
+[node name="Mesh" type="MeshInstance3D" parent="Props/BottleB2" unique_id=948027251]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/BottleB2" unique_id=2058364682]
+[node name="Shape" type="CollisionShape3D" parent="Props/BottleB2" unique_id=768367357]
 shape = SubResource("ConvexPolygonShape3D_pqkcb")
 
-[node name="Martini" type="RigidBody3D" parent="Props" unique_id=1684481455]
+[node name="Martini" type="RigidBody3D" parent="Props" unique_id=1635274073]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.35, 1.125, -3.22)
 mass = 0.25
 script = ExtResource("13_8da26")
@@ -1379,15 +1379,15 @@ surf = "glass"
 label = "the glass"
 hp = 2.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Martini" unique_id=1202758320]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Martini" unique_id=1985636759]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("25_t8qw1")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Martini" unique_id=1419962121]
+[node name="Shape" type="CollisionShape3D" parent="Props/Martini" unique_id=1803665226]
 shape = SubResource("ConvexPolygonShape3D_yx5td")
 
-[node name="Tumbler" type="RigidBody3D" parent="Props" unique_id=1323888519]
+[node name="Tumbler" type="RigidBody3D" parent="Props" unique_id=872380050]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.65, 1.125, -3.22)
 mass = 0.25
 script = ExtResource("13_8da26")
@@ -1395,15 +1395,15 @@ surf = "glass"
 label = "the glass"
 hp = 2.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Tumbler" unique_id=972258610]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Tumbler" unique_id=1389045242]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("26_l3yqd")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Tumbler" unique_id=1291254819]
+[node name="Shape" type="CollisionShape3D" parent="Props/Tumbler" unique_id=1391869561]
 shape = SubResource("ConvexPolygonShape3D_bnb80")
 
-[node name="Martini2" type="RigidBody3D" parent="Props" unique_id=1646597625]
+[node name="Martini2" type="RigidBody3D" parent="Props" unique_id=1094052295]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.95, 1.125, -3.22)
 mass = 0.25
 script = ExtResource("13_8da26")
@@ -1411,15 +1411,15 @@ surf = "glass"
 label = "the glass"
 hp = 2.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Martini2" unique_id=1859719319]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Martini2" unique_id=2027520014]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("25_t8qw1")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Martini2" unique_id=1108499473]
+[node name="Shape" type="CollisionShape3D" parent="Props/Martini2" unique_id=1996010818]
 shape = SubResource("ConvexPolygonShape3D_hjob5")
 
-[node name="Tumbler2" type="RigidBody3D" parent="Props" unique_id=456507215]
+[node name="Tumbler2" type="RigidBody3D" parent="Props" unique_id=88488357]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.25, 1.125, -3.22)
 mass = 0.25
 script = ExtResource("13_8da26")
@@ -1427,15 +1427,15 @@ surf = "glass"
 label = "the glass"
 hp = 2.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Tumbler2" unique_id=1943760661]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Tumbler2" unique_id=361139424]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("26_l3yqd")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Tumbler2" unique_id=1768284078]
+[node name="Shape" type="CollisionShape3D" parent="Props/Tumbler2" unique_id=1480769330]
 shape = SubResource("ConvexPolygonShape3D_4xr5j")
 
-[node name="Teapot" type="RigidBody3D" parent="Props" unique_id=1906087172]
+[node name="Teapot" type="RigidBody3D" parent="Props" unique_id=655878045]
 transform = Transform3D(0.81915206, 0, 0.57357645, 0, 1, 0, -0.57357645, 0, 0.81915206, 16.6, 0.415, 1.6)
 mass = 0.9
 script = ExtResource("13_8da26")
@@ -1443,15 +1443,15 @@ surf = "enamel"
 label = "the teapot"
 hp = 6.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Teapot" unique_id=1440834741]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Teapot" unique_id=333748315]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("27_jd8f4")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Teapot" unique_id=1573626247]
+[node name="Shape" type="CollisionShape3D" parent="Props/Teapot" unique_id=1288370751]
 shape = SubResource("ConvexPolygonShape3D_vxjjv")
 
-[node name="Teacup2" type="RigidBody3D" parent="Props" unique_id=1173498089]
+[node name="Teacup2" type="RigidBody3D" parent="Props" unique_id=1168846514]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.32, 0.415, 1.32)
 mass = 0.3
 script = ExtResource("13_8da26")
@@ -1459,15 +1459,15 @@ surf = "enamel"
 label = "the cup"
 hp = 3.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Teacup2" unique_id=1506291515]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Teacup2" unique_id=1803420373]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("21_ko4e4")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Teacup2" unique_id=1234941417]
+[node name="Shape" type="CollisionShape3D" parent="Props/Teacup2" unique_id=612002769]
 shape = SubResource("ConvexPolygonShape3D_717e4")
 
-[node name="Teacup3" type="RigidBody3D" parent="Props" unique_id=1120285876]
+[node name="Teacup3" type="RigidBody3D" parent="Props" unique_id=441147525]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.95, 0.415, 1.42)
 mass = 0.3
 script = ExtResource("13_8da26")
@@ -1475,15 +1475,15 @@ surf = "enamel"
 label = "the cup"
 hp = 3.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Teacup3" unique_id=704485517]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Teacup3" unique_id=821480380]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("21_ko4e4")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Teacup3" unique_id=1608446624]
+[node name="Shape" type="CollisionShape3D" parent="Props/Teacup3" unique_id=326832219]
 shape = SubResource("ConvexPolygonShape3D_7fayf")
 
-[node name="Ashtray2" type="RigidBody3D" parent="Props" unique_id=2141125695]
+[node name="Ashtray2" type="RigidBody3D" parent="Props" unique_id=1807563465]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.75, 0.415, 1.95)
 mass = 0.6
 script = ExtResource("13_8da26")
@@ -1491,60 +1491,60 @@ surf = "glass"
 label = "the ashtray"
 hp = 6.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Ashtray2" unique_id=1155561095]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Ashtray2" unique_id=865626360]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("20_blqaw")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Ashtray2" unique_id=560873993]
+[node name="Shape" type="CollisionShape3D" parent="Props/Ashtray2" unique_id=1011881364]
 shape = SubResource("ConvexPolygonShape3D_0yjhc")
 
-[node name="Book" type="RigidBody3D" parent="Props" unique_id=1562197892]
+[node name="Book" type="RigidBody3D" parent="Props" unique_id=1640390522]
 transform = Transform3D(0.64278764, 0, 0.76604444, 0, 1, 0, -0.76604444, 0, 0.64278764, 16.35, 0.412, 1.85)
 mass = 0.8
 script = ExtResource("13_8da26")
 surf = "cloth"
 label = "the book"
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Book" unique_id=578677858]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Book" unique_id=1508129708]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("28_oq73a")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Book" unique_id=73843855]
+[node name="Shape" type="CollisionShape3D" parent="Props/Book" unique_id=1625630783]
 shape = SubResource("ConvexPolygonShape3D_gulkx")
 
-[node name="Book2" type="RigidBody3D" parent="Props" unique_id=404405638]
+[node name="Book2" type="RigidBody3D" parent="Props" unique_id=907678837]
 transform = Transform3D(0.9396926, 0, 0.34202012, 0, 1, 0, -0.34202012, 0, 0.9396926, -7.62, 0.756, -12.45)
 mass = 0.8
 script = ExtResource("13_8da26")
 surf = "cloth"
 label = "the book"
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Book2" unique_id=1882137750]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Book2" unique_id=1236741699]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("28_oq73a")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Book2" unique_id=595295541]
+[node name="Shape" type="CollisionShape3D" parent="Props/Book2" unique_id=289637259]
 shape = SubResource("ConvexPolygonShape3D_7r6qx")
 
-[node name="SuitcaseSmall2" type="RigidBody3D" parent="Props" unique_id=1521515093]
+[node name="SuitcaseSmall2" type="RigidBody3D" parent="Props" unique_id=2112332445]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, -4.98, -14.7)
 mass = 7.0
 script = ExtResource("13_8da26")
 surf = "wood"
 label = "the case"
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/SuitcaseSmall2" unique_id=2021667712]
+[node name="Mesh" type="MeshInstance3D" parent="Props/SuitcaseSmall2" unique_id=725150001]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("15_nhjv2")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/SuitcaseSmall2" unique_id=1042317529]
+[node name="Shape" type="CollisionShape3D" parent="Props/SuitcaseSmall2" unique_id=1766111779]
 shape = SubResource("ConvexPolygonShape3D_ve6ql")
 
-[node name="Martini3" type="RigidBody3D" parent="Props" unique_id=1050728519]
+[node name="Martini3" type="RigidBody3D" parent="Props" unique_id=54102519]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.02, 1.125, -3.06)
 mass = 0.25
 script = ExtResource("13_8da26")
@@ -1552,24 +1552,24 @@ surf = "glass"
 label = "his drink"
 hp = 2.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Martini3" unique_id=883547798]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Martini3" unique_id=1433926237]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("25_t8qw1")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Martini3" unique_id=582173644]
+[node name="Shape" type="CollisionShape3D" parent="Props/Martini3" unique_id=270597597]
 shape = SubResource("ConvexPolygonShape3D_kjld6")
 
-[node name="Doors" type="Node3D" parent="." unique_id=602832866]
+[node name="Doors" type="Node3D" parent="." unique_id=1081395204]
 
-[node name="Office" type="AnimatableBody3D" parent="Doors" unique_id=1396088716]
+[node name="Office" type="AnimatableBody3D" parent="Doors" unique_id=595573027]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.9, 0.01, -12.21)
 script = ExtResource("29_6r0x4")
 mesh = ExtResource("30_fjdmh")
 locked = true
 locked_text = "Locked. There is a keypad beside it, and a card: 'Forgotten the code? Ask the gentleman at the bar how bent he is.'"
 
-[node name="Room1" type="AnimatableBody3D" parent="Doors" unique_id=933470432]
+[node name="Room1" type="AnimatableBody3D" parent="Doors" unique_id=1875012977]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.41, 4.61, -13.05)
 script = ExtResource("29_6r0x4")
 mesh = ExtResource("31_gr4k0")
@@ -1577,81 +1577,96 @@ label = "Open Room 1"
 width = 1.1
 height = 2.14
 
-[node name="Room2" type="AnimatableBody3D" parent="Doors" unique_id=1092403828]
+[node name="Room2" type="AnimatableBody3D" parent="Doors" unique_id=943335520]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.41, 4.61, -14.15)
 script = ExtResource("32_hlele")
 mesh = ExtResource("33_dj4f1")
+label = "Open Room 2"
+width = 1.1
+height = 2.14
 
-[node name="Room3" type="AnimatableBody3D" parent="Doors" unique_id=1906204299]
+[node name="Room3" type="AnimatableBody3D" parent="Doors" unique_id=226279761]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.41, 4.61, -18.25)
 script = ExtResource("32_hlele")
 mesh = ExtResource("34_leseb")
+label = "Open Room 3"
+width = 1.1
+height = 2.14
 
-[node name="Room4" type="AnimatableBody3D" parent="Doors" unique_id=1501780568]
+[node name="Room4" type="AnimatableBody3D" parent="Doors" unique_id=1898015033]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.41, 4.61, -19.35)
 script = ExtResource("32_hlele")
 mesh = ExtResource("35_vujl7")
+label = "Open Room 4"
+width = 1.1
+height = 2.14
 
-[node name="Room5" type="AnimatableBody3D" parent="Doors" unique_id=974024134]
+[node name="Room5" type="AnimatableBody3D" parent="Doors" unique_id=527186189]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.41, 4.61, -23.45)
 script = ExtResource("32_hlele")
 mesh = ExtResource("36_6xpj2")
+label = "Open Room 5"
+width = 1.1
+height = 2.14
 
-[node name="Room6" type="AnimatableBody3D" parent="Doors" unique_id=762109737]
+[node name="Room6" type="AnimatableBody3D" parent="Doors" unique_id=1108053897]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.41, 4.61, -24.55)
 script = ExtResource("32_hlele")
 mesh = ExtResource("37_15phm")
+label = "Open Room 6"
+width = 1.1
+height = 2.14
 
-[node name="Washroom" type="AnimatableBody3D" parent="Doors" unique_id=1660878139]
+[node name="Washroom" type="AnimatableBody3D" parent="Doors" unique_id=293450153]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 14.19, 0.01, 5.65)
 script = ExtResource("29_6r0x4")
 mesh = ExtResource("38_7l41l")
 label = "Washroom"
 
-[node name="Collection" type="Node3D" parent="." unique_id=1919854390]
+[node name="Collection" type="Node3D" parent="." unique_id=589195575]
 
-[node name="Plinth1" type="Node3D" parent="Collection" unique_id=176468613]
+[node name="Plinth1" type="Node3D" parent="Collection" unique_id=1630016715]
 transform = Transform3D(0.8660253, 0, -0.5000002, 0, 1, 0, 0.5000002, 0, 0.8660253, -2.225, 1.065, 3.853813)
 script = ExtResource("39_6wmc8")
 title = "The Colonnade of Hours"
 accepts = PackedStringArray("acq_hour", "acq_second")
 
-[node name="Plinth2" type="Node3D" parent="Collection" unique_id=503872677]
+[node name="Plinth2" type="Node3D" parent="Collection" unique_id=904751070]
 transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -4.45, 1.065, -5.449678e-16)
 script = ExtResource("39_6wmc8")
 number = 2
 title = "The Crossing. Not yet rendered"
 accepts = PackedStringArray()
 
-[node name="Plinth3" type="Node3D" parent="Collection" unique_id=739427816]
+[node name="Plinth3" type="Node3D" parent="Collection" unique_id=1633158848]
 transform = Transform3D(-0.8660254, 0, -0.49999997, 0, 1, 0, 0.49999997, 0, -0.8660254, -2.225, 1.065, -3.853813)
 script = ExtResource("39_6wmc8")
 number = 3
 title = "Temple of the Personal Computer. Not yet rendered"
 accepts = PackedStringArray()
 
-[node name="Plinth4" type="Node3D" parent="Collection" unique_id=1640745138]
+[node name="Plinth4" type="Node3D" parent="Collection" unique_id=472754633]
 transform = Transform3D(-0.8660254, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, -0.8660254, 2.225, 1.065, -3.853813)
 script = ExtResource("39_6wmc8")
 number = 4
 title = "The Hall of Faces. Not yet rendered"
 accepts = PackedStringArray()
 
-[node name="Plinth5" type="Node3D" parent="Collection" unique_id=1300645156]
+[node name="Plinth5" type="Node3D" parent="Collection" unique_id=1453264454]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.45, 1.065, 0)
 script = ExtResource("39_6wmc8")
 number = 5
 title = "The Access Machine. Not yet rendered"
 accepts = PackedStringArray()
 
-[node name="Plinth6" type="Node3D" parent="Collection" unique_id=1080965542]
+[node name="Plinth6" type="Node3D" parent="Collection" unique_id=1085850880]
 transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, 2.225, 1.065, 3.853813)
 script = ExtResource("39_6wmc8")
 number = 6
 title = "The Brain. Not yet rendered"
 accepts = PackedStringArray()
 
-[node name="Label" type="Label3D" parent="." unique_id=156003924]
+[node name="Label" type="Label3D" parent="." unique_id=1499706268]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0.7)
 pixel_size = 0.0015625
 texture_filter = 5
@@ -1661,40 +1676,40 @@ font = ExtResource("40_yqi50")
 font_size = 48
 outline_size = 0
 
-[node name="Mobile" type="Node3D" parent="." unique_id=710404397]
+[node name="Mobile" type="Node3D" parent="." unique_id=1045589818]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.6, 0)
 
-[node name="mob_sphere" type="MeshInstance3D" parent="Mobile" unique_id=920837558]
+[node name="mob_sphere" type="MeshInstance3D" parent="Mobile" unique_id=351139925]
 transform = Transform3D(1.25, 0, 0, 0, 1.25, 0, 0, 0, 1.25, 3.3, 0, 0)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("41_q2hbx")
 
-[node name="mob_cube" type="MeshInstance3D" parent="Mobile" unique_id=264467077]
+[node name="mob_cube" type="MeshInstance3D" parent="Mobile" unique_id=1643293427]
 transform = Transform3D(1.25, 0, 0, 0, 1.25, 0, 0, 0, 1.25, 1.0197561, 0.7, 3.1384864)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("42_2uhv5")
 
-[node name="mob_cone" type="MeshInstance3D" parent="Mobile" unique_id=758601380]
+[node name="mob_cone" type="MeshInstance3D" parent="Mobile" unique_id=1596879984]
 transform = Transform3D(1.25, 0, 0, 0, 1.25, 0, 0, 0, 1.25, -2.6697562, -0.35, 1.9396913)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("43_5tlj5")
 
-[node name="mob_cyl" type="MeshInstance3D" parent="Mobile" unique_id=1720583275]
+[node name="mob_cyl" type="MeshInstance3D" parent="Mobile" unique_id=784581239]
 transform = Transform3D(1.25, 0, 0, 0, 1.25, 0, 0, 0, 1.25, -2.6697562, 0.4, -1.9396913)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("44_8e4d6")
 
-[node name="mob_torus" type="MeshInstance3D" parent="Mobile" unique_id=1668408450]
+[node name="mob_torus" type="MeshInstance3D" parent="Mobile" unique_id=586211676]
 transform = Transform3D(1.25, 0, 0, 0, 1.25, 0, 0, 0, 1.25, 1.0197561, -0.1, -3.1384864)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("45_y2ojd")
 
-[node name="Label2" type="Label3D" parent="." unique_id=537840302]
+[node name="Label2" type="Label3D" parent="." unique_id=788421487]
 transform = Transform3D(-0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, -0.70710677, 6.13, 1.88, 6.13)
 pixel_size = 0.0015625
 texture_filter = 5
@@ -1704,107 +1719,107 @@ font = ExtResource("46_gfhau")
 font_size = 48
 outline_size = 0
 
-[node name="phone" type="MeshInstance3D" parent="." unique_id=1033005873]
+[node name="phone" type="MeshInstance3D" parent="." unique_id=1510366023]
 transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, -4.6, 0.735, 8.15)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("47_o5smf")
 
-[node name="handset" type="MeshInstance3D" parent="." unique_id=197923894]
+[node name="handset" type="MeshInstance3D" parent="." unique_id=350561829]
 transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, -4.585, 0.79, 8.1)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("48_2nipx")
 
-[node name="picture_1" type="MeshInstance3D" parent="." unique_id=395322391]
+[node name="picture_1" type="MeshInstance3D" parent="." unique_id=1595899579]
 transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -6.68, 2.3, -6.68)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("49_ls0wa")
 
-[node name="picture_2" type="MeshInstance3D" parent="." unique_id=743803885]
+[node name="picture_2" type="MeshInstance3D" parent="." unique_id=1966380961]
 transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 6.68, 2.3, -6.68)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("50_gwemi")
 
-[node name="bowl" type="MeshInstance3D" parent="." unique_id=898617167]
+[node name="bowl" type="MeshInstance3D" parent="." unique_id=1761621608]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 1.115, -10.82)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("51_3vnbu")
 
-[node name="bell" type="MeshInstance3D" parent="." unique_id=666242818]
+[node name="bell" type="MeshInstance3D" parent="." unique_id=842688958]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 1.115, -10.74)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("52_uumha")
 
-[node name="register" type="MeshInstance3D" parent="." unique_id=1782035129]
+[node name="register" type="MeshInstance3D" parent="." unique_id=160781981]
 transform = Transform3D(0.9135454, 0, 0.40673664, 0, 1, 0, -0.40673664, 0, 0.9135454, -1.02, 1.115, -10.95)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("53_2j12j")
 
-[node name="desk_lamp" type="MeshInstance3D" parent="." unique_id=1404324918]
+[node name="desk_lamp" type="MeshInstance3D" parent="." unique_id=812782801]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.72, 1.115, -11.38)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("54_ganio")
 
-[node name="phone2" type="MeshInstance3D" parent="." unique_id=1459823651]
+[node name="phone2" type="MeshInstance3D" parent="." unique_id=765891889]
 transform = Transform3D(0.76604444, 0, 0.6427876, 0, 1, 0, -0.6427876, 0, 0.76604444, -1.92, 1.115, -11.55)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("47_o5smf")
 
-[node name="handset2" type="MeshInstance3D" parent="." unique_id=1615276779]
+[node name="handset2" type="MeshInstance3D" parent="." unique_id=1503833819]
 transform = Transform3D(0.76604444, 0, 0.6427876, 0, 1, 0, -0.6427876, 0, 0.76604444, -1.905, 1.17, -11.6)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("48_2nipx")
 
-[node name="keypad" type="MeshInstance3D" parent="." unique_id=993951805]
+[node name="keypad" type="MeshInstance3D" parent="." unique_id=1138082029]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.78, 1.38, -12.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("55_xo7fa")
 
-[node name="Room1" type="Node3D" parent="." unique_id=548752999]
+[node name="Room1" type="Node3D" parent="." unique_id=853924739]
 
-[node name="Monitor" type="Node3D" parent="Room1" unique_id=1100798395]
+[node name="Monitor" type="Node3D" parent="Room1" unique_id=569570125]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -7.1, 5.356, -14.75)
 
-[node name="monitor" type="MeshInstance3D" parent="Room1/Monitor" unique_id=1022050790]
+[node name="monitor" type="MeshInstance3D" parent="Room1/Monitor" unique_id=1400647983]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("56_gqngq")
 
-[node name="monitor_screen" type="MeshInstance3D" parent="Room1/Monitor" unique_id=449487137]
+[node name="monitor_screen" type="MeshInstance3D" parent="Room1/Monitor" unique_id=1984584974]
 layers = 2
 material_override = ExtResource("57_xv4js")
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("58_y84hb")
 
-[node name="pc_case" type="MeshInstance3D" parent="Room1" unique_id=1319828937]
+[node name="pc_case" type="MeshInstance3D" parent="Room1" unique_id=1166800160]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.98, 4.62, -15.62)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("59_kdidi")
 
-[node name="keyboard" type="MeshInstance3D" parent="Room1" unique_id=120243110]
+[node name="keyboard" type="MeshInstance3D" parent="Room1" unique_id=2059107404]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.8, 5.357, -14.75)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("60_hc1b1")
 
-[node name="Note_room1_postit" type="Area3D" parent="Room1" unique_id=1888551720]
+[node name="Note_room1_postit" type="Area3D" parent="Room1" unique_id=679252132]
 transform = Transform3D(-4.3471935e-08, 4.5690842e-09, 1, 0.104528464, 0.9945219, 0, -0.9945219, 0.104528464, -4.371139e-08, -6.885, 5.715, -14.62)
 script = ExtResource("61_euq7o")
 note = "room1_postit"
 size = Vector2(0.075, 0.075)
 
-[node name="Note_room1_letter" type="Area3D" parent="Room1" unique_id=1577276439]
+[node name="Note_room1_letter" type="Area3D" parent="Room1" unique_id=687438741]
 transform = Transform3D(0.2756374, -0.9612617, -4.2018083e-08, 0, -4.371139e-08, 1, -0.9612617, -0.2756374, -1.2048493e-08, -6.92, 5.362, -14.28)
 script = ExtResource("61_euq7o")
 note = "room1_letter"
@@ -1812,7 +1827,7 @@ size = Vector2(0.15, 0.2)
 color = Color(0.95, 0.92, 0.84, 1)
 curl = false
 
-[node name="Note_room1_log" type="Area3D" parent="Room1" unique_id=1394709337]
+[node name="Note_room1_log" type="Area3D" parent="Room1" unique_id=127519906]
 transform = Transform3D(-0.1736482, -0.9848077, -4.304731e-08, 0, -4.371139e-08, 1, -0.9848077, 0.1736482, 7.590404e-09, -6.7, 5.358, -15.1)
 script = ExtResource("61_euq7o")
 note = "room1_log"
@@ -1820,604 +1835,604 @@ size = Vector2(0.16, 0.22)
 color = Color(0.92, 0.95, 0.9, 1)
 curl = false
 
-[node name="chute_door" type="MeshInstance3D" parent="." unique_id=908490634]
+[node name="chute_door" type="MeshInstance3D" parent="." unique_id=65966994]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.29, 5.37, -27.3)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("62_rsr35")
 
-[node name="picture_0" type="MeshInstance3D" parent="." unique_id=2117457777]
+[node name="picture_0" type="MeshInstance3D" parent="." unique_id=150927465]
 transform = Transform3D(-2.7101061e-08, 0, 0.62, 0, 0.62, 0, -0.62, 0, -2.7101061e-08, -1.285, 6.22, -11.9)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("63_tfdju")
 
-[node name="picture_3" type="MeshInstance3D" parent="." unique_id=936938375]
+[node name="picture_3" type="MeshInstance3D" parent="." unique_id=1654058999]
 transform = Transform3D(-2.7101061e-08, 0, -0.62, 0, 0.62, 0, 0.62, 0, -2.7101061e-08, 1.285, 6.22, -17.4)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("49_ls0wa")
 
-[node name="picture_4" type="MeshInstance3D" parent="." unique_id=2142465073]
+[node name="picture_4" type="MeshInstance3D" parent="." unique_id=1786004836]
 transform = Transform3D(-2.7101061e-08, 0, 0.62, 0, 0.62, 0, -0.62, 0, -2.7101061e-08, -1.285, 6.22, -22.6)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("50_gwemi")
 
-[node name="Lounge" type="Node3D" parent="." unique_id=1187947778]
+[node name="Lounge" type="Node3D" parent="." unique_id=1098873509]
 
-[node name="TV" type="Node3D" parent="Lounge" unique_id=795549704]
+[node name="TV" type="Node3D" parent="Lounge" unique_id=764125121]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12, 0.565, 5.22)
 
-[node name="tv" type="MeshInstance3D" parent="Lounge/TV" unique_id=99619606]
+[node name="tv" type="MeshInstance3D" parent="Lounge/TV" unique_id=1482532651]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("64_84krm")
 
-[node name="tv_screen" type="MeshInstance3D" parent="Lounge/TV" unique_id=1341219654]
+[node name="tv_screen" type="MeshInstance3D" parent="Lounge/TV" unique_id=1759636254]
 layers = 2
 material_override = ExtResource("57_xv4js")
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("65_md33l")
 
-[node name="Synth" type="Node3D" parent="Lounge" unique_id=743787832]
+[node name="Synth" type="Node3D" parent="Lounge" unique_id=968308492]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19.5, 0.78, 4.9)
 
-[node name="synth" type="MeshInstance3D" parent="Lounge/Synth" unique_id=1311562507]
+[node name="synth" type="MeshInstance3D" parent="Lounge/Synth" unique_id=168238257]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("66_aw54j")
 
-[node name="Keys" type="Node3D" parent="Lounge/Synth" unique_id=951892895]
+[node name="Keys" type="Node3D" parent="Lounge/Synth" unique_id=1326165105]
 
-[node name="K0" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=323368675]
+[node name="K0" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1820401430]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.315, 0.085, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("67_oys7j")
 metadata/y = 0.085
 
-[node name="K1" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=669302306]
+[node name="K1" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=246632663]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2925, 0.092, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("68_o4mhr")
 metadata/y = 0.092
 
-[node name="K2" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=946211819]
+[node name="K2" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=703473612]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2705, 0.085, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("67_oys7j")
 metadata/y = 0.085
 
-[node name="K3" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=753334056]
+[node name="K3" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1277058332]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.248, 0.092, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("68_o4mhr")
 metadata/y = 0.092
 
-[node name="K4" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=312602037]
+[node name="K4" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=597183772]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.226, 0.085, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("67_oys7j")
 metadata/y = 0.085
 
-[node name="K5" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=2114541444]
+[node name="K5" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1540310546]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1815, 0.085, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("67_oys7j")
 metadata/y = 0.085
 
-[node name="K6" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=541966028]
+[node name="K6" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1923442648]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.159, 0.092, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("68_o4mhr")
 metadata/y = 0.092
 
-[node name="K7" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1781217085]
+[node name="K7" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=497951021]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.137, 0.085, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("67_oys7j")
 metadata/y = 0.085
 
-[node name="K8" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=643097408]
+[node name="K8" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1760314475]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1145, 0.092, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("68_o4mhr")
 metadata/y = 0.092
 
-[node name="K9" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=742591324]
+[node name="K9" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=2130412870]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0925, 0.085, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("67_oys7j")
 metadata/y = 0.085
 
-[node name="K10" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=2125806612]
+[node name="K10" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1173870148]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.07, 0.092, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("68_o4mhr")
 metadata/y = 0.092
 
-[node name="K11" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1391887730]
+[node name="K11" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1077650372]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.048, 0.085, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("67_oys7j")
 metadata/y = 0.085
 
-[node name="K12" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1229938599]
+[node name="K12" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1826170739]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0035, 0.085, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("67_oys7j")
 metadata/y = 0.085
 
-[node name="K13" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=807378052]
+[node name="K13" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=368449564]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.019, 0.092, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("68_o4mhr")
 metadata/y = 0.092
 
-[node name="K14" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1242856035]
+[node name="K14" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=531461536]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.041, 0.085, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("67_oys7j")
 metadata/y = 0.085
 
-[node name="K15" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1291152194]
+[node name="K15" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=763784442]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0635, 0.092, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("68_o4mhr")
 metadata/y = 0.092
 
-[node name="K16" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1050519738]
+[node name="K16" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1802919114]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0855, 0.085, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("67_oys7j")
 metadata/y = 0.085
 
-[node name="K17" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=751504502]
+[node name="K17" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=2121217608]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13, 0.085, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("67_oys7j")
 metadata/y = 0.085
 
-[node name="K18" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1035181813]
+[node name="K18" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=261275084]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1525, 0.092, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("68_o4mhr")
 metadata/y = 0.092
 
-[node name="K19" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=727872198]
+[node name="K19" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1620058726]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1745, 0.085, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("67_oys7j")
 metadata/y = 0.085
 
-[node name="K20" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=98190087]
+[node name="K20" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=464478775]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.197, 0.092, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("68_o4mhr")
 metadata/y = 0.092
 
-[node name="K21" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1734752502]
+[node name="K21" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1308818431]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.219, 0.085, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("67_oys7j")
 metadata/y = 0.085
 
-[node name="K22" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1689502940]
+[node name="K22" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1332490933]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2415, 0.092, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("68_o4mhr")
 metadata/y = 0.092
 
-[node name="K23" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1431200070]
+[node name="K23" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=2001469496]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2635, 0.085, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("67_oys7j")
 metadata/y = 0.085
 
-[node name="K24" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=362846055]
+[node name="K24" type="MeshInstance3D" parent="Lounge/Synth/Keys" unique_id=1870358342]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.308, 0.085, 0.02)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("67_oys7j")
 metadata/y = 0.085
 
-[node name="bottle_a" type="MeshInstance3D" parent="Lounge" unique_id=1056424621]
+[node name="bottle_a" type="MeshInstance3D" parent="Lounge" unique_id=1536349174]
 transform = Transform3D(0.77615005, 0, -0.63054824, 0, 1, 0, 0.63054824, 0, 0.77615005, 12.9431505, 0.987, -5.306253)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c" type="MeshInstance3D" parent="Lounge" unique_id=1171744377]
+[node name="bottle_c" type="MeshInstance3D" parent="Lounge" unique_id=515103358]
 transform = Transform3D(0.11624272, 0, -0.99322087, 0, 1, 0, 0.99322087, 0, 0.11624272, 13.304699, 0.987, -5.3044314)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b" type="MeshInstance3D" parent="Lounge" unique_id=2032538482]
+[node name="bottle_b" type="MeshInstance3D" parent="Lounge" unique_id=1754499038]
 transform = Transform3D(0.96372265, 0, 0.26690573, 0, 1, 0, -0.26690573, 0, 0.96372265, 13.6796465, 0.987, -5.281248)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a2" type="MeshInstance3D" parent="Lounge" unique_id=933726913]
+[node name="bottle_a2" type="MeshInstance3D" parent="Lounge" unique_id=174780722]
 transform = Transform3D(-0.8786838, 0, -0.4774042, 0, 1, 0, 0.4774042, 0, -0.8786838, 14.120757, 0.987, -5.336209)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c2" type="MeshInstance3D" parent="Lounge" unique_id=1252251727]
+[node name="bottle_c2" type="MeshInstance3D" parent="Lounge" unique_id=2069042035]
 transform = Transform3D(0.070263155, 0, -0.9975285, 0, 1, 0, 0.9975285, 0, 0.070263155, 14.4727, 0.987, -5.3509126)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b2" type="MeshInstance3D" parent="Lounge" unique_id=1964480799]
+[node name="bottle_b2" type="MeshInstance3D" parent="Lounge" unique_id=609722973]
 transform = Transform3D(-0.3102331, 0, 0.9506605, 0, 1, 0, -0.9506605, 0, -0.3102331, 14.8977, 0.987, -5.3257756)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a3" type="MeshInstance3D" parent="Lounge" unique_id=788653399]
+[node name="bottle_a3" type="MeshInstance3D" parent="Lounge" unique_id=854238670]
 transform = Transform3D(-0.99043757, 0, -0.13796158, 0, 1, 0, 0.13796158, 0, -0.99043757, 15.218268, 0.987, -5.3582134)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c3" type="MeshInstance3D" parent="Lounge" unique_id=870084522]
+[node name="bottle_c3" type="MeshInstance3D" parent="Lounge" unique_id=703065508]
 transform = Transform3D(-0.74865544, 0, -0.6629593, 0, 1, 0, 0.6629593, 0, -0.74865544, 15.609882, 0.987, -5.377501)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b3" type="MeshInstance3D" parent="Lounge" unique_id=469385058]
+[node name="bottle_b3" type="MeshInstance3D" parent="Lounge" unique_id=914764533]
 transform = Transform3D(0.4547056, 0, -0.8906418, 0, 1, 0, 0.8906418, 0, 0.4547056, 16.032234, 0.987, -5.341567)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a4" type="MeshInstance3D" parent="Lounge" unique_id=2103000028]
+[node name="bottle_a4" type="MeshInstance3D" parent="Lounge" unique_id=413162908]
 transform = Transform3D(-0.95926654, 0, 0.28250253, 0, 1, 0, -0.28250253, 0, -0.95926654, 16.327045, 0.987, -5.3784027)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c4" type="MeshInstance3D" parent="Lounge" unique_id=1957493907]
+[node name="bottle_c4" type="MeshInstance3D" parent="Lounge" unique_id=2116401775]
 transform = Transform3D(-0.8445824, 0, 0.53542566, 0, 1, 0, -0.53542566, 0, -0.8445824, 16.734695, 0.987, -5.326652)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b4" type="MeshInstance3D" parent="Lounge" unique_id=1894562074]
+[node name="bottle_b4" type="MeshInstance3D" parent="Lounge" unique_id=1464779373]
 transform = Transform3D(-0.9277944, 0, 0.37309197, 0, 1, 0, -0.37309197, 0, -0.9277944, 17.165274, 0.987, -5.3585205)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a5" type="MeshInstance3D" parent="Lounge" unique_id=22359077]
+[node name="bottle_a5" type="MeshInstance3D" parent="Lounge" unique_id=677780581]
 transform = Transform3D(0.16150624, 0, 0.9868717, 0, 1, 0, -0.9868717, 0, 0.16150624, 17.55654, 0.987, -5.3756976)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c5" type="MeshInstance3D" parent="Lounge" unique_id=529575240]
+[node name="bottle_c5" type="MeshInstance3D" parent="Lounge" unique_id=2034624410]
 transform = Transform3D(-0.17140777, 0, 0.98520017, 0, 1, 0, -0.98520017, 0, -0.17140777, 17.863995, 0.987, -5.347207)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b5" type="MeshInstance3D" parent="Lounge" unique_id=1549931753]
+[node name="bottle_b5" type="MeshInstance3D" parent="Lounge" unique_id=1117161152]
 transform = Transform3D(0.32120863, 0, 0.94700843, 0, 1, 0, -0.94700843, 0, 0.32120863, 18.25157, 0.987, -5.288656)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_c6" type="MeshInstance3D" parent="Lounge" unique_id=718859261]
+[node name="bottle_c6" type="MeshInstance3D" parent="Lounge" unique_id=2038578080]
 transform = Transform3D(0.20622104, 0, 0.97850543, 0, 1, 0, -0.97850543, 0, 0.20622104, 12.965238, 1.457, -5.3678937)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b6" type="MeshInstance3D" parent="Lounge" unique_id=1105858336]
+[node name="bottle_b6" type="MeshInstance3D" parent="Lounge" unique_id=1354720149]
 transform = Transform3D(-0.8770357, 0, -0.4804252, 0, 1, 0, 0.4804252, 0, -0.8770357, 13.36962, 1.457, -5.3653364)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a6" type="MeshInstance3D" parent="Lounge" unique_id=138997571]
+[node name="bottle_a6" type="MeshInstance3D" parent="Lounge" unique_id=1684219549]
 transform = Transform3D(0.10489226, 0, 0.9944836, 0, 1, 0, -0.9944836, 0, 0.10489226, 13.684464, 1.457, -5.3422704)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c7" type="MeshInstance3D" parent="Lounge" unique_id=2073558384]
+[node name="bottle_c7" type="MeshInstance3D" parent="Lounge" unique_id=422058606]
 transform = Transform3D(0.5784134, 0, 0.8157438, 0, 1, 0, -0.8157438, 0, 0.5784134, 14.11926, 1.457, -5.3122153)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b7" type="MeshInstance3D" parent="Lounge" unique_id=1681608132]
+[node name="bottle_b7" type="MeshInstance3D" parent="Lounge" unique_id=956001697]
 transform = Transform3D(-0.07918641, 0, -0.99685985, 0, 1, 0, 0.99685985, 0, -0.07918641, 14.503782, 1.457, -5.3463473)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a7" type="MeshInstance3D" parent="Lounge" unique_id=1686113983]
+[node name="bottle_a7" type="MeshInstance3D" parent="Lounge" unique_id=657220506]
 transform = Transform3D(-0.82999086, 0, 0.557777, 0, 1, 0, -0.557777, 0, -0.82999086, 14.874958, 1.457, -5.297342)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c8" type="MeshInstance3D" parent="Lounge" unique_id=530277055]
+[node name="bottle_c8" type="MeshInstance3D" parent="Lounge" unique_id=156968441]
 transform = Transform3D(0.95757, 0, -0.28820068, 0, 1, 0, 0.28820068, 0, 0.95757, 15.239098, 1.457, -5.3747535)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b8" type="MeshInstance3D" parent="Lounge" unique_id=552896883]
+[node name="bottle_b8" type="MeshInstance3D" parent="Lounge" unique_id=1393720888]
 transform = Transform3D(0.9527421, 0, -0.3037803, 0, 1, 0, 0.3037803, 0, 0.9527421, 15.580998, 1.457, -5.299884)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a8" type="MeshInstance3D" parent="Lounge" unique_id=1920774559]
+[node name="bottle_a8" type="MeshInstance3D" parent="Lounge" unique_id=1322084964]
 transform = Transform3D(-0.9524089, 0, 0.30482325, 0, 1, 0, -0.30482325, 0, -0.9524089, 16.039112, 1.457, -5.3002915)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c9" type="MeshInstance3D" parent="Lounge" unique_id=789765436]
+[node name="bottle_c9" type="MeshInstance3D" parent="Lounge" unique_id=1106346917]
 transform = Transform3D(-0.84529394, 0, 0.5343016, 0, 1, 0, -0.5343016, 0, -0.84529394, 16.409727, 1.457, -5.286117)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b9" type="MeshInstance3D" parent="Lounge" unique_id=680700369]
+[node name="bottle_b9" type="MeshInstance3D" parent="Lounge" unique_id=660859792]
 transform = Transform3D(0.86325943, 0, -0.5047605, 0, 1, 0, 0.5047605, 0, 0.86325943, 16.71102, 1.457, -5.3048844)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a9" type="MeshInstance3D" parent="Lounge" unique_id=961969666]
+[node name="bottle_a9" type="MeshInstance3D" parent="Lounge" unique_id=821476286]
 transform = Transform3D(-0.080477774, 0, 0.9967564, 0, 1, 0, -0.9967564, 0, -0.080477774, 17.172953, 1.457, -5.2928877)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c10" type="MeshInstance3D" parent="Lounge" unique_id=1563119029]
+[node name="bottle_c10" type="MeshInstance3D" parent="Lounge" unique_id=4025327]
 transform = Transform3D(-0.15144737, 0, -0.9884653, 0, 1, 0, 0.9884653, 0, -0.15144737, 17.47799, 1.457, -5.37633)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b10" type="MeshInstance3D" parent="Lounge" unique_id=1675938899]
+[node name="bottle_b10" type="MeshInstance3D" parent="Lounge" unique_id=1631448145]
 transform = Transform3D(-0.4043318, 0, 0.91461235, 0, 1, 0, -0.91461235, 0, -0.4043318, 17.897518, 1.457, -5.350946)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a10" type="MeshInstance3D" parent="Lounge" unique_id=225227886]
+[node name="bottle_a10" type="MeshInstance3D" parent="Lounge" unique_id=648199843]
 transform = Transform3D(-0.9093218, 0, -0.41609365, 0, 1, 0, 0.41609365, 0, -0.9093218, 18.27619, 1.457, -5.375407)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_b11" type="MeshInstance3D" parent="Lounge" unique_id=801145392]
+[node name="bottle_b11" type="MeshInstance3D" parent="Lounge" unique_id=2124719290]
 transform = Transform3D(-0.99679536, 0, 0.07999367, 0, 1, 0, -0.07999367, 0, -0.99679536, 12.962585, 1.897, -5.318842)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a11" type="MeshInstance3D" parent="Lounge" unique_id=1687015861]
+[node name="bottle_a11" type="MeshInstance3D" parent="Lounge" unique_id=1150448554]
 transform = Transform3D(0.6668128, 0, 0.7452253, 0, 1, 0, -0.7452253, 0, 0.6668128, 13.314757, 1.897, -5.3601885)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c11" type="MeshInstance3D" parent="Lounge" unique_id=317957565]
+[node name="bottle_c11" type="MeshInstance3D" parent="Lounge" unique_id=967365960]
 transform = Transform3D(-0.0931655, 0, -0.99565065, 0, 1, 0, 0.99565065, 0, -0.0931655, 13.682464, 1.897, -5.2848177)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b12" type="MeshInstance3D" parent="Lounge" unique_id=178011756]
+[node name="bottle_b12" type="MeshInstance3D" parent="Lounge" unique_id=1956160284]
 transform = Transform3D(-0.8917038, 0, 0.45261943, 0, 1, 0, -0.45261943, 0, -0.8917038, 14.0480995, 1.897, -5.303626)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a12" type="MeshInstance3D" parent="Lounge" unique_id=1063562393]
+[node name="bottle_a12" type="MeshInstance3D" parent="Lounge" unique_id=296192534]
 transform = Transform3D(0.09053923, 0, 0.9958929, 0, 1, 0, -0.9958929, 0, 0.09053923, 14.484425, 1.897, -5.3769274)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c12" type="MeshInstance3D" parent="Lounge" unique_id=596748845]
+[node name="bottle_c12" type="MeshInstance3D" parent="Lounge" unique_id=1600101240]
 transform = Transform3D(0.92984295, 0, 0.3679566, 0, 1, 0, -0.3679566, 0, 0.92984295, 14.850074, 1.897, -5.3405952)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b13" type="MeshInstance3D" parent="Lounge" unique_id=122337001]
+[node name="bottle_b13" type="MeshInstance3D" parent="Lounge" unique_id=752407850]
 transform = Transform3D(0.93927497, 0, 0.3431655, 0, 1, 0, -0.3431655, 0, 0.93927497, 15.253695, 1.897, -5.3799644)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a13" type="MeshInstance3D" parent="Lounge" unique_id=834092206]
+[node name="bottle_a13" type="MeshInstance3D" parent="Lounge" unique_id=1248218121]
 transform = Transform3D(-0.11061681, 0, -0.9938631, 0, 1, 0, 0.9938631, 0, -0.11061681, 15.610741, 1.897, -5.3714323)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c13" type="MeshInstance3D" parent="Lounge" unique_id=452062801]
+[node name="bottle_c13" type="MeshInstance3D" parent="Lounge" unique_id=1804812143]
 transform = Transform3D(0.9169924, 0, -0.39890462, 0, 1, 0, 0.39890462, 0, 0.9169924, 16.038683, 1.897, -5.3114)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b14" type="MeshInstance3D" parent="Lounge" unique_id=416451750]
+[node name="bottle_b14" type="MeshInstance3D" parent="Lounge" unique_id=200546400]
 transform = Transform3D(-0.65682876, 0, 0.75403976, 0, 1, 0, -0.75403976, 0, -0.65682876, 16.417698, 1.897, -5.300316)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a14" type="MeshInstance3D" parent="Lounge" unique_id=493528883]
+[node name="bottle_a14" type="MeshInstance3D" parent="Lounge" unique_id=1485833558]
 transform = Transform3D(-0.959188, 0, -0.2827691, 0, 1, 0, 0.2827691, 0, -0.959188, 16.769121, 1.897, -5.287206)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c14" type="MeshInstance3D" parent="Lounge" unique_id=1484292181]
+[node name="bottle_c14" type="MeshInstance3D" parent="Lounge" unique_id=1507776731]
 transform = Transform3D(-0.25239655, 0, 0.9676239, 0, 1, 0, -0.9676239, 0, -0.25239655, 17.098831, 1.897, -5.32259)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b15" type="MeshInstance3D" parent="Lounge" unique_id=412805836]
+[node name="bottle_b15" type="MeshInstance3D" parent="Lounge" unique_id=2012584552]
 transform = Transform3D(0.20656426, 0, -0.978433, 0, 1, 0, 0.978433, 0, 0.20656426, 17.462645, 1.897, -5.340032)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a15" type="MeshInstance3D" parent="Lounge" unique_id=1163226597]
+[node name="bottle_a15" type="MeshInstance3D" parent="Lounge" unique_id=409982012]
 transform = Transform3D(0.62861824, 0, -0.777714, 0, 1, 0, 0.777714, 0, 0.62861824, 17.890308, 1.897, -5.355996)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c15" type="MeshInstance3D" parent="Lounge" unique_id=1267500899]
+[node name="bottle_c15" type="MeshInstance3D" parent="Lounge" unique_id=604359896]
 transform = Transform3D(-0.38276154, 0, -0.9238472, 0, 1, 0, 0.9238472, 0, -0.38276154, 18.307707, 1.897, -5.2973213)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_a16" type="MeshInstance3D" parent="Lounge" unique_id=1142019911]
+[node name="bottle_a16" type="MeshInstance3D" parent="Lounge" unique_id=1055706868]
 transform = Transform3D(0.3260411, 0, -0.9453556, 0, 1, 0, 0.9453556, 0, 0.3260411, 12.948454, 2.337, -5.3128242)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c16" type="MeshInstance3D" parent="Lounge" unique_id=1651452075]
+[node name="bottle_c16" type="MeshInstance3D" parent="Lounge" unique_id=577929125]
 transform = Transform3D(0.10306621, 0, -0.9946745, 0, 1, 0, 0.9946745, 0, 0.10306621, 13.352915, 2.337, -5.3080134)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b16" type="MeshInstance3D" parent="Lounge" unique_id=1919000185]
+[node name="bottle_b16" type="MeshInstance3D" parent="Lounge" unique_id=173468991]
 transform = Transform3D(0.62469053, 0, 0.7808724, 0, 1, 0, -0.7808724, 0, 0.62469053, 13.664468, 2.337, -5.302637)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a17" type="MeshInstance3D" parent="Lounge" unique_id=1734043013]
+[node name="bottle_a17" type="MeshInstance3D" parent="Lounge" unique_id=1018366471]
 transform = Transform3D(0.99992466, 0, 0.0122764, 0, 1, 0, -0.0122764, 0, 0.99992466, 14.11061, 2.337, -5.31995)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c17" type="MeshInstance3D" parent="Lounge" unique_id=1150591901]
+[node name="bottle_c17" type="MeshInstance3D" parent="Lounge" unique_id=1262185970]
 transform = Transform3D(0.62752324, 0, -0.77859783, 0, 1, 0, 0.77859783, 0, 0.62752324, 14.480645, 2.337, -5.3569937)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b17" type="MeshInstance3D" parent="Lounge" unique_id=792029932]
+[node name="bottle_b17" type="MeshInstance3D" parent="Lounge" unique_id=2004680423]
 transform = Transform3D(-0.9288281, 0, 0.37051085, 0, 1, 0, -0.37051085, 0, -0.9288281, 14.805801, 2.337, -5.350918)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a18" type="MeshInstance3D" parent="Lounge" unique_id=1497977463]
+[node name="bottle_a18" type="MeshInstance3D" parent="Lounge" unique_id=1313249555]
 transform = Transform3D(-0.9351929, 0, -0.3541387, 0, 1, 0, 0.3541387, 0, -0.9351929, 15.217828, 2.337, -5.372492)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c18" type="MeshInstance3D" parent="Lounge" unique_id=893936889]
+[node name="bottle_c18" type="MeshInstance3D" parent="Lounge" unique_id=1847607769]
 transform = Transform3D(-0.6012575, 0, -0.79905534, 0, 1, 0, 0.79905534, 0, -0.6012575, 15.562495, 2.337, -5.3633647)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b18" type="MeshInstance3D" parent="Lounge" unique_id=1379832966]
+[node name="bottle_b18" type="MeshInstance3D" parent="Lounge" unique_id=262386608]
 transform = Transform3D(0.7330572, 0, -0.680167, 0, 1, 0, 0.680167, 0, 0.7330572, 15.976286, 2.337, -5.300999)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a19" type="MeshInstance3D" parent="Lounge" unique_id=1854767180]
+[node name="bottle_a19" type="MeshInstance3D" parent="Lounge" unique_id=341644976]
 transform = Transform3D(0.6957868, 0, 0.7182484, 0, 1, 0, -0.7182484, 0, 0.6957868, 16.39806, 2.337, -5.344205)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c19" type="MeshInstance3D" parent="Lounge" unique_id=164758225]
+[node name="bottle_c19" type="MeshInstance3D" parent="Lounge" unique_id=889446178]
 transform = Transform3D(0.72993326, 0, 0.68351847, 0, 1, 0, -0.68351847, 0, 0.72993326, 16.730742, 2.337, -5.32078)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b19" type="MeshInstance3D" parent="Lounge" unique_id=552073870]
+[node name="bottle_b19" type="MeshInstance3D" parent="Lounge" unique_id=568572535]
 transform = Transform3D(0.95061207, 0, 0.3103816, 0, 1, 0, -0.3103816, 0, 0.95061207, 17.140324, 2.337, -5.3064632)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="bottle_a20" type="MeshInstance3D" parent="Lounge" unique_id=824664498]
+[node name="bottle_a20" type="MeshInstance3D" parent="Lounge" unique_id=506272656]
 transform = Transform3D(0.8326439, 0, -0.5538087, 0, 1, 0, 0.5538087, 0, 0.8326439, 17.558104, 2.337, -5.3581815)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("22_od2hc")
 
-[node name="bottle_c20" type="MeshInstance3D" parent="Lounge" unique_id=749759792]
+[node name="bottle_c20" type="MeshInstance3D" parent="Lounge" unique_id=402636232]
 transform = Transform3D(-0.36656845, 0, -0.9303911, 0, 1, 0, 0.9303911, 0, -0.36656845, 17.904978, 2.337, -5.2975883)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("24_wh3ca")
 
-[node name="bottle_b20" type="MeshInstance3D" parent="Lounge" unique_id=469681173]
+[node name="bottle_b20" type="MeshInstance3D" parent="Lounge" unique_id=801784530]
 transform = Transform3D(-0.25980544, 0, -0.965661, 0, 1, 0, 0.965661, 0, -0.25980544, 18.251379, 2.337, -5.3683558)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("23_nyr6i")
 
-[node name="book" type="MeshInstance3D" parent="." unique_id=350158041]
+[node name="book" type="MeshInstance3D" parent="." unique_id=620713944]
 transform = Transform3D(0.9781476, 0, 0.2079117, 0, 1, 0, -0.2079117, 0, 0.9781476, 14.6, 1.128, -3.12)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("28_oq73a")
 
-[node name="picture_5" type="MeshInstance3D" parent="." unique_id=1592837554]
+[node name="picture_5" type="MeshInstance3D" parent="." unique_id=1215020678]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16.6, 1.75, 5.47)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("63_tfdju")
 
-[node name="Label3" type="Label3D" parent="." unique_id=288292345]
+[node name="Label3" type="Label3D" parent="." unique_id=1248899463]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13.7, 2.35, 5.46)
 pixel_size = 0.0027083333
 texture_filter = 5
@@ -2427,61 +2442,61 @@ font = ExtResource("69_nm1ln")
 font_size = 48
 outline_size = 0
 
-[node name="Office" type="Node3D" parent="." unique_id=699943561]
+[node name="Office" type="Node3D" parent="." unique_id=22285930]
 
-[node name="PC" type="Node3D" parent="Office" unique_id=2117648399]
+[node name="PC" type="Node3D" parent="Office" unique_id=297585257]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -7.72, 0.756, -12.95)
 
-[node name="monitor" type="MeshInstance3D" parent="Office/PC" unique_id=1321266346]
+[node name="monitor" type="MeshInstance3D" parent="Office/PC" unique_id=1046493594]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("56_gqngq")
 
-[node name="monitor_screen" type="MeshInstance3D" parent="Office/PC" unique_id=955795969]
+[node name="monitor_screen" type="MeshInstance3D" parent="Office/PC" unique_id=1239952786]
 layers = 2
 material_override = ExtResource("57_xv4js")
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("58_y84hb")
 
-[node name="keyboard" type="MeshInstance3D" parent="Office" unique_id=830182152]
+[node name="keyboard" type="MeshInstance3D" parent="Office" unique_id=1986057550]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -7.5, 0.757, -12.95)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("60_hc1b1")
 
-[node name="pc_case" type="MeshInstance3D" parent="Office" unique_id=1462501993]
+[node name="pc_case" type="MeshInstance3D" parent="Office" unique_id=1807891475]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -7.78, 0.02, -11.72)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("59_kdidi")
 
-[node name="Note_office_postit" type="Area3D" parent="Office" unique_id=1095433376]
+[node name="Note_office_postit" type="Area3D" parent="Office" unique_id=457733194]
 transform = Transform3D(-4.3545054e-08, -3.8096983e-09, 1, -0.08715574, 0.9961947, 0, -0.9961947, -0.08715574, -4.371139e-08, -7.505, 1.1, -12.8)
 script = ExtResource("61_euq7o")
 note = "office_postit"
 size = Vector2(0.075, 0.075)
 
-[node name="desk_lamp" type="MeshInstance3D" parent="Office" unique_id=1010277870]
+[node name="desk_lamp" type="MeshInstance3D" parent="Office" unique_id=369895589]
 transform = Transform3D(0.9396926, 0, 0.34202012, 0, 1, 0, -0.34202012, 0, 0.9396926, -7.86, 0.756, -13.45)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("54_ganio")
 
-[node name="safe_body" type="MeshInstance3D" parent="Office" unique_id=1302414788]
+[node name="safe_body" type="MeshInstance3D" parent="Office" unique_id=344183616]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8.98, 0, -11.32)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("70_uh6xc")
 
-[node name="SafeDoor" type="MeshInstance3D" parent="Office" unique_id=1915674757]
+[node name="SafeDoor" type="MeshInstance3D" parent="Office" unique_id=1175562811]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8.725, 0.03, -11.09)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("71_nndsw")
 
-[node name="SafeLoot" type="Node3D" parent="Office" unique_id=242493182]
+[node name="SafeLoot" type="Node3D" parent="Office" unique_id=1849781193]
 
-[node name="Pickup_farm_key" type="Node3D" parent="Office/SafeLoot" unique_id=5545320]
+[node name="Pickup_farm_key" type="Node3D" parent="Office/SafeLoot" unique_id=1655431634]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.35, 0, -11.32)
 script = ExtResource("72_7t7jg")
 kind = "item"
@@ -2492,21 +2507,21 @@ hidden_until = "never"
 lift = 0.45
 size = 1.2
 
-[node name="Farm" type="Node3D" parent="." unique_id=581477832]
+[node name="Farm" type="Node3D" parent="." unique_id=662909805]
 
-[node name="breaker_plate" type="MeshInstance3D" parent="Farm" unique_id=1376132860]
+[node name="breaker_plate" type="MeshInstance3D" parent="Farm" unique_id=620141504]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.055, -3.62, -11.1)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("73_irer3")
 
-[node name="Lever0" type="MeshInstance3D" parent="Farm" unique_id=1599900811]
+[node name="Lever0" type="MeshInstance3D" parent="Farm" unique_id=1365989694]
 transform = Transform3D(-4.371139e-08, -0.52991927, 0.8480481, 0, 0.8480481, 0.52991927, -1, 2.3163507e-08, -3.706936e-08, -9.045, -3.62, -11.1)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("74_lp4rc")
 
-[node name="Label" type="Label3D" parent="Farm" unique_id=942333750]
+[node name="Label" type="Label3D" parent="Farm" unique_id=122014170]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.045, -3.82, -11.1)
 pixel_size = 0.00054166664
 texture_filter = 5
@@ -2516,19 +2531,19 @@ font = ExtResource("75_5knk0")
 font_size = 48
 outline_size = 0
 
-[node name="breaker_plate2" type="MeshInstance3D" parent="Farm" unique_id=1178351749]
+[node name="breaker_plate2" type="MeshInstance3D" parent="Farm" unique_id=1062534338]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.055, -3.62, -11.3)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("73_irer3")
 
-[node name="Lever1" type="MeshInstance3D" parent="Farm" unique_id=2036007728]
+[node name="Lever1" type="MeshInstance3D" parent="Farm" unique_id=908970082]
 transform = Transform3D(-4.371139e-08, -0.52991927, 0.8480481, 0, 0.8480481, 0.52991927, -1, 2.3163507e-08, -3.706936e-08, -9.045, -3.62, -11.3)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("74_lp4rc")
 
-[node name="Label2" type="Label3D" parent="Farm" unique_id=256707712]
+[node name="Label2" type="Label3D" parent="Farm" unique_id=1011748304]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.045, -3.82, -11.3)
 pixel_size = 0.00054166664
 texture_filter = 5
@@ -2538,19 +2553,19 @@ font = ExtResource("75_5knk0")
 font_size = 48
 outline_size = 0
 
-[node name="breaker_plate3" type="MeshInstance3D" parent="Farm" unique_id=1400690895]
+[node name="breaker_plate3" type="MeshInstance3D" parent="Farm" unique_id=524142856]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.055, -3.62, -11.5)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("73_irer3")
 
-[node name="Lever2" type="MeshInstance3D" parent="Farm" unique_id=1019383474]
+[node name="Lever2" type="MeshInstance3D" parent="Farm" unique_id=981147923]
 transform = Transform3D(-4.371139e-08, -0.52991927, 0.8480481, 0, 0.8480481, 0.52991927, -1, 2.3163507e-08, -3.706936e-08, -9.045, -3.62, -11.5)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("74_lp4rc")
 
-[node name="Label3" type="Label3D" parent="Farm" unique_id=1688804927]
+[node name="Label3" type="Label3D" parent="Farm" unique_id=1442617233]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.045, -3.82, -11.5)
 pixel_size = 0.00054166664
 texture_filter = 5
@@ -2560,19 +2575,19 @@ font = ExtResource("75_5knk0")
 font_size = 48
 outline_size = 0
 
-[node name="breaker_plate4" type="MeshInstance3D" parent="Farm" unique_id=999588064]
+[node name="breaker_plate4" type="MeshInstance3D" parent="Farm" unique_id=768195385]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.055, -3.62, -11.7)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("73_irer3")
 
-[node name="Lever3" type="MeshInstance3D" parent="Farm" unique_id=730859481]
+[node name="Lever3" type="MeshInstance3D" parent="Farm" unique_id=1365126180]
 transform = Transform3D(-4.371139e-08, -0.52991927, 0.8480481, 0, 0.8480481, 0.52991927, -1, 2.3163507e-08, -3.706936e-08, -9.045, -3.62, -11.7)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("74_lp4rc")
 
-[node name="Label4" type="Label3D" parent="Farm" unique_id=2094486701]
+[node name="Label4" type="Label3D" parent="Farm" unique_id=480051778]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.045, -3.82, -11.7)
 pixel_size = 0.00054166664
 texture_filter = 5
@@ -2582,19 +2597,19 @@ font = ExtResource("75_5knk0")
 font_size = 48
 outline_size = 0
 
-[node name="breaker_plate5" type="MeshInstance3D" parent="Farm" unique_id=624716903]
+[node name="breaker_plate5" type="MeshInstance3D" parent="Farm" unique_id=1592418556]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.055, -3.62, -11.9)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("73_irer3")
 
-[node name="Lever4" type="MeshInstance3D" parent="Farm" unique_id=2021457571]
+[node name="Lever4" type="MeshInstance3D" parent="Farm" unique_id=868456156]
 transform = Transform3D(-4.371139e-08, -0.52991927, 0.8480481, 0, 0.8480481, 0.52991927, -1, 2.3163507e-08, -3.706936e-08, -9.045, -3.62, -11.9)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("74_lp4rc")
 
-[node name="Label5" type="Label3D" parent="Farm" unique_id=1802341954]
+[node name="Label5" type="Label3D" parent="Farm" unique_id=594848231]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.045, -3.82, -11.9)
 pixel_size = 0.00054166664
 texture_filter = 5
@@ -2604,7 +2619,7 @@ font = ExtResource("75_5knk0")
 font_size = 48
 outline_size = 0
 
-[node name="Label6" type="Label3D" parent="Farm" unique_id=1915131141]
+[node name="Label6" type="Label3D" parent="Farm" unique_id=644821015]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.045, -3.22, -11.5)
 pixel_size = 0.0015625
 texture_filter = 5
@@ -2614,21 +2629,21 @@ font = ExtResource("46_gfhau")
 font_size = 48
 outline_size = 0
 
-[node name="SettingsBox" type="Node3D" parent="Farm" unique_id=2004219550]
+[node name="SettingsBox" type="Node3D" parent="Farm" unique_id=1003336314]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2, -4.08, -15.1)
 
-[node name="settings_box" type="MeshInstance3D" parent="Farm/SettingsBox" unique_id=1466331915]
+[node name="settings_box" type="MeshInstance3D" parent="Farm/SettingsBox" unique_id=623554601]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("76_0s65k")
 
-[node name="settings_screen" type="MeshInstance3D" parent="Farm/SettingsBox" unique_id=1930928117]
+[node name="settings_screen" type="MeshInstance3D" parent="Farm/SettingsBox" unique_id=1888008599]
 layers = 2
 material_override = SubResource("ShaderMaterial_kgrto")
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("78_464qv")
 
-[node name="Label7" type="Label3D" parent="Farm" unique_id=1295315593]
+[node name="Label7" type="Label3D" parent="Farm" unique_id=1142002105]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2, -3.5, -14.9)
 pixel_size = 0.0011458333
 texture_filter = 5
@@ -2638,7 +2653,7 @@ font = ExtResource("46_gfhau")
 font_size = 48
 outline_size = 0
 
-[node name="Note_farm_log" type="Area3D" parent="Farm" unique_id=596246476]
+[node name="Note_farm_log" type="Area3D" parent="Farm" unique_id=1137040968]
 transform = Transform3D(0.9781476, -0.2079117, -9.088109e-09, 0, -4.371139e-08, 1, -0.2079117, -0.9781476, -4.275619e-08, 1.45, -4.07, -14.98)
 script = ExtResource("61_euq7o")
 note = "farm_log"
@@ -2646,112 +2661,112 @@ size = Vector2(0.2, 0.27)
 color = Color(0.94, 0.93, 0.84, 1)
 curl = false
 
-[node name="Pickup_antialias" type="Node3D" parent="Farm" unique_id=327450660]
+[node name="Pickup_antialias" type="Node3D" parent="Farm" unique_id=1069300692]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6, -5, -14.9)
 script = ExtResource("72_7t7jg")
 kind = "antialias"
 
-[node name="Pickup_rays" type="Node3D" parent="Farm" unique_id=1059224901]
+[node name="Pickup_rays" type="Node3D" parent="Farm" unique_id=1582564414]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, -5, -8)
 script = ExtResource("72_7t7jg")
 
-[node name="Leds" type="MultiMeshInstance3D" parent="Farm" unique_id=1307864740]
+[node name="Leds" type="MultiMeshInstance3D" parent="Farm" unique_id=548391601]
 layers = 2
 material_override = SubResource("ShaderMaterial_nbk07")
 cast_shadow = 0
 multimesh = SubResource("MultiMesh_rm66j")
 
-[node name="Lift" type="Node3D" parent="." unique_id=854998345]
+[node name="Lift" type="Node3D" parent="." unique_id=262914159]
 
-[node name="Floor0" type="Node3D" parent="Lift" unique_id=1969660171]
+[node name="Floor0" type="Node3D" parent="Lift" unique_id=2064564441]
 
-[node name="A" type="AnimatableBody3D" parent="Lift/Floor0" unique_id=73347499]
+[node name="A" type="AnimatableBody3D" parent="Lift/Floor0" unique_id=521454682]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.93, 0.01, -11.2725)
 sync_to_physics = false
 metadata/z = -11.2725
 metadata/surf = "metal"
 
-[node name="lift_panel" type="MeshInstance3D" parent="Lift/Floor0/A" unique_id=1253812253]
+[node name="lift_panel" type="MeshInstance3D" parent="Lift/Floor0/A" unique_id=440600247]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("80_up6e3")
 
-[node name="Shape" type="CollisionShape3D" parent="Lift/Floor0/A" unique_id=1216298254]
+[node name="Shape" type="CollisionShape3D" parent="Lift/Floor0/A" unique_id=1398963551]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.065, 0)
 shape = SubResource("BoxShape3D_j700u")
 
-[node name="B" type="AnimatableBody3D" parent="Lift/Floor0" unique_id=1098777335]
+[node name="B" type="AnimatableBody3D" parent="Lift/Floor0" unique_id=1652642650]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.93, 0.01, -11.8275)
 sync_to_physics = false
 metadata/z = -11.8275
 metadata/surf = "metal"
 
-[node name="lift_panel" type="MeshInstance3D" parent="Lift/Floor0/B" unique_id=2054098314]
+[node name="lift_panel" type="MeshInstance3D" parent="Lift/Floor0/B" unique_id=1355361400]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("80_up6e3")
 
-[node name="Shape" type="CollisionShape3D" parent="Lift/Floor0/B" unique_id=1312592841]
+[node name="Shape" type="CollisionShape3D" parent="Lift/Floor0/B" unique_id=862594362]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.065, 0)
 shape = SubResource("BoxShape3D_yxdub")
 
-[node name="breaker_plate" type="MeshInstance3D" parent="Lift" unique_id=745198792]
+[node name="breaker_plate" type="MeshInstance3D" parent="Lift" unique_id=726686757]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.79, 1.12, -10.8)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("73_irer3")
 
-[node name="keypad" type="MeshInstance3D" parent="Lift" unique_id=1217627563]
+[node name="keypad" type="MeshInstance3D" parent="Lift" unique_id=396273768]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4.52, 1.3, -10.745)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("55_xo7fa")
 
-[node name="Floor1" type="Node3D" parent="Lift" unique_id=1726309410]
+[node name="Floor1" type="Node3D" parent="Lift" unique_id=1075032359]
 
-[node name="A" type="AnimatableBody3D" parent="Lift/Floor1" unique_id=1881420186]
+[node name="A" type="AnimatableBody3D" parent="Lift/Floor1" unique_id=98637253]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.93, -4.99, -11.2725)
 sync_to_physics = false
 metadata/z = -11.2725
 metadata/surf = "metal"
 
-[node name="lift_panel" type="MeshInstance3D" parent="Lift/Floor1/A" unique_id=2030772795]
+[node name="lift_panel" type="MeshInstance3D" parent="Lift/Floor1/A" unique_id=1008330246]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("80_up6e3")
 
-[node name="Shape" type="CollisionShape3D" parent="Lift/Floor1/A" unique_id=1794857470]
+[node name="Shape" type="CollisionShape3D" parent="Lift/Floor1/A" unique_id=792684147]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.065, 0)
 shape = SubResource("BoxShape3D_yx34t")
 
-[node name="B" type="AnimatableBody3D" parent="Lift/Floor1" unique_id=1039838306]
+[node name="B" type="AnimatableBody3D" parent="Lift/Floor1" unique_id=2009449623]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.93, -4.99, -11.8275)
 sync_to_physics = false
 metadata/z = -11.8275
 metadata/surf = "metal"
 
-[node name="lift_panel" type="MeshInstance3D" parent="Lift/Floor1/B" unique_id=335340536]
+[node name="lift_panel" type="MeshInstance3D" parent="Lift/Floor1/B" unique_id=184880035]
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("80_up6e3")
 
-[node name="Shape" type="CollisionShape3D" parent="Lift/Floor1/B" unique_id=708564424]
+[node name="Shape" type="CollisionShape3D" parent="Lift/Floor1/B" unique_id=240348830]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.065, 0)
 shape = SubResource("BoxShape3D_ls5ad")
 
-[node name="breaker_plate2" type="MeshInstance3D" parent="Lift" unique_id=1946041690]
+[node name="breaker_plate2" type="MeshInstance3D" parent="Lift" unique_id=1178234875]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.79, -3.88, -10.8)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("73_irer3")
 
-[node name="keypad2" type="MeshInstance3D" parent="Lift" unique_id=1050499033]
+[node name="keypad2" type="MeshInstance3D" parent="Lift" unique_id=1191811246]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4.52, -3.7, -10.745)
 layers = 2
 instance_shader_parameters/use_probes = 1.0
 mesh = ExtResource("55_xo7fa")
 
-[node name="Label4" type="Label3D" parent="." unique_id=1892795278]
+[node name="Label4" type="Label3D" parent="." unique_id=1816736651]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.785, 2.36, -11.55)
 pixel_size = 0.0025
 texture_filter = 5
@@ -2761,98 +2776,98 @@ font = ExtResource("69_nm1ln")
 font_size = 48
 outline_size = 0
 
-[node name="Guests" type="Node3D" parent="." unique_id=376544686]
+[node name="Guests" type="Node3D" parent="." unique_id=32728552]
 
-[node name="MrLathe" type="Node3D" parent="Guests" unique_id=310491243]
+[node name="MrLathe" type="Node3D" parent="Guests" unique_id=1813248423]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12.15)
 script = ExtResource("81_ee3ia")
 
-[node name="Ior" type="Node3D" parent="Guests" unique_id=576643060]
+[node name="Ior" type="Node3D" parent="Guests" unique_id=1758912713]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16.05, 0.795, -2.4)
 script = ExtResource("82_rs1ya")
 
-[node name="Nurbs" type="Node3D" parent="Guests" unique_id=1971812904]
+[node name="Nurbs" type="Node3D" parent="Guests" unique_id=1991728587]
 transform = Transform3D(-0.81915206, 0, -0.5735764, 0, 1, 0, 0.5735764, 0, -0.81915206, -2.12, 0.288, 2.14)
 script = ExtResource("83_8ftck")
 spots = Array[NodePath]([NodePath("../../CatSpots/Spot"), NodePath("../../CatSpots/Spot2"), NodePath("../../CatSpots/Spot3"), NodePath("../../CatSpots/Spot4"), NodePath("../../CatSpots/Spot5"), NodePath("../../CatSpots/Spot6")])
 
-[node name="CatSpots" type="Node3D" parent="." unique_id=1679793590]
+[node name="CatSpots" type="Node3D" parent="." unique_id=541657162]
 
-[node name="Spot" type="Marker3D" parent="CatSpots" unique_id=1433149413]
+[node name="Spot" type="Marker3D" parent="CatSpots" unique_id=1527892582]
 transform = Transform3D(-0.81915206, 0, -0.5735764, 0, 1, 0, 0.5735764, 0, -0.81915206, -2.12, 0.288, 2.14)
 
-[node name="Spot2" type="Marker3D" parent="CatSpots" unique_id=788951984]
+[node name="Spot2" type="Marker3D" parent="CatSpots" unique_id=434339300]
 transform = Transform3D(0.90630776, 0, 0.42261827, 0, 1, 0, -0.42261827, 0, 0.90630776, -1.62, 1.116, -11.28)
 
-[node name="Spot3" type="Marker3D" parent="CatSpots" unique_id=19204787]
+[node name="Spot3" type="Marker3D" parent="CatSpots" unique_id=1425053079]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16.25, 0.545, 3.24)
 
-[node name="Spot4" type="Marker3D" parent="CatSpots" unique_id=43369340]
+[node name="Spot4" type="Marker3D" parent="CatSpots" unique_id=2091509040]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 4.6, -28.3)
 
-[node name="Spot5" type="Marker3D" parent="CatSpots" unique_id=1620418320]
+[node name="Spot5" type="Marker3D" parent="CatSpots" unique_id=983850094]
 transform = Transform3D(-0.9396926, 0, 0.3420202, 0, 1, 0, -0.3420202, 0, -0.9396926, 18.35, 1.122, -3.3)
 
-[node name="Spot6" type="Marker3D" parent="CatSpots" unique_id=1729959875]
+[node name="Spot6" type="Marker3D" parent="CatSpots" unique_id=738777480]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -4.08, -15.05)
 
-[node name="Lights" type="Node3D" parent="." unique_id=1452598278]
+[node name="Lights" type="Node3D" parent="." unique_id=496834566]
 
-[node name="Lamp" type="OmniLight3D" parent="Lights" unique_id=1906478660]
+[node name="Lamp" type="OmniLight3D" parent="Lights" unique_id=1731600375]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9, 0)
 light_color = Color(1, 0.95, 0.86, 1)
 light_energy = 1.6
 light_cull_mask = 18
 omni_range = 16.0
 
-[node name="Lamp2" type="OmniLight3D" parent="Lights" unique_id=1413623881]
+[node name="Lamp2" type="OmniLight3D" parent="Lights" unique_id=135910322]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, -11.2)
 light_color = Color(1, 0.92, 0.8, 1)
 light_energy = 0.7
 light_cull_mask = 18
 omni_range = 6.0
 
-[node name="Lamp3" type="OmniLight3D" parent="Lights" unique_id=1300837520]
+[node name="Lamp3" type="OmniLight3D" parent="Lights" unique_id=881898984]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.6, 2.3, -3)
 light_color = Color(1, 0.82, 0.6, 1)
 light_energy = 0.8
 light_cull_mask = 18
 omni_range = 6.0
 
-[node name="Lamp4" type="OmniLight3D" parent="Lights" unique_id=2064414522]
+[node name="Lamp4" type="OmniLight3D" parent="Lights" unique_id=1215873615]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.6, 1.8, 3.8)
 light_color = Color(1, 0.8, 0.56, 1)
 light_energy = 0.5
 light_cull_mask = 18
 
-[node name="Lamp5" type="OmniLight3D" parent="Lights" unique_id=2128387337]
+[node name="Lamp5" type="OmniLight3D" parent="Lights" unique_id=650320626]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.45, 7.1, -13.8)
 light_color = Color(1, 0.93, 0.8, 1)
 light_energy = 0.9
 light_cull_mask = 18
 omni_range = 6.0
 
-[node name="Lamp6" type="OmniLight3D" parent="Lights" unique_id=1817898363]
+[node name="Lamp6" type="OmniLight3D" parent="Lights" unique_id=1376320617]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, -2.2, -11.5)
 light_color = Color(0.9, 1, 0.92, 1)
 light_energy = 0.6
 light_cull_mask = 18
 omni_range = 9.0
 
-[node name="Lamp7" type="OmniLight3D" parent="Lights" unique_id=526358365]
+[node name="Lamp7" type="OmniLight3D" parent="Lights" unique_id=940908545]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.2, 2.4, 9.6)
 light_color = Color(1, 0.97, 0.92, 1)
 light_energy = 0.5
 light_cull_mask = 18
 
-[node name="Shaft" type="MeshInstance3D" parent="Lights" unique_id=281797574]
+[node name="Shaft" type="MeshInstance3D" parent="Lights" unique_id=305781422]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.2, 0)
 layers = 2
 material_override = SubResource("ShaderMaterial_in7oq")
 cast_shadow = 0
 mesh = SubResource("CylinderMesh_740n1")
 
-[node name="Player" type="CharacterBody3D" parent="." unique_id=142524444]
+[node name="Player" type="CharacterBody3D" parent="." unique_id=1567993985]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 7.6)
 script = ExtResource("85_8kmwv")
 can_fall_out = false

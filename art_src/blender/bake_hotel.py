@@ -1,4 +1,4 @@
-"""blender -b ../blend/hotel.blend -P bake_hotel.py -- lm <group> <size> <spp> <out.npy>   |   probes <spp> <out dir>"""
+"""blender -b ../blend/hotel.blend -P bake_hotel.py -- lm <group> <size> <spp> <out.npy>   |   geo <group> <size> <out.npz>   |   probes <spp> <out dir>"""
 import math, os, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bpy
@@ -22,8 +22,8 @@ def only(o):
     o.select_set(True); bpy.context.view_layer.objects.active = o
 
 
-if a[0] == "lm":
-    g, size, c.samples, out = int(a[1]), int(a[2]), int(a[3]), a[4]
+if a[0] in ("lm", "geo"):
+    g, size, c.samples, out = int(a[1]), int(a[2]), int(a[3]) if a[0] == "lm" else 1, a[-1]
     o = bpy.data.objects["hotel_%d" % g]
     img = bpy.data.images.new("lm", size, size, alpha=False, float_buffer=True, is_data=True)
     for s in o.material_slots:
@@ -33,8 +33,26 @@ if a[0] == "lm":
     o.data.uv_layers.active = o.data.uv_layers["Light"]
     o.data.uv_layers["Light"].active_render = True
     only(o)
+    px = np.empty(size * size * 4, np.float32)
+    if a[0] == "geo":                                                                  # where every texel is and which way it faces: guides for the denoiser
+        img.alpha_mode, G = "NONE", {}
+        for k, kw in (("n", {"type": "NORMAL", "normal_space": "OBJECT"}), ("p", {"type": "POSITION"})):
+            bpy.ops.object.bake(margin=0, use_clear=True, **kw); img.pixels.foreach_get(px); G[k] = px.reshape(size, size, 4)[::-1, :, :3].copy()
+        cov = G["n"].sum(-1) > 1e-4; G["n"] = np.where(cov[..., None], G["n"] * 2 - 1, 0)
+        me = o.data; me.calc_loop_triangles(); nt = len(me.loop_triangles); L = np.empty(nt * 3, np.int32); me.loop_triangles.foreach_get("loops", L)   # slivers thinner than a texel: no texel centre ever lands in them
+        uv = np.empty(len(me.loops) * 2, np.float32); me.uv_layers["Light"].data.foreach_get("uv", uv); uv = uv.reshape(-1, 2)[L].reshape(nt, 3, 2) * size
+        vi = np.empty(len(me.loops), np.int32); me.loops.foreach_get("vertex_index", vi); co = np.empty(len(me.vertices) * 3, np.float32); me.vertices.foreach_get("co", co); co = co.reshape(-1, 3)[vi[L]].reshape(nt, 3, 3)
+        cn = np.empty(len(me.loops) * 3, np.float32); me.corner_normals.foreach_get("vector", cn); cn = cn.reshape(-1, 3)[L].reshape(nt, 3, 3)
+        e = uv[:, [1, 2, 0]] - uv; ln = np.linalg.norm(e, axis=-1); ar = np.abs(e[:, 0, 0] * e[:, 1, 1] - e[:, 0, 1] * e[:, 1, 0]); thin = np.nonzero(ar / np.maximum(ln.max(1), 1e-6) < 2.5)[0]; added = 0
+        for i in thin:
+            k = int(min(ln[i].max() * 2 + 2, 400)); j = max(2, int(ar[i] / max(ln[i].max(), 1e-6) * 2 + 2)); a_ = ln[i].argmax(); q = [a_, (a_ + 1) % 3, (a_ + 2) % 3]
+            s_, t_ = np.meshgrid(np.linspace(.01, .99, k), np.linspace(.02, .98, j)); B = np.stack([(1 - s_) * (1 - t_), s_ * (1 - t_), t_], -1).reshape(-1, 3); U = (B @ uv[i][q]).astype(int); y, x = size - 1 - U[:, 1], U[:, 0]; ok = (x >= 0) & (x < size) & (y >= 0) & (y < size)
+            ok[ok] &= ~cov[y[ok], x[ok]]; G["p"][y[ok], x[ok]] = B[ok] @ co[i][q]; G["n"][y[ok], x[ok]] = B[ok] @ cn[i][q]; added += ok.sum()
+        thin = (np.abs(G["n"]).sum(-1) > 1e-4) & ~cov; print("[sd] %d sliver texels" % thin.sum())
+        np.savez(out, n=G["n"].astype(np.float16), p=G["p"], cov=cov, thin=thin)
+        print("[sd] geometry %d in %.0f s, %.1f%% covered" % (g, time.time() - t0, cov.mean() * 100)); sys.exit(0)
     bpy.ops.object.bake(type="DIFFUSE", pass_filter={"DIRECT", "INDIRECT"}, margin=6, margin_type="EXTEND", use_clear=True)
-    px = np.empty(size * size * 4, np.float32); img.pixels.foreach_get(px)
+    img.pixels.foreach_get(px)
     np.save(out, px.reshape(size, size, 4)[::-1, :, :3].astype(np.float16))
     print("[sd] lightmap %d %dpx %dspp in %.0f s, max %.1f mean %.3f" % (g, size, c.samples, time.time() - t0, px.max(), px[px > 0].mean()))
 else:

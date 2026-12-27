@@ -1,3 +1,237 @@
 [gd_scene format=3]
 
-[node name="Main" type="Node3D"]
+[ext_resource type="Script" path="res://scripts/ui/title.gd" id="1_og1vs"]
+[ext_resource type="Shader" path="res://assets/shaders/sd_sky.gdshader" id="2_2wyq8"]
+[ext_resource type="Material" path="res://assets/materials/earth.tres" id="3_vxglm"]
+[ext_resource type="Material" path="res://assets/materials/atmosphere.tres" id="4_2f3dj"]
+[ext_resource type="Script" path="res://scripts/world/slab.gd" id="5_yq6so"]
+[ext_resource type="Material" path="res://assets/materials/checker.tres" id="6_fv21b"]
+[ext_resource type="Script" path="res://scripts/world/planar_mirror.gd" id="7_tel4y"]
+[ext_resource type="ArrayMesh" path="res://assets/models/lib/title__sil_7.res" id="8_qkpxi"]
+[ext_resource type="ArrayMesh" path="res://assets/models/lib/title__sil_6.res" id="9_5q0nq"]
+[ext_resource type="ArrayMesh" path="res://assets/models/lib/title__sil_5.res" id="10_dgi5k"]
+[ext_resource type="ArrayMesh" path="res://assets/models/lib/title__sil_4.res" id="11_j8jky"]
+[ext_resource type="ArrayMesh" path="res://assets/models/lib/title__sil_3.res" id="12_kmb1v"]
+[ext_resource type="ArrayMesh" path="res://assets/models/lib/title__sil_2.res" id="13_fuf3a"]
+[ext_resource type="ArrayMesh" path="res://assets/models/lib/title__sil_1.res" id="14_pibwh"]
+[ext_resource type="ArrayMesh" path="res://assets/models/lib/title__sil_0.res" id="15_c6pm6"]
+[ext_resource type="ArrayMesh" path="res://assets/models/lib/title__dre_5.res" id="16_5he1u"]
+[ext_resource type="ArrayMesh" path="res://assets/models/lib/title__dre_4.res" id="17_5poiv"]
+[ext_resource type="ArrayMesh" path="res://assets/models/lib/title__dre_3.res" id="18_2cjbq"]
+[ext_resource type="ArrayMesh" path="res://assets/models/lib/title__dre_2.res" id="19_chjal"]
+[ext_resource type="ArrayMesh" path="res://assets/models/lib/title__dre_1.res" id="20_cjqg0"]
+[ext_resource type="ArrayMesh" path="res://assets/models/lib/title__dre_0.res" id="21_vchkt"]
+[ext_resource type="Script" path="res://scripts/world/solid.gd" id="22_txyw0"]
+[ext_resource type="ArrayMesh" path="res://assets/models/lib/arcade__hoop_column.res" id="23_vc5cj"]
+[ext_resource type="ArrayMesh" path="res://assets/models/lib/arcade__column_stump_b.res" id="24_nvyfr"]
+[ext_resource type="Material" path="res://assets/materials/chrome.tres" id="25_ty1g6"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_j2jfr"]
+shader = ExtResource("2_2wyq8")
+shader_parameter/star_density = null
+shader_parameter/star_gain = null
+shader_parameter/dust_color = null
+shader_parameter/radiance_top = null
+shader_parameter/radiance_bottom = null
+
+[sub_resource type="Sky" id="Sky_bjg73"]
+sky_material = SubResource("ShaderMaterial_j2jfr")
+process_mode = 1
+radiance_size = 2
+
+[sub_resource type="Environment" id="Environment_bu4jf"]
+background_mode = 2
+sky = SubResource("Sky_bjg73")
+ambient_light_source = 2
+ambient_light_color = Color(0.66, 0.72, 1, 1)
+ambient_light_energy = 0.062
+tonemap_mode = 2
+tonemap_exposure = 1.02
+tonemap_white = 5.0
+ssao_enabled = true
+ssao_radius = 0.6
+ssao_intensity = 1.6
+glow_enabled = true
+glow_intensity = 0.32
+glow_blend_mode = 0
+glow_hdr_threshold = 1.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_o7ddy"]
+radius = 1414.0
+height = 2828.0
+radial_segments = 160
+rings = 80
+
+[sub_resource type="SphereMesh" id="SphereMesh_0loja"]
+radius = 1500.0
+height = 3000.0
+radial_segments = 96
+rings = 48
+
+[sub_resource type="SphereMesh" id="SphereMesh_ids8r"]
+radius = 0.62
+height = 1.24
+radial_segments = 96
+rings = 48
+
+[node name="Title" type="Node3D" unique_id=2081724487]
+script = ExtResource("1_og1vs")
+sun_dir = Vector3(0.5014059, -0.6217433, -0.60168713)
+
+[node name="World" type="WorldEnvironment" parent="." unique_id=1512421877]
+environment = SubResource("Environment_bu4jf")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=1923222570]
+transform = Transform3D(0.7682213, 0.39803037, -0.5014059, 0, 0.7832211, 0.6217433, 0.6401844, -0.4776365, 0.60168713, 0, 30, 0)
+light_color = Color(1, 0.965, 0.905, 1)
+light_energy = 2.5
+light_specular = 0.55
+shadow_enabled = true
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+shadow_blur = 0.55
+directional_shadow_split_1 = 0.07
+directional_shadow_split_2 = 0.18
+directional_shadow_split_3 = 0.42
+directional_shadow_blend_splits = true
+directional_shadow_max_distance = 60.0
+
+[node name="Earthshine" type="DirectionalLight3D" parent="." unique_id=407236779]
+transform = Transform3D(-0.95122284, 0.07246782, 0.2998726, 0, 0.97201955, -0.23490019, -0.30850473, -0.22344242, -0.92460716, 0, 20, 0)
+light_color = Color(0.45, 0.62, 1, 1)
+light_energy = 0.1
+light_specular = 0.4
+light_cull_mask = 1048571
+sky_mode = 1
+
+[node name="Earth" type="MeshInstance3D" parent="." unique_id=1693584370]
+transform = Transform3D(-0.69636834, 0.34787175, 0.6277391, 0.2763201, 0.9372022, -0.21283612, -0.66235805, 0.025244586, -0.7487619, 1199.4904, -939.6007, -3698.4285)
+layers = 32
+material_override = ExtResource("3_vxglm")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_o7ddy")
+
+[node name="Atmosphere" type="MeshInstance3D" parent="." unique_id=920314733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1199.4904, -939.6007, -3698.4285)
+layers = 32
+material_override = ExtResource("4_2f3dj")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_0loja")
+
+[node name="Floor" type="StaticBody3D" parent="." unique_id=478653866]
+script = ExtResource("5_yq6so")
+cells = Array[Vector2i]([Vector2i(-4, -9), Vector2i(-3, -9), Vector2i(-2, -9), Vector2i(-1, -9), Vector2i(0, -9), Vector2i(1, -9), Vector2i(2, -9), Vector2i(3, -9), Vector2i(-7, -8), Vector2i(-6, -8), Vector2i(-5, -8), Vector2i(-4, -8), Vector2i(-3, -8), Vector2i(-2, -8), Vector2i(-1, -8), Vector2i(0, -8), Vector2i(1, -8), Vector2i(2, -8), Vector2i(3, -8), Vector2i(4, -8), Vector2i(5, -8), Vector2i(-7, -7), Vector2i(-6, -7), Vector2i(-5, -7), Vector2i(-4, -7), Vector2i(-3, -7), Vector2i(-2, -7), Vector2i(-1, -7), Vector2i(0, -7), Vector2i(1, -7), Vector2i(2, -7), Vector2i(3, -7), Vector2i(4, -7), Vector2i(5, -7), Vector2i(6, -7), Vector2i(-9, -6), Vector2i(-8, -6), Vector2i(-7, -6), Vector2i(-6, -6), Vector2i(-5, -6), Vector2i(-4, -6), Vector2i(-3, -6), Vector2i(-2, -6), Vector2i(-1, -6), Vector2i(0, -6), Vector2i(1, -6), Vector2i(2, -6), Vector2i(3, -6), Vector2i(4, -6), Vector2i(5, -6), Vector2i(6, -6), Vector2i(7, -6), Vector2i(8, -6), Vector2i(-9, -5), Vector2i(-8, -5), Vector2i(-7, -5), Vector2i(-6, -5), Vector2i(-5, -5), Vector2i(-4, -5), Vector2i(-3, -5), Vector2i(-2, -5), Vector2i(-1, -5), Vector2i(0, -5), Vector2i(1, -5), Vector2i(2, -5), Vector2i(3, -5), Vector2i(4, -5), Vector2i(5, -5), Vector2i(6, -5), Vector2i(7, -5), Vector2i(8, -5), Vector2i(-10, -4), Vector2i(-9, -4), Vector2i(-8, -4), Vector2i(-7, -4), Vector2i(-6, -4), Vector2i(-5, -4), Vector2i(-4, -4), Vector2i(-3, -4), Vector2i(-2, -4), Vector2i(-1, -4), Vector2i(0, -4), Vector2i(1, -4), Vector2i(2, -4), Vector2i(3, -4), Vector2i(4, -4), Vector2i(5, -4), Vector2i(6, -4), Vector2i(7, -4), Vector2i(8, -4), Vector2i(9, -4), Vector2i(-10, -3), Vector2i(-9, -3), Vector2i(-8, -3), Vector2i(-7, -3), Vector2i(-6, -3), Vector2i(-5, -3), Vector2i(-4, -3), Vector2i(-3, -3), Vector2i(-2, -3), Vector2i(-1, -3), Vector2i(0, -3), Vector2i(1, -3), Vector2i(2, -3), Vector2i(3, -3), Vector2i(4, -3), Vector2i(5, -3), Vector2i(6, -3), Vector2i(7, -3), Vector2i(8, -3), Vector2i(-10, -2), Vector2i(-9, -2), Vector2i(-8, -2), Vector2i(-7, -2), Vector2i(-6, -2), Vector2i(-5, -2), Vector2i(-4, -2), Vector2i(-3, -2), Vector2i(-2, -2), Vector2i(-1, -2), Vector2i(0, -2), Vector2i(1, -2), Vector2i(2, -2), Vector2i(3, -2), Vector2i(4, -2), Vector2i(5, -2), Vector2i(6, -2), Vector2i(7, -2), Vector2i(8, -2), Vector2i(9, -2), Vector2i(10, -2), Vector2i(-11, -1), Vector2i(-10, -1), Vector2i(-9, -1), Vector2i(-8, -1), Vector2i(-7, -1), Vector2i(-6, -1), Vector2i(-5, -1), Vector2i(-4, -1), Vector2i(-3, -1), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(2, -1), Vector2i(3, -1), Vector2i(4, -1), Vector2i(5, -1), Vector2i(6, -1), Vector2i(7, -1), Vector2i(8, -1), Vector2i(9, -1), Vector2i(10, -1), Vector2i(-11, 0), Vector2i(-10, 0), Vector2i(-9, 0), Vector2i(-8, 0), Vector2i(-7, 0), Vector2i(-6, 0), Vector2i(-5, 0), Vector2i(-4, 0), Vector2i(-3, 0), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0), Vector2i(3, 0), Vector2i(4, 0), Vector2i(5, 0), Vector2i(6, 0), Vector2i(7, 0), Vector2i(8, 0), Vector2i(9, 0), Vector2i(-11, 1), Vector2i(-10, 1), Vector2i(-9, 1), Vector2i(-8, 1), Vector2i(-7, 1), Vector2i(-6, 1), Vector2i(-5, 1), Vector2i(-4, 1), Vector2i(-3, 1), Vector2i(-2, 1), Vector2i(-1, 1), Vector2i(0, 1), Vector2i(1, 1), Vector2i(2, 1), Vector2i(3, 1), Vector2i(4, 1), Vector2i(5, 1), Vector2i(6, 1), Vector2i(7, 1), Vector2i(8, 1), Vector2i(9, 1), Vector2i(-11, 2), Vector2i(-10, 2), Vector2i(-9, 2), Vector2i(-8, 2), Vector2i(-7, 2), Vector2i(-6, 2), Vector2i(-5, 2), Vector2i(-4, 2), Vector2i(-3, 2), Vector2i(-2, 2), Vector2i(-1, 2), Vector2i(0, 2), Vector2i(1, 2), Vector2i(2, 2), Vector2i(3, 2), Vector2i(4, 2), Vector2i(5, 2), Vector2i(6, 2), Vector2i(7, 2), Vector2i(8, 2), Vector2i(9, 2), Vector2i(-10, 3), Vector2i(-9, 3), Vector2i(-8, 3), Vector2i(-7, 3), Vector2i(-6, 3), Vector2i(-5, 3), Vector2i(-4, 3), Vector2i(-3, 3), Vector2i(-2, 3), Vector2i(-1, 3), Vector2i(0, 3), Vector2i(1, 3), Vector2i(2, 3), Vector2i(3, 3), Vector2i(4, 3), Vector2i(5, 3), Vector2i(6, 3), Vector2i(7, 3), Vector2i(8, 3), Vector2i(9, 3), Vector2i(-10, 4), Vector2i(-9, 4), Vector2i(-8, 4), Vector2i(-7, 4), Vector2i(-6, 4), Vector2i(-5, 4), Vector2i(-4, 4), Vector2i(-3, 4), Vector2i(-2, 4), Vector2i(-1, 4), Vector2i(0, 4), Vector2i(1, 4), Vector2i(2, 4), Vector2i(3, 4), Vector2i(4, 4), Vector2i(5, 4), Vector2i(6, 4), Vector2i(7, 4), Vector2i(8, 4), Vector2i(9, 4), Vector2i(-9, 5), Vector2i(-8, 5), Vector2i(-7, 5), Vector2i(-6, 5), Vector2i(-5, 5), Vector2i(-4, 5), Vector2i(-3, 5), Vector2i(-2, 5), Vector2i(-1, 5), Vector2i(0, 5), Vector2i(1, 5), Vector2i(2, 5), Vector2i(3, 5), Vector2i(4, 5), Vector2i(5, 5), Vector2i(6, 5), Vector2i(7, 5), Vector2i(8, 5), Vector2i(-8, 6), Vector2i(-7, 6), Vector2i(-6, 6), Vector2i(-5, 6), Vector2i(-4, 6), Vector2i(-3, 6), Vector2i(-2, 6), Vector2i(-1, 6), Vector2i(0, 6), Vector2i(1, 6), Vector2i(2, 6), Vector2i(3, 6), Vector2i(4, 6), Vector2i(5, 6), Vector2i(6, 6), Vector2i(7, 6), Vector2i(8, 6), Vector2i(-8, 7), Vector2i(-7, 7), Vector2i(-6, 7), Vector2i(-5, 7), Vector2i(-4, 7), Vector2i(-3, 7), Vector2i(-2, 7), Vector2i(-1, 7), Vector2i(0, 7), Vector2i(1, 7), Vector2i(2, 7), Vector2i(3, 7), Vector2i(4, 7), Vector2i(5, 7), Vector2i(6, 7), Vector2i(7, 7), Vector2i(-7, 8), Vector2i(-6, 8), Vector2i(-5, 8), Vector2i(-4, 8), Vector2i(-3, 8), Vector2i(-2, 8), Vector2i(-1, 8), Vector2i(0, 8), Vector2i(1, 8), Vector2i(2, 8), Vector2i(3, 8), Vector2i(4, 8), Vector2i(5, 8), Vector2i(6, 8), Vector2i(-7, 9), Vector2i(-6, 9), Vector2i(-5, 9), Vector2i(-4, 9), Vector2i(-3, 9), Vector2i(-2, 9), Vector2i(-1, 9), Vector2i(0, 9), Vector2i(1, 9), Vector2i(2, 9), Vector2i(3, 9), Vector2i(4, 9), Vector2i(5, 9), Vector2i(6, 9), Vector2i(-7, 10), Vector2i(-6, 10), Vector2i(-5, 10), Vector2i(-4, 10), Vector2i(-3, 10), Vector2i(-2, 10), Vector2i(-1, 10), Vector2i(0, 10), Vector2i(1, 10), Vector2i(2, 10), Vector2i(3, 10), Vector2i(4, 10), Vector2i(5, 10), Vector2i(6, 10), Vector2i(-7, 11), Vector2i(-6, 11), Vector2i(-5, 11), Vector2i(-4, 11), Vector2i(-3, 11), Vector2i(-2, 11), Vector2i(-1, 11), Vector2i(0, 11), Vector2i(1, 11), Vector2i(2, 11), Vector2i(3, 11), Vector2i(4, 11), Vector2i(5, 11), Vector2i(6, 11), Vector2i(-7, 12), Vector2i(-6, 12), Vector2i(-5, 12), Vector2i(-4, 12), Vector2i(-3, 12), Vector2i(-2, 12), Vector2i(-1, 12), Vector2i(0, 12), Vector2i(1, 12), Vector2i(2, 12), Vector2i(3, 12), Vector2i(4, 12), Vector2i(5, 12), Vector2i(6, 12)])
+material = ExtResource("6_fv21b")
+
+[node name="Mirror" type="Node3D" parent="." unique_id=2030139063]
+script = ExtResource("7_tel4y")
+materials = Array[ShaderMaterial]([ExtResource("6_fv21b")])
+
+[node name="Letters" type="Node3D" parent="." unique_id=967663824]
+
+[node name="sil_7" type="MeshInstance3D" parent="Letters" unique_id=1195529309]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8236148, 2.2018218, 0)
+layers = 2
+mesh = ExtResource("8_qkpxi")
+
+[node name="sil_6" type="MeshInstance3D" parent="Letters" unique_id=1442178772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.546829, 2.1800385, 0)
+layers = 2
+mesh = ExtResource("9_5q0nq")
+
+[node name="sil_5" type="MeshInstance3D" parent="Letters" unique_id=1874608841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0991654, 2.18, 0)
+layers = 2
+mesh = ExtResource("10_dgi5k")
+
+[node name="sil_4" type="MeshInstance3D" parent="Letters" unique_id=913658094]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29458034, 2.18001, 0)
+layers = 2
+mesh = ExtResource("11_j8jky")
+
+[node name="sil_3" type="MeshInstance3D" parent="Letters" unique_id=259458261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2943661, 2.2018218, 0)
+layers = 2
+mesh = ExtResource("12_kmb1v")
+
+[node name="sil_2" type="MeshInstance3D" parent="Letters" unique_id=411068502]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1434865, 2.2018218, 0)
+layers = 2
+mesh = ExtResource("13_fuf3a")
+
+[node name="sil_1" type="MeshInstance3D" parent="Letters" unique_id=19735758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0476203, 2.2018218, 0)
+layers = 2
+mesh = ExtResource("14_pibwh")
+
+[node name="sil_0" type="MeshInstance3D" parent="Letters" unique_id=1198006859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8915677, 2.180017, 0)
+layers = 2
+mesh = ExtResource("15_c6pm6")
+
+[node name="dre_5" type="MeshInstance3D" parent="Letters" unique_id=273728526]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8216476, 0.0109087825, 0)
+layers = 2
+mesh = ExtResource("16_5he1u")
+
+[node name="dre_4" type="MeshInstance3D" parent="Letters" unique_id=68551718]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3120277, 0, 0)
+layers = 2
+mesh = ExtResource("17_5poiv")
+
+[node name="dre_3" type="MeshInstance3D" parent="Letters" unique_id=1489124808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.67758375, 0.036446452, 0)
+layers = 2
+mesh = ExtResource("18_2cjbq")
+
+[node name="dre_2" type="MeshInstance3D" parent="Letters" unique_id=1382198765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6440063, 0.036446452, 0)
+layers = 2
+mesh = ExtResource("19_chjal")
+
+[node name="dre_1" type="MeshInstance3D" parent="Letters" unique_id=2006382280]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9525785, 0.036446452, 0)
+layers = 2
+mesh = ExtResource("20_cjqg0")
+
+[node name="dre_0" type="MeshInstance3D" parent="Letters" unique_id=1991066909]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.579025, 0.036446452, 0)
+layers = 2
+mesh = ExtResource("21_vchkt")
+
+[node name="Column" type="StaticBody3D" parent="." unique_id=802578264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5, 0, -5.5)
+script = ExtResource("22_txyw0")
+mesh = ExtResource("23_vc5cj")
+surf = "granite"
+
+[node name="Column2" type="StaticBody3D" parent="." unique_id=1161404226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 0, -5.5)
+script = ExtResource("22_txyw0")
+mesh = ExtResource("23_vc5cj")
+surf = "granite"
+
+[node name="Stump" type="StaticBody3D" parent="." unique_id=1530378632]
+transform = Transform3D(0.64278764, 0, 0.76604444, 0, 1, 0, -0.76604444, 0, 0.64278764, -8.2, 0, 1.6)
+script = ExtResource("22_txyw0")
+mesh = ExtResource("24_nvyfr")
+surf = "granite"
+
+[node name="Sphere" type="MeshInstance3D" parent="." unique_id=585715906]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.6, 0.62, 2.3)
+layers = 2
+material_override = ExtResource("25_ty1g6")
+mesh = SubResource("SphereMesh_ids8r")
+
+[node name="Probe" type="ReflectionProbe" parent="." unique_id=1502544341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.6, 3.2)
+max_distance = 6000.0
+size = Vector3(40, 24, 40)
+cull_mask = 39
+ambient_mode = 0
+
+[node name="Camera" type="Camera3D" parent="." unique_id=1879004933]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 13)
+cull_mask = 55
+fov = 40.0
+far = 8000.0

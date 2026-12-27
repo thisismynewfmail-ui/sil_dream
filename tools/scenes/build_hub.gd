@@ -193,13 +193,14 @@ func crt(name: String, node: String, pos: Vector3, yaw: float, parent: Node) -> 
 
 
 func door(name: String, node: String, pos: Vector3, yaw: float, opts := {}) -> SwingDoor:
-	var d := SwingDoor.new()
+	var d: SwingDoor = (load(opts.get("script", "res://scripts/hub/swing_door.gd")) as GDScript).new()
 	d.name = name
 	d.mesh = k.mesh("hotelprops", node)
 	d.position = pos
 	d.rotation_degrees.y = yaw
 	for q: String in opts:
-		d.set(q, opts[q])
+		if q != "script":
+			d.set(q, opts[q])
 	return k.own(d, root3.get_node("Doors")) as SwingDoor
 
 
@@ -269,7 +270,6 @@ func lobby() -> void:
 	loose("suitcase_small", Vector3(2.05, 0.01, 11.6), 7.0, "wood", {"label": "the case", "rot": Vector3(0, 100, 0)})
 	loose("suitcase", Vector3(2.15, 0.44, 10.95), 14.0, "wood", {"label": "the suitcase", "rot": Vector3(0, 65, 0)})
 	loose("vase", Vector3(-8.0, 0.01, -3.7), 3.0, "glass", {"label": "the vase", "hp": 8.0})
-	loose("vase", Vector3(8.25, 0.01, 0.0) + Vector3(0, 0, 2.6), 3.0, "glass", {"label": "the vase", "hp": 8.0}) if false else null
 	for q: Array in [[0, Vector3(-9.44, 2.35, -1.1), 90.0], [1, Vector3(-6.68, 2.3, -6.68), 45.0], [2, Vector3(6.68, 2.3, -6.68), -45.0]]:
 		if q[0] != 0:
 			decor("picture_%d" % q[0], q[1], q[2])
@@ -291,7 +291,6 @@ func reception() -> void:
 	door("Office", "door_office", Vector3(-3.9, 0.01, -12.21), 90, {"locked": true, "locked_text": "Locked. There is a keypad beside it, and a card: 'Forgotten the code? Ask the gentleman at the bar how bent he is.'"})
 	decor("keypad", Vector3(-3.78, 1.38, -12.02), 90)
 	use("OfficePad", Vector3(-3.74, 1.38, -12.02), Vector3(0.16, 0.26, 0.10), "Use the keypad", null, {"yaw": 90.0})
-	k.paper("rules", Vector3(-3.785, 1.62, -12.03), 90, null, {"size": Vector2(0.12, 0.08), "color": Color(0.96, 0.92, 0.82), "curl": false}) if false else null
 	var g := loose("vent_grille", Vector3(-3.775, 0.40, -11.5), 4.0, "metal", {"label": "the grille", "rot": Vector3(0, 90, 0), "script": "res://scripts/hub/grille.gd"})
 	g.freeze = true
 
@@ -300,11 +299,8 @@ func upstairs() -> void:
 	for i in 6:
 		var w := i % 2 == 0
 		var z: float = -[13.6, 18.8, 24.0][i / 2]
-		var d := door("Room%d" % (i + 1), "door_%d" % (i + 1), Vector3(-1.41 if w else 1.41, M + 0.01, z + (0.55 if w else -0.55)), 90 if w else -90, {"width": 1.10, "height": 2.14, "label": "Open Room %d" % (i + 1)})
+		door("Room%d" % (i + 1), "door_%d" % (i + 1), Vector3(-1.41 if w else 1.41, M + 0.01, z + (0.55 if w else -0.55)), 90 if w else -90, {"width": 1.10, "height": 2.14, "label": "Open Room %d" % (i + 1), "script": "res://scripts/hub/%s_door.gd" % ("sealed" if i > 0 else "swing")})
 		if i > 0:
-			d.collision_layer = 1
-			d.set_script(load("res://scripts/hub/sealed_door.gd"))
-			d.mesh = k.mesh("hotelprops", "door_%d" % (i + 1))
 			use("Knock%d" % (i + 1), Vector3(-1.34 if w else 1.34, M + 1.1, z), Vector3(0.12, 2.0, 1.0), "Knock on %d" % (i + 1))
 	var r: Node3D = k.group("Room1")
 	crt("Monitor", "monitor", Vector3(-7.10, M + 0.756, -14.75), 90, r)
@@ -321,7 +317,6 @@ func upstairs() -> void:
 	cd.rotation_degrees.x = 0
 	for q: Array in [[0, Vector3(-1.285, M + 1.62, -11.9), 90.0], [1, Vector3(1.285, M + 1.62, -17.4), -90.0], [2, Vector3(-1.285, M + 1.62, -22.6), 90.0]]:
 		decor("picture_%d" % q[0], q[1], q[2]).scale = Vector3.ONE * 0.62
-	k.pickup("item", Vector3(1.0, M, -28.6), _props, {"item": "egg_timer", "mesh_node": "egg_timer"}) if false else null
 
 
 func lounge() -> void:

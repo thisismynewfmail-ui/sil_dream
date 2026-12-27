@@ -324,6 +324,12 @@ func _open_end(instant: bool) -> void:
 	loop.looping = false
 	$EndCap.visible = false
 	$EndCap.process_mode = Node.PROCESS_MODE_DISABLED
+	var draft: MeshInstance3D = $Draft
+	draft.visible = true
+	if not instant:                                  # the next picture gets sketched in while you watch
+		var dm: ShaderMaterial = draft.material_override
+		dm.set_shader_parameter("progress", 0.0)
+		create_tween().tween_method(func(x: float) -> void: dm.set_shader_parameter("progress", x), 0.0, 1.0, 14.0)
 	exit_door.visible = true
 	exit_door.process_mode = Node.PROCESS_MODE_INHERIT
 	for c in exit_door.find_children("*", "CollisionShape3D", true, false):
