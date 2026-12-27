@@ -67,7 +67,7 @@ The things most worth knowing:
 
 ## How it is made
 
-Nothing here was downloaded as a finished asset, apart from the typefaces and NASA's photographs of the Earth. The scripts that make the rest are in the repository:
+Nothing here was downloaded as a finished asset, apart from the typefaces and NASA's photographs of the Earth. The voices come from a speech synthesiser trained on real readers, who are credited. The scripts that make everything are in the repository:
 
 | | |
 |---|---|
