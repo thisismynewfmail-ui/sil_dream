@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_ofrse"]
+
+[resource]
+resource_name = "sign_box"
+render_priority = 0
+shader = ExtResource("1_ofrse")
+shader_parameter/albedo = Color(0.09411765, 0.101960786, 0.10980392, 1)
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.4
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = null
+shader_parameter/uv_mode = null
+shader_parameter/wear = null
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

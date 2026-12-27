@@ -1,0 +1,29 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_bnhbm"]
+[ext_resource type="Texture2D" path="res://assets/textures/granite_rose.jpg" id="2_7rwyi"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_env.jpg" id="3_itwok"]
+[ext_resource type="Texture2D" path="res://assets/textures/granite_rose_n.jpg" id="4_8p83p"]
+[ext_resource type="Texture2D" path="res://assets/textures/polish.jpg" id="5_lyos7"]
+
+[resource]
+resource_name = "granite_rose"
+render_priority = 0
+shader = ExtResource("1_bnhbm")
+shader_parameter/albedo = Color(0.7058824, 0.68235296, 0.6901961, 1)
+shader_parameter/albedo_tex = ExtResource("2_7rwyi")
+shader_parameter/normal_tex = ExtResource("4_8p83p")
+shader_parameter/normal_strength = 0.3
+shader_parameter/roughness = 0.46
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.3
+shader_parameter/uv_scale = Vector2(1.3, 1.3)
+shader_parameter/uv_mode = null
+shader_parameter/polish_tex = ExtResource("5_lyos7")
+shader_parameter/wear = 0.3
+shader_parameter/env_tex = ExtResource("3_itwok")
+shader_parameter/env_strength = 0.35
+shader_parameter/clearcoat_amount = 0.6
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

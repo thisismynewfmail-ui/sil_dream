@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_2kt02"]
+
+[resource]
+resource_name = "ht_neon_pink"
+render_priority = 0
+shader = ExtResource("1_2kt02")
+shader_parameter/albedo = Color(1, 0.47058824, 0.7058824, 1)
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.5
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = null
+shader_parameter/uv_mode = null
+shader_parameter/wear = null
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = Color(1, 0.32941177, 0.627451, 1)
+shader_parameter/emission_energy = 4.0
+shader_parameter/rim = null

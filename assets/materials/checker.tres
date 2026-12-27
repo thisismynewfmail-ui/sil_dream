@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_checker.gdshader" id="1_py54i"]
+[ext_resource type="Texture2D" path="res://assets/textures/marble_grey.jpg" id="2_y8m8t"]
+[ext_resource type="Texture2D" path="res://assets/textures/polish.jpg" id="3_syjud"]
+[ext_resource type="Texture2D" path="res://assets/textures/marble_rust.jpg" id="4_o458c"]
+
+[resource]
+resource_name = "checker"
+render_priority = 0
+shader = ExtResource("1_py54i")
+shader_parameter/grey_tex = ExtResource("2_y8m8t")
+shader_parameter/rust_tex = ExtResource("4_o458c")
+shader_parameter/polish_tex = ExtResource("3_syjud")
+shader_parameter/marble_scale = null
+shader_parameter/refl_on = null
+shader_parameter/refl_y = null
+shader_parameter/refl_f0 = null

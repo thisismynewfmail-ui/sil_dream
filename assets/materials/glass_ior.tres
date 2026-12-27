@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_ior.gdshader" id="1_gj4bd"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_env.jpg" id="2_aqfgq"]
+
+[resource]
+resource_name = "glass_ior"
+render_priority = 0
+shader = ExtResource("1_gj4bd")
+shader_parameter/env_tex = ExtResource("2_aqfgq")
+shader_parameter/body = null
+shader_parameter/bend = null
+shader_parameter/env_strength = null

@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_whor0"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_env.jpg" id="2_jw0vy"]
+[ext_resource type="Texture2D" path="res://assets/textures/polish.jpg" id="3_jlxfy"]
+
+[resource]
+resource_name = "gold"
+render_priority = 0
+shader = ExtResource("1_whor0")
+shader_parameter/albedo = Color(0.972549, 0.8862745, 0.38431373, 1)
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.21
+shader_parameter/metallic = 0.8
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = null
+shader_parameter/uv_mode = null
+shader_parameter/polish_tex = ExtResource("3_jlxfy")
+shader_parameter/wear = 0.3
+shader_parameter/env_tex = ExtResource("2_jw0vy")
+shader_parameter/env_strength = 1.0
+shader_parameter/clearcoat_amount = 0.0
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

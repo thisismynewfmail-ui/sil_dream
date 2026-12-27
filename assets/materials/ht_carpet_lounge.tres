@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_kwehl"]
+[ext_resource type="Texture2D" path="res://assets/textures/carpet.jpg" id="2_opaap"]
+[ext_resource type="Texture2D" path="res://assets/textures/carpet_n.jpg" id="3_lcdlb"]
+
+[resource]
+resource_name = "ht_carpet_lounge"
+render_priority = 0
+shader = ExtResource("1_kwehl")
+shader_parameter/albedo = Color(1, 0.8392157, 0.9019608, 1)
+shader_parameter/albedo_tex = ExtResource("2_opaap")
+shader_parameter/normal_tex = ExtResource("3_lcdlb")
+shader_parameter/normal_strength = 0.7
+shader_parameter/roughness = 1.0
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.1
+shader_parameter/uv_scale = Vector2(0.62, 0.62)
+shader_parameter/uv_mode = 1
+shader_parameter/wear = null
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

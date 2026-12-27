@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_gtam6"]
+[ext_resource type="Texture2D" path="res://assets/textures/fabric.jpg" id="2_8caom"]
+[ext_resource type="Texture2D" path="res://assets/textures/fabric_n.jpg" id="3_jy1w1"]
+
+[resource]
+resource_name = "ht_velvet_coral"
+render_priority = 0
+shader = ExtResource("1_gtam6")
+shader_parameter/albedo = Color(0.8627451, 0.38431373, 0.32941177, 1)
+shader_parameter/albedo_tex = ExtResource("2_8caom")
+shader_parameter/normal_tex = ExtResource("3_jy1w1")
+shader_parameter/normal_strength = 0.5
+shader_parameter/roughness = 0.95
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.15
+shader_parameter/uv_scale = Vector2(1.8, 1.8)
+shader_parameter/uv_mode = 1
+shader_parameter/wear = null
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = 0.35

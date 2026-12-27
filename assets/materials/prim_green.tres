@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_ar8yu"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_env.jpg" id="2_c7glu"]
+
+[resource]
+resource_name = "prim_green"
+render_priority = 0
+shader = ExtResource("1_ar8yu")
+shader_parameter/albedo = Color(0.1882353, 0.65882355, 0.32941177, 1)
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.22
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = null
+shader_parameter/uv_mode = null
+shader_parameter/wear = null
+shader_parameter/env_tex = ExtResource("2_c7glu")
+shader_parameter/env_strength = 0.35
+shader_parameter/clearcoat_amount = 1.0
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

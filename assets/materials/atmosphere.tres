@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_atmosphere.gdshader" id="1_2ph4s"]
+
+[resource]
+resource_name = "atmosphere"
+render_priority = 0
+shader = ExtResource("1_2ph4s")
+shader_parameter/planet_radius = null
+shader_parameter/shell_radius = null
+shader_parameter/air = null
+shader_parameter/strength = null

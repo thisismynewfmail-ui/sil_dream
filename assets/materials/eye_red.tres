@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_1p1si"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_env.jpg" id="2_ou8mo"]
+
+[resource]
+resource_name = "eye_red"
+render_priority = 0
+shader = ExtResource("1_1p1si")
+shader_parameter/albedo = Color(0.3529412, 0.023529412, 0.023529412, 1)
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.08
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = null
+shader_parameter/uv_mode = null
+shader_parameter/wear = null
+shader_parameter/env_tex = ExtResource("2_ou8mo")
+shader_parameter/env_strength = 0.6
+shader_parameter/clearcoat_amount = 1.0
+shader_parameter/emission = Color(1, 0.15686275, 0.09411765, 1)
+shader_parameter/emission_energy = 1.6
+shader_parameter/rim = null

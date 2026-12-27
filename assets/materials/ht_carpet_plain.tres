@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_08d38"]
+[ext_resource type="Texture2D" path="res://assets/textures/fabric.jpg" id="2_20idt"]
+[ext_resource type="Texture2D" path="res://assets/textures/fabric_n.jpg" id="3_epql7"]
+
+[resource]
+resource_name = "ht_carpet_plain"
+render_priority = 0
+shader = ExtResource("1_08d38")
+shader_parameter/albedo = Color(0.5882353, 0.6117647, 0.6666667, 1)
+shader_parameter/albedo_tex = ExtResource("2_20idt")
+shader_parameter/normal_tex = ExtResource("3_epql7")
+shader_parameter/normal_strength = 1.0
+shader_parameter/roughness = 1.0
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.1
+shader_parameter/uv_scale = Vector2(1.6, 1.6)
+shader_parameter/uv_mode = 1
+shader_parameter/wear = null
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_understudy.gdshader" id="1_hocm3"]
+
+[resource]
+resource_name = "understudy_skin"
+render_priority = 0
+shader = ExtResource("1_hocm3")
+shader_parameter/skin = null
+shader_parameter/deep = null

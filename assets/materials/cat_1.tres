@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_pubrl"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_env.jpg" id="2_mjcyv"]
+
+[resource]
+resource_name = "cat_1"
+render_priority = 0
+shader = ExtResource("1_pubrl")
+shader_parameter/albedo = Color(0.9411765, 0.61960787, 0.36078432, 1)
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.45
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = null
+shader_parameter/uv_mode = null
+shader_parameter/wear = null
+shader_parameter/env_tex = ExtResource("2_mjcyv")
+shader_parameter/env_strength = 0.12
+shader_parameter/clearcoat_amount = 0.7
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = 0.3

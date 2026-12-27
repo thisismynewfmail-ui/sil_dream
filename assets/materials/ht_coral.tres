@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_m1m8p"]
+[ext_resource type="Texture2D" path="res://assets/textures/plaster.jpg" id="2_4tc87"]
+[ext_resource type="Texture2D" path="res://assets/textures/plaster_n.jpg" id="3_7e82e"]
+
+[resource]
+resource_name = "ht_coral"
+render_priority = 0
+shader = ExtResource("1_m1m8p")
+shader_parameter/albedo = Color(0.8862745, 0.49411765, 0.40784314, 1)
+shader_parameter/albedo_tex = ExtResource("2_4tc87")
+shader_parameter/normal_tex = ExtResource("3_7e82e")
+shader_parameter/normal_strength = 0.5
+shader_parameter/roughness = 0.62
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.4
+shader_parameter/uv_scale = Vector2(0.55, 0.55)
+shader_parameter/uv_mode = 1
+shader_parameter/wear = null
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

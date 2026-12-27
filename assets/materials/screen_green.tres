@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_fhxoa"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_env.jpg" id="2_lqn57"]
+
+[resource]
+resource_name = "screen_green"
+render_priority = 0
+shader = ExtResource("1_fhxoa")
+shader_parameter/albedo = Color(0.03137255, 0.101960786, 0.0627451, 1)
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.1
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = null
+shader_parameter/uv_mode = null
+shader_parameter/wear = null
+shader_parameter/env_tex = ExtResource("2_lqn57")
+shader_parameter/env_strength = 0.3
+shader_parameter/clearcoat_amount = 1.0
+shader_parameter/emission = Color(0.27450982, 1, 0.54901963, 1)
+shader_parameter/emission_energy = 0.6
+shader_parameter/rim = null

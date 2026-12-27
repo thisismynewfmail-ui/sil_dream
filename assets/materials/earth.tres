@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_earth.gdshader" id="1_oujl8"]
+[ext_resource type="Texture2D" path="res://assets/textures/earth_day.jpg" id="2_nld81"]
+[ext_resource type="Texture2D" path="res://assets/textures/earth_masks.jpg" id="3_k7mho"]
+
+[resource]
+resource_name = "earth"
+render_priority = 0
+shader = ExtResource("1_oujl8")
+shader_parameter/day_tex = ExtResource("2_nld81")
+shader_parameter/mask_tex = ExtResource("3_k7mho")
+shader_parameter/exposure = null
+shader_parameter/grade = Color(0.74, 0.85, 0.98, 1)
+shader_parameter/cloud_spin = null
+shader_parameter/air = null

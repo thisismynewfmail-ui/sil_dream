@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_olacq"]
+
+[resource]
+resource_name = "rubber"
+render_priority = 0
+shader = ExtResource("1_olacq")
+shader_parameter/albedo = Color(0.11764706, 0.11764706, 0.13333334, 1)
+shader_parameter/normal_strength = null
+shader_parameter/roughness = 0.82
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.3
+shader_parameter/uv_scale = null
+shader_parameter/uv_mode = null
+shader_parameter/wear = null
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

@@ -1,0 +1,27 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_aqmtj"]
+[ext_resource type="Texture2D" path="res://assets/textures/tile.jpg" id="2_hhcrr"]
+[ext_resource type="Texture2D" path="res://assets/textures/tile_n.jpg" id="3_dm0lq"]
+[ext_resource type="Texture2D" path="res://assets/textures/polish.jpg" id="4_jb5bx"]
+
+[resource]
+resource_name = "ht_tilefloor"
+render_priority = 0
+shader = ExtResource("1_aqmtj")
+shader_parameter/albedo = Color(0.8392157, 0.8392157, 0.8156863, 1)
+shader_parameter/albedo_tex = ExtResource("2_hhcrr")
+shader_parameter/normal_tex = ExtResource("3_dm0lq")
+shader_parameter/normal_strength = 1.0
+shader_parameter/roughness = 0.2
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = Vector2(0.4, 0.4)
+shader_parameter/uv_mode = 1
+shader_parameter/polish_tex = ExtResource("4_jb5bx")
+shader_parameter/wear = 0.4
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

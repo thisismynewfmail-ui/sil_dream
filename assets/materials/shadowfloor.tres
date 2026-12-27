@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_shadowfloor.gdshader" id="1_27jrd"]
+[ext_resource type="Texture2D" path="res://assets/textures/marble_grey.jpg" id="2_m2wrv"]
+[ext_resource type="Texture2D" path="res://assets/textures/polish.jpg" id="3_xspoh"]
+[ext_resource type="Texture2D" path="res://assets/textures/marble_rust.jpg" id="4_r00v0"]
+
+[resource]
+resource_name = "shadowfloor"
+render_priority = 0
+shader = ExtResource("1_27jrd")
+shader_parameter/grey_tex = ExtResource("2_m2wrv")
+shader_parameter/rust_tex = ExtResource("4_r00v0")
+shader_parameter/polish_tex = ExtResource("3_xspoh")
+shader_parameter/marble_scale = null
+shader_parameter/refl_on = null
+shader_parameter/refl_f0 = null
+shader_parameter/glow = null
+shader_parameter/presence = null
+shader_parameter/rim_color = null
+shader_parameter/fade_radius = null

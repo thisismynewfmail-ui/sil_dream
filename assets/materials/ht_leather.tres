@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_by68o"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_env.jpg" id="2_njslt"]
+[ext_resource type="Texture2D" path="res://assets/textures/concrete_n.jpg" id="3_2vu4h"]
+
+[resource]
+resource_name = "ht_leather"
+render_priority = 0
+shader = ExtResource("1_by68o")
+shader_parameter/albedo = Color(0.47843137, 0.27450982, 0.16470589, 1)
+shader_parameter/normal_tex = ExtResource("3_2vu4h")
+shader_parameter/normal_strength = 0.5
+shader_parameter/roughness = 0.48
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = Vector2(2, 2)
+shader_parameter/uv_mode = 1
+shader_parameter/wear = null
+shader_parameter/env_tex = ExtResource("2_njslt")
+shader_parameter/env_strength = 0.1
+shader_parameter/clearcoat_amount = 0.6
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null
