@@ -1,0 +1,29 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_l2edn"]
+[ext_resource type="Texture2D" path="res://assets/textures/walnut.jpg" id="2_c7sc3"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_env.jpg" id="3_kdm4o"]
+[ext_resource type="Texture2D" path="res://assets/textures/walnut_n.jpg" id="4_javfr"]
+[ext_resource type="Texture2D" path="res://assets/textures/polish.jpg" id="5_n7y1v"]
+
+[resource]
+resource_name = "walnut"
+render_priority = 0
+shader = ExtResource("1_l2edn")
+shader_parameter/albedo = null
+shader_parameter/albedo_tex = ExtResource("2_c7sc3")
+shader_parameter/normal_tex = ExtResource("4_javfr")
+shader_parameter/normal_strength = 0.5
+shader_parameter/roughness = 0.38
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = Vector2(1.1, 1.1)
+shader_parameter/uv_mode = null
+shader_parameter/polish_tex = ExtResource("5_n7y1v")
+shader_parameter/wear = 0.3
+shader_parameter/env_tex = ExtResource("3_kdm4o")
+shader_parameter/env_strength = 0.35
+shader_parameter/clearcoat_amount = 0.8
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

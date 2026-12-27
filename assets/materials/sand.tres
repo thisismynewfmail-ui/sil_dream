@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_l1ovw"]
+[ext_resource type="Texture2D" path="res://assets/textures/sand.jpg" id="2_q5nrb"]
+[ext_resource type="Texture2D" path="res://assets/textures/sand_n.jpg" id="3_n68rx"]
+
+[resource]
+resource_name = "sand"
+render_priority = 0
+shader = ExtResource("1_l1ovw")
+shader_parameter/albedo = null
+shader_parameter/albedo_tex = ExtResource("2_q5nrb")
+shader_parameter/normal_tex = ExtResource("3_n68rx")
+shader_parameter/normal_strength = 0.8
+shader_parameter/roughness = 0.96
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.2
+shader_parameter/uv_scale = Vector2(0.8, 0.8)
+shader_parameter/uv_mode = 1
+shader_parameter/wear = null
+shader_parameter/env_strength = null
+shader_parameter/clearcoat_amount = null
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

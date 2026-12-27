@@ -1,0 +1,29 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_surface.gdshader" id="1_lac71"]
+[ext_resource type="Texture2D" path="res://assets/textures/granite_cream.jpg" id="2_iw3ld"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_env.jpg" id="3_dmy46"]
+[ext_resource type="Texture2D" path="res://assets/textures/granite_cream_n.jpg" id="4_ufyjm"]
+[ext_resource type="Texture2D" path="res://assets/textures/polish.jpg" id="5_jwxdq"]
+
+[resource]
+resource_name = "granite_cream"
+render_priority = 0
+shader = ExtResource("1_lac71")
+shader_parameter/albedo = null
+shader_parameter/albedo_tex = ExtResource("2_iw3ld")
+shader_parameter/normal_tex = ExtResource("4_ufyjm")
+shader_parameter/normal_strength = 0.35
+shader_parameter/roughness = 0.34
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/uv_scale = null
+shader_parameter/uv_mode = null
+shader_parameter/polish_tex = ExtResource("5_jwxdq")
+shader_parameter/wear = 0.35
+shader_parameter/env_tex = ExtResource("3_dmy46")
+shader_parameter/env_strength = 0.5
+shader_parameter/clearcoat_amount = 0.7
+shader_parameter/emission = null
+shader_parameter/emission_energy = null
+shader_parameter/rim = null

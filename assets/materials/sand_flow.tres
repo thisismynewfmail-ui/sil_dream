@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_sand.gdshader" id="1_8ts0f"]
+[ext_resource type="Texture2D" path="res://assets/textures/sand_n.jpg" id="2_c167c"]
+[ext_resource type="Texture2D" path="res://assets/textures/sand.jpg" id="3_ci4o0"]
+
+[resource]
+resource_name = "sand_flow"
+render_priority = 0
+shader = ExtResource("1_8ts0f")
+shader_parameter/sand_tex = ExtResource("3_ci4o0")
+shader_parameter/sand_n = ExtResource("2_c167c")
+shader_parameter/half_h = null

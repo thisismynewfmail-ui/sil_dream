@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/sd_sandstream.gdshader" id="1_6mbxm"]
+[ext_resource type="Texture2D" path="res://assets/textures/sand.jpg" id="2_dp2sm"]
+
+[resource]
+resource_name = "sand_stream"
+render_priority = 0
+shader = ExtResource("1_6mbxm")
+shader_parameter/sand_tex = ExtResource("2_dp2sm")
