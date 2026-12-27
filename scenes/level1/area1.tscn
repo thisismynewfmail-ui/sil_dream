@@ -206,13 +206,13 @@ points = PackedVector3Array(0.08255934, 0.015851997, 0.018453669, -0.082474604, 
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_68coc"]
 points = PackedVector3Array(0.08255934, 0.015851997, 0.018453669, -0.082474604, -0.017796844, -0.022804284, -0.07480967, -0.01770172, -0.037671, -0.032120757, 0.14729524, -0.008092968, -0.0714632, -0.036666397, 0.033394072, 0.061532717, -0.038521912, -0.04042292, 0.051665187, -0.10809523, 0.003866746, 0.059302382, 0.09396716, -0.033861637, 0.051665187, 0.08739747, 0.035781182, -0.052057512, -0.10809523, -0.012085787, -0.052057512, 0.08739747, 0.035781182, 0.014940271, -0.07891388, 0.033769373, -0.055383004, 0.08579891, -0.03720826, -0.079618305, 0.08385944, 0.0072260713, 0.031711243, 0.14729524, -0.0001260736, -0.011105618, -0.013113969, -0.047738597, 0.07954422, 0.08415465, -0.015492992, 0.07911176, -0.0143837, 0.03366215, 0.021670924, -0.06797129, -0.040584706, 0.082390524, -0.017944776, -0.022878235, -0.052057512, -0.10809523, 0.003866746, 0.051665187, -0.10809523, -0.012085787, -0.07539514, 0.08725118, -0.02290307, 0.07526365, 0.08752496, 0.014753519, -0.03293293, -0.06407286, -0.040489838, -0.07886058, 0.015868528, 0.033338718, 0.072400324, 0.0050883708, -0.040412772, 0.0106272055, 0.01600067, -0.047462836, -0.083056204, -0.018061217, 0.014717405, -0.037873324, -0.07083641, 0.033559047, -0.032120757, 0.14729524, -0.0001260736, 0.05144684, 0.089690134, -0.037304524)
 
-[node name="Area1" type="Node3D" unique_id=486296966]
+[node name="Area1" type="Node3D" unique_id=1029702719]
 script = ExtResource("1_staya")
 
-[node name="World" type="WorldEnvironment" parent="." unique_id=1312610405]
+[node name="World" type="WorldEnvironment" parent="." unique_id=2116670375]
 environment = SubResource("Environment_sjbkp")
 
-[node name="Sun" type="DirectionalLight3D" parent="." unique_id=1058625060]
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=1505991212]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 30, 0)
 light_color = Color(1, 0.965, 0.905, 1)
 light_energy = 2.5
@@ -227,7 +227,7 @@ directional_shadow_split_3 = 0.42
 directional_shadow_blend_splits = true
 directional_shadow_max_distance = 170.0
 
-[node name="Earthshine" type="DirectionalLight3D" parent="." unique_id=1248729650]
+[node name="Earthshine" type="DirectionalLight3D" parent="." unique_id=2027521449]
 transform = Transform3D(-0.8589643, 0.11341944, 0.49931586, 0, 0.9751588, -0.22150703, -0.5120354, -0.19026664, -0.8376266, 0, 20, 0)
 light_color = Color(0.45, 0.62, 1, 1)
 light_energy = 0.1
@@ -235,225 +235,225 @@ light_specular = 0.4
 light_cull_mask = 1048571
 sky_mode = 1
 
-[node name="Earth" type="MeshInstance3D" parent="." unique_id=1458849534]
+[node name="Earth" type="MeshInstance3D" parent="." unique_id=385052427]
 transform = Transform3D(0.04990709, 0.5026774, 0.8629946, -0.090525344, 0.8628217, -0.49731904, -0.99461114, -0.053289942, 0.08856082, 1997.2, -886, -3350.4)
 layers = 32
 material_override = ExtResource("3_7fv3q")
 cast_shadow = 0
 mesh = SubResource("SphereMesh_j6547")
 
-[node name="Atmosphere" type="MeshInstance3D" parent="." unique_id=298353214]
+[node name="Atmosphere" type="MeshInstance3D" parent="." unique_id=793664962]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1997.2, -886, -3350.4)
 layers = 32
 material_override = ExtResource("4_tjuwg")
 cast_shadow = 0
 mesh = SubResource("SphereMesh_q0xuf")
 
-[node name="Cross" type="Node3D" parent="." unique_id=148510047]
+[node name="Cross" type="Node3D" parent="." unique_id=853620160]
 
-[node name="Floor" type="StaticBody3D" parent="Cross" unique_id=1913765164]
+[node name="Floor" type="StaticBody3D" parent="Cross" unique_id=275687499]
 script = ExtResource("5_2n0ms")
 cells = Array[Vector2i]([Vector2i(0, -10), Vector2i(1, -10), Vector2i(2, -10), Vector2i(3, -10), Vector2i(4, -10), Vector2i(5, -10), Vector2i(6, -10), Vector2i(7, -10), Vector2i(8, -10), Vector2i(9, -10), Vector2i(0, -9), Vector2i(1, -9), Vector2i(2, -9), Vector2i(3, -9), Vector2i(4, -9), Vector2i(5, -9), Vector2i(6, -9), Vector2i(7, -9), Vector2i(8, -9), Vector2i(9, -9), Vector2i(0, -8), Vector2i(1, -8), Vector2i(2, -8), Vector2i(3, -8), Vector2i(4, -8), Vector2i(5, -8), Vector2i(6, -8), Vector2i(7, -8), Vector2i(8, -8), Vector2i(9, -8), Vector2i(0, -7), Vector2i(1, -7), Vector2i(2, -7), Vector2i(3, -7), Vector2i(4, -7), Vector2i(5, -7), Vector2i(6, -7), Vector2i(7, -7), Vector2i(8, -7), Vector2i(9, -7), Vector2i(0, -6), Vector2i(1, -6), Vector2i(2, -6), Vector2i(3, -6), Vector2i(4, -6), Vector2i(5, -6), Vector2i(6, -6), Vector2i(7, -6), Vector2i(8, -6), Vector2i(9, -6), Vector2i(0, -5), Vector2i(1, -5), Vector2i(2, -5), Vector2i(3, -5), Vector2i(4, -5), Vector2i(5, -5), Vector2i(6, -5), Vector2i(7, -5), Vector2i(8, -5), Vector2i(9, -5), Vector2i(0, -4), Vector2i(1, -4), Vector2i(2, -4), Vector2i(3, -4), Vector2i(4, -4), Vector2i(5, -4), Vector2i(6, -4), Vector2i(7, -4), Vector2i(8, -4), Vector2i(9, -4), Vector2i(0, -3), Vector2i(1, -3), Vector2i(2, -3), Vector2i(3, -3), Vector2i(4, -3), Vector2i(5, -3), Vector2i(6, -3), Vector2i(7, -3), Vector2i(8, -3), Vector2i(9, -3), Vector2i(0, -2), Vector2i(1, -2), Vector2i(2, -2), Vector2i(3, -2), Vector2i(4, -2), Vector2i(5, -2), Vector2i(6, -2), Vector2i(7, -2), Vector2i(8, -2), Vector2i(9, -2), Vector2i(0, -1), Vector2i(1, -1), Vector2i(2, -1), Vector2i(3, -1), Vector2i(4, -1), Vector2i(5, -1), Vector2i(6, -1), Vector2i(7, -1), Vector2i(8, -1), Vector2i(9, -1), Vector2i(0, -19), Vector2i(1, -19), Vector2i(2, -19), Vector2i(3, -19), Vector2i(4, -19), Vector2i(5, -19), Vector2i(6, -19), Vector2i(7, -19), Vector2i(8, -19), Vector2i(9, -19), Vector2i(0, -18), Vector2i(1, -18), Vector2i(2, -18), Vector2i(3, -18), Vector2i(4, -18), Vector2i(5, -18), Vector2i(6, -18), Vector2i(7, -18), Vector2i(8, -18), Vector2i(9, -18), Vector2i(0, -17), Vector2i(1, -17), Vector2i(2, -17), Vector2i(3, -17), Vector2i(4, -17), Vector2i(5, -17), Vector2i(6, -17), Vector2i(7, -17), Vector2i(8, -17), Vector2i(9, -17), Vector2i(0, -16), Vector2i(1, -16), Vector2i(2, -16), Vector2i(3, -16), Vector2i(4, -16), Vector2i(5, -16), Vector2i(6, -16), Vector2i(7, -16), Vector2i(8, -16), Vector2i(9, -16), Vector2i(0, -15), Vector2i(1, -15), Vector2i(2, -15), Vector2i(3, -15), Vector2i(4, -15), Vector2i(5, -15), Vector2i(6, -15), Vector2i(7, -15), Vector2i(8, -15), Vector2i(9, -15), Vector2i(0, -14), Vector2i(1, -14), Vector2i(2, -14), Vector2i(3, -14), Vector2i(4, -14), Vector2i(5, -14), Vector2i(6, -14), Vector2i(7, -14), Vector2i(8, -14), Vector2i(9, -14), Vector2i(0, -13), Vector2i(1, -13), Vector2i(2, -13), Vector2i(3, -13), Vector2i(4, -13), Vector2i(5, -13), Vector2i(6, -13), Vector2i(7, -13), Vector2i(8, -13), Vector2i(9, -13), Vector2i(0, -12), Vector2i(1, -12), Vector2i(2, -12), Vector2i(3, -12), Vector2i(4, -12), Vector2i(5, -12), Vector2i(6, -12), Vector2i(7, -12), Vector2i(8, -12), Vector2i(9, -12), Vector2i(0, -11), Vector2i(1, -11), Vector2i(2, -11), Vector2i(3, -11), Vector2i(4, -11), Vector2i(5, -11), Vector2i(6, -11), Vector2i(7, -11), Vector2i(8, -11), Vector2i(9, -11), Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0), Vector2i(3, 0), Vector2i(4, 0), Vector2i(5, 0), Vector2i(6, 0), Vector2i(7, 0), Vector2i(8, 0), Vector2i(9, 0), Vector2i(0, 1), Vector2i(1, 1), Vector2i(2, 1), Vector2i(3, 1), Vector2i(4, 1), Vector2i(5, 1), Vector2i(6, 1), Vector2i(7, 1), Vector2i(8, 1), Vector2i(9, 1), Vector2i(0, 2), Vector2i(1, 2), Vector2i(2, 2), Vector2i(3, 2), Vector2i(4, 2), Vector2i(5, 2), Vector2i(6, 2), Vector2i(7, 2), Vector2i(8, 2), Vector2i(9, 2), Vector2i(0, 3), Vector2i(1, 3), Vector2i(2, 3), Vector2i(3, 3), Vector2i(4, 3), Vector2i(5, 3), Vector2i(6, 3), Vector2i(7, 3), Vector2i(8, 3), Vector2i(9, 3), Vector2i(0, 4), Vector2i(1, 4), Vector2i(2, 4), Vector2i(3, 4), Vector2i(4, 4), Vector2i(5, 4), Vector2i(6, 4), Vector2i(7, 4), Vector2i(8, 4), Vector2i(9, 4), Vector2i(0, 5), Vector2i(1, 5), Vector2i(2, 5), Vector2i(3, 5), Vector2i(4, 5), Vector2i(5, 5), Vector2i(6, 5), Vector2i(7, 5), Vector2i(8, 5), Vector2i(9, 5), Vector2i(0, 6), Vector2i(1, 6), Vector2i(2, 6), Vector2i(3, 6), Vector2i(4, 6), Vector2i(5, 6), Vector2i(6, 6), Vector2i(7, 6), Vector2i(8, 6), Vector2i(9, 6), Vector2i(-27, -10), Vector2i(-26, -10), Vector2i(-25, -10), Vector2i(-24, -10), Vector2i(-23, -10), Vector2i(-22, -10), Vector2i(-21, -10), Vector2i(-20, -10), Vector2i(-19, -10), Vector2i(-18, -10), Vector2i(-17, -10), Vector2i(-16, -10), Vector2i(-15, -10), Vector2i(-14, -10), Vector2i(-13, -10), Vector2i(-12, -10), Vector2i(-11, -10), Vector2i(-10, -10), Vector2i(-9, -10), Vector2i(-8, -10), Vector2i(-7, -10), Vector2i(-6, -10), Vector2i(-5, -10), Vector2i(-4, -10), Vector2i(-3, -10), Vector2i(-2, -10), Vector2i(-1, -10), Vector2i(-27, -9), Vector2i(-26, -9), Vector2i(-25, -9), Vector2i(-24, -9), Vector2i(-23, -9), Vector2i(-22, -9), Vector2i(-21, -9), Vector2i(-20, -9), Vector2i(-19, -9), Vector2i(-18, -9), Vector2i(-17, -9), Vector2i(-16, -9), Vector2i(-15, -9), Vector2i(-14, -9), Vector2i(-13, -9), Vector2i(-12, -9), Vector2i(-11, -9), Vector2i(-10, -9), Vector2i(-9, -9), Vector2i(-8, -9), Vector2i(-7, -9), Vector2i(-6, -9), Vector2i(-5, -9), Vector2i(-4, -9), Vector2i(-3, -9), Vector2i(-2, -9), Vector2i(-1, -9), Vector2i(-27, -8), Vector2i(-26, -8), Vector2i(-25, -8), Vector2i(-24, -8), Vector2i(-23, -8), Vector2i(-22, -8), Vector2i(-21, -8), Vector2i(-20, -8), Vector2i(-19, -8), Vector2i(-18, -8), Vector2i(-17, -8), Vector2i(-16, -8), Vector2i(-15, -8), Vector2i(-14, -8), Vector2i(-13, -8), Vector2i(-12, -8), Vector2i(-11, -8), Vector2i(-10, -8), Vector2i(-9, -8), Vector2i(-8, -8), Vector2i(-7, -8), Vector2i(-6, -8), Vector2i(-5, -8), Vector2i(-4, -8), Vector2i(-3, -8), Vector2i(-2, -8), Vector2i(-1, -8), Vector2i(-27, -7), Vector2i(-26, -7), Vector2i(-25, -7), Vector2i(-24, -7), Vector2i(-23, -7), Vector2i(-22, -7), Vector2i(-21, -7), Vector2i(-20, -7), Vector2i(-19, -7), Vector2i(-18, -7), Vector2i(-17, -7), Vector2i(-16, -7), Vector2i(-15, -7), Vector2i(-14, -7), Vector2i(-13, -7), Vector2i(-12, -7), Vector2i(-11, -7), Vector2i(-10, -7), Vector2i(-9, -7), Vector2i(-8, -7), Vector2i(-7, -7), Vector2i(-6, -7), Vector2i(-5, -7), Vector2i(-4, -7), Vector2i(-3, -7), Vector2i(-2, -7), Vector2i(-1, -7), Vector2i(-27, -6), Vector2i(-26, -6), Vector2i(-25, -6), Vector2i(-24, -6), Vector2i(-23, -6), Vector2i(-22, -6), Vector2i(-21, -6), Vector2i(-20, -6), Vector2i(-19, -6), Vector2i(-18, -6), Vector2i(-17, -6), Vector2i(-16, -6), Vector2i(-15, -6), Vector2i(-14, -6), Vector2i(-13, -6), Vector2i(-12, -6), Vector2i(-11, -6), Vector2i(-10, -6), Vector2i(-9, -6), Vector2i(-8, -6), Vector2i(-7, -6), Vector2i(-6, -6), Vector2i(-5, -6), Vector2i(-4, -6), Vector2i(-3, -6), Vector2i(-2, -6), Vector2i(-1, -6), Vector2i(-27, -5), Vector2i(-26, -5), Vector2i(-25, -5), Vector2i(-24, -5), Vector2i(-23, -5), Vector2i(-22, -5), Vector2i(-21, -5), Vector2i(-20, -5), Vector2i(-19, -5), Vector2i(-18, -5), Vector2i(-17, -5), Vector2i(-16, -5), Vector2i(-15, -5), Vector2i(-14, -5), Vector2i(-13, -5), Vector2i(-12, -5), Vector2i(-11, -5), Vector2i(-10, -5), Vector2i(-9, -5), Vector2i(-8, -5), Vector2i(-7, -5), Vector2i(-6, -5), Vector2i(-5, -5), Vector2i(-4, -5), Vector2i(-3, -5), Vector2i(-2, -5), Vector2i(-1, -5), Vector2i(-27, -4), Vector2i(-26, -4), Vector2i(-25, -4), Vector2i(-24, -4), Vector2i(-23, -4), Vector2i(-22, -4), Vector2i(-21, -4), Vector2i(-20, -4), Vector2i(-19, -4), Vector2i(-18, -4), Vector2i(-17, -4), Vector2i(-16, -4), Vector2i(-15, -4), Vector2i(-14, -4), Vector2i(-13, -4), Vector2i(-12, -4), Vector2i(-11, -4), Vector2i(-10, -4), Vector2i(-9, -4), Vector2i(-8, -4), Vector2i(-7, -4), Vector2i(-6, -4), Vector2i(-5, -4), Vector2i(-4, -4), Vector2i(-3, -4), Vector2i(-2, -4), Vector2i(-1, -4), Vector2i(-27, -3), Vector2i(-26, -3), Vector2i(-25, -3), Vector2i(-24, -3), Vector2i(-23, -3), Vector2i(-22, -3), Vector2i(-21, -3), Vector2i(-20, -3), Vector2i(-19, -3), Vector2i(-18, -3), Vector2i(-17, -3), Vector2i(-16, -3), Vector2i(-15, -3), Vector2i(-14, -3), Vector2i(-13, -3), Vector2i(-12, -3), Vector2i(-11, -3), Vector2i(-10, -3), Vector2i(-9, -3), Vector2i(-8, -3), Vector2i(-7, -3), Vector2i(-6, -3), Vector2i(-5, -3), Vector2i(-4, -3), Vector2i(-3, -3), Vector2i(-2, -3), Vector2i(-1, -3), Vector2i(-27, -2), Vector2i(-26, -2), Vector2i(-25, -2), Vector2i(-24, -2), Vector2i(-23, -2), Vector2i(-22, -2), Vector2i(-21, -2), Vector2i(-20, -2), Vector2i(-19, -2), Vector2i(-18, -2), Vector2i(-17, -2), Vector2i(-16, -2), Vector2i(-15, -2), Vector2i(-14, -2), Vector2i(-13, -2), Vector2i(-12, -2), Vector2i(-11, -2), Vector2i(-10, -2), Vector2i(-9, -2), Vector2i(-8, -2), Vector2i(-7, -2), Vector2i(-6, -2), Vector2i(-5, -2), Vector2i(-4, -2), Vector2i(-3, -2), Vector2i(-2, -2), Vector2i(-1, -2), Vector2i(-27, -1), Vector2i(-26, -1), Vector2i(-25, -1), Vector2i(-24, -1), Vector2i(-23, -1), Vector2i(-22, -1), Vector2i(-21, -1), Vector2i(-20, -1), Vector2i(-19, -1), Vector2i(-18, -1), Vector2i(-17, -1), Vector2i(-16, -1), Vector2i(-15, -1), Vector2i(-14, -1), Vector2i(-13, -1), Vector2i(-12, -1), Vector2i(-11, -1), Vector2i(-10, -1), Vector2i(-9, -1), Vector2i(-8, -1), Vector2i(-7, -1), Vector2i(-6, -1), Vector2i(-5, -1), Vector2i(-4, -1), Vector2i(-3, -1), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(10, -10), Vector2i(11, -10), Vector2i(12, -10), Vector2i(13, -10), Vector2i(14, -10), Vector2i(15, -10), Vector2i(16, -10), Vector2i(17, -10), Vector2i(18, -10), Vector2i(19, -10), Vector2i(20, -10), Vector2i(21, -10), Vector2i(22, -10), Vector2i(23, -10), Vector2i(24, -10), Vector2i(25, -10), Vector2i(26, -10), Vector2i(27, -10), Vector2i(28, -10), Vector2i(29, -10), Vector2i(30, -10), Vector2i(31, -10), Vector2i(32, -10), Vector2i(33, -10), Vector2i(34, -10), Vector2i(35, -10), Vector2i(36, -10), Vector2i(37, -10), Vector2i(38, -10), Vector2i(39, -10), Vector2i(40, -10), Vector2i(41, -10), Vector2i(42, -10), Vector2i(43, -10), Vector2i(44, -10), Vector2i(45, -10), Vector2i(46, -10), Vector2i(47, -10), Vector2i(48, -10), Vector2i(49, -10), Vector2i(50, -10), Vector2i(51, -10), Vector2i(52, -10), Vector2i(53, -10), Vector2i(54, -10), Vector2i(55, -10), Vector2i(56, -10), Vector2i(57, -10), Vector2i(58, -10), Vector2i(59, -10), Vector2i(60, -10), Vector2i(61, -10), Vector2i(62, -10), Vector2i(63, -10), Vector2i(64, -10), Vector2i(65, -10), Vector2i(66, -10), Vector2i(67, -10), Vector2i(68, -10), Vector2i(69, -10), Vector2i(70, -10), Vector2i(71, -10), Vector2i(72, -10), Vector2i(73, -10), Vector2i(74, -10), Vector2i(75, -10), Vector2i(76, -10), Vector2i(77, -10), Vector2i(78, -10), Vector2i(79, -10), Vector2i(80, -10), Vector2i(81, -10), Vector2i(82, -10), Vector2i(83, -10), Vector2i(84, -10), Vector2i(85, -10), Vector2i(86, -10), Vector2i(87, -10), Vector2i(88, -10), Vector2i(89, -10), Vector2i(90, -10), Vector2i(91, -10), Vector2i(92, -10), Vector2i(93, -10), Vector2i(94, -10), Vector2i(95, -10), Vector2i(96, -10), Vector2i(97, -10), Vector2i(98, -10), Vector2i(99, -10), Vector2i(100, -10), Vector2i(101, -10), Vector2i(102, -10), Vector2i(103, -10), Vector2i(10, -9), Vector2i(11, -9), Vector2i(12, -9), Vector2i(13, -9), Vector2i(14, -9), Vector2i(15, -9), Vector2i(16, -9), Vector2i(17, -9), Vector2i(18, -9), Vector2i(19, -9), Vector2i(20, -9), Vector2i(21, -9), Vector2i(22, -9), Vector2i(23, -9), Vector2i(24, -9), Vector2i(25, -9), Vector2i(26, -9), Vector2i(27, -9), Vector2i(28, -9), Vector2i(29, -9), Vector2i(30, -9), Vector2i(31, -9), Vector2i(32, -9), Vector2i(33, -9), Vector2i(34, -9), Vector2i(35, -9), Vector2i(36, -9), Vector2i(37, -9), Vector2i(38, -9), Vector2i(39, -9), Vector2i(40, -9), Vector2i(41, -9), Vector2i(42, -9), Vector2i(43, -9), Vector2i(44, -9), Vector2i(45, -9), Vector2i(46, -9), Vector2i(47, -9), Vector2i(48, -9), Vector2i(49, -9), Vector2i(50, -9), Vector2i(51, -9), Vector2i(52, -9), Vector2i(53, -9), Vector2i(54, -9), Vector2i(55, -9), Vector2i(56, -9), Vector2i(57, -9), Vector2i(58, -9), Vector2i(59, -9), Vector2i(60, -9), Vector2i(61, -9), Vector2i(62, -9), Vector2i(63, -9), Vector2i(64, -9), Vector2i(65, -9), Vector2i(66, -9), Vector2i(67, -9), Vector2i(68, -9), Vector2i(69, -9), Vector2i(70, -9), Vector2i(71, -9), Vector2i(72, -9), Vector2i(73, -9), Vector2i(74, -9), Vector2i(75, -9), Vector2i(76, -9), Vector2i(77, -9), Vector2i(78, -9), Vector2i(79, -9), Vector2i(80, -9), Vector2i(81, -9), Vector2i(82, -9), Vector2i(83, -9), Vector2i(84, -9), Vector2i(85, -9), Vector2i(86, -9), Vector2i(87, -9), Vector2i(88, -9), Vector2i(89, -9), Vector2i(90, -9), Vector2i(91, -9), Vector2i(92, -9), Vector2i(93, -9), Vector2i(94, -9), Vector2i(95, -9), Vector2i(96, -9), Vector2i(97, -9), Vector2i(98, -9), Vector2i(99, -9), Vector2i(100, -9), Vector2i(101, -9), Vector2i(102, -9), Vector2i(103, -9), Vector2i(10, -8), Vector2i(11, -8), Vector2i(12, -8), Vector2i(13, -8), Vector2i(14, -8), Vector2i(15, -8), Vector2i(16, -8), Vector2i(17, -8), Vector2i(18, -8), Vector2i(19, -8), Vector2i(20, -8), Vector2i(21, -8), Vector2i(22, -8), Vector2i(23, -8), Vector2i(24, -8), Vector2i(25, -8), Vector2i(26, -8), Vector2i(27, -8), Vector2i(28, -8), Vector2i(29, -8), Vector2i(30, -8), Vector2i(31, -8), Vector2i(32, -8), Vector2i(33, -8), Vector2i(34, -8), Vector2i(35, -8), Vector2i(36, -8), Vector2i(37, -8), Vector2i(38, -8), Vector2i(39, -8), Vector2i(40, -8), Vector2i(41, -8), Vector2i(42, -8), Vector2i(43, -8), Vector2i(44, -8), Vector2i(45, -8), Vector2i(46, -8), Vector2i(47, -8), Vector2i(48, -8), Vector2i(49, -8), Vector2i(50, -8), Vector2i(51, -8), Vector2i(52, -8), Vector2i(53, -8), Vector2i(54, -8), Vector2i(55, -8), Vector2i(56, -8), Vector2i(57, -8), Vector2i(58, -8), Vector2i(59, -8), Vector2i(60, -8), Vector2i(61, -8), Vector2i(62, -8), Vector2i(63, -8), Vector2i(64, -8), Vector2i(65, -8), Vector2i(66, -8), Vector2i(67, -8), Vector2i(68, -8), Vector2i(69, -8), Vector2i(70, -8), Vector2i(71, -8), Vector2i(72, -8), Vector2i(73, -8), Vector2i(74, -8), Vector2i(75, -8), Vector2i(76, -8), Vector2i(77, -8), Vector2i(78, -8), Vector2i(79, -8), Vector2i(80, -8), Vector2i(81, -8), Vector2i(82, -8), Vector2i(83, -8), Vector2i(84, -8), Vector2i(85, -8), Vector2i(86, -8), Vector2i(87, -8), Vector2i(88, -8), Vector2i(89, -8), Vector2i(90, -8), Vector2i(91, -8), Vector2i(92, -8), Vector2i(93, -8), Vector2i(94, -8), Vector2i(95, -8), Vector2i(96, -8), Vector2i(97, -8), Vector2i(98, -8), Vector2i(99, -8), Vector2i(100, -8), Vector2i(101, -8), Vector2i(102, -8), Vector2i(103, -8), Vector2i(10, -7), Vector2i(11, -7), Vector2i(12, -7), Vector2i(13, -7), Vector2i(14, -7), Vector2i(15, -7), Vector2i(16, -7), Vector2i(17, -7), Vector2i(18, -7), Vector2i(19, -7), Vector2i(20, -7), Vector2i(21, -7), Vector2i(22, -7), Vector2i(23, -7), Vector2i(24, -7), Vector2i(25, -7), Vector2i(26, -7), Vector2i(27, -7), Vector2i(28, -7), Vector2i(29, -7), Vector2i(30, -7), Vector2i(31, -7), Vector2i(32, -7), Vector2i(33, -7), Vector2i(34, -7), Vector2i(35, -7), Vector2i(36, -7), Vector2i(37, -7), Vector2i(38, -7), Vector2i(39, -7), Vector2i(40, -7), Vector2i(41, -7), Vector2i(42, -7), Vector2i(43, -7), Vector2i(44, -7), Vector2i(45, -7), Vector2i(46, -7), Vector2i(47, -7), Vector2i(48, -7), Vector2i(49, -7), Vector2i(50, -7), Vector2i(51, -7), Vector2i(52, -7), Vector2i(53, -7), Vector2i(54, -7), Vector2i(55, -7), Vector2i(56, -7), Vector2i(57, -7), Vector2i(58, -7), Vector2i(59, -7), Vector2i(60, -7), Vector2i(61, -7), Vector2i(62, -7), Vector2i(63, -7), Vector2i(64, -7), Vector2i(65, -7), Vector2i(66, -7), Vector2i(67, -7), Vector2i(68, -7), Vector2i(69, -7), Vector2i(70, -7), Vector2i(71, -7), Vector2i(72, -7), Vector2i(73, -7), Vector2i(74, -7), Vector2i(75, -7), Vector2i(76, -7), Vector2i(77, -7), Vector2i(78, -7), Vector2i(79, -7), Vector2i(80, -7), Vector2i(81, -7), Vector2i(82, -7), Vector2i(83, -7), Vector2i(84, -7), Vector2i(85, -7), Vector2i(86, -7), Vector2i(87, -7), Vector2i(88, -7), Vector2i(89, -7), Vector2i(90, -7), Vector2i(91, -7), Vector2i(92, -7), Vector2i(93, -7), Vector2i(94, -7), Vector2i(95, -7), Vector2i(96, -7), Vector2i(97, -7), Vector2i(98, -7), Vector2i(99, -7), Vector2i(100, -7), Vector2i(101, -7), Vector2i(102, -7), Vector2i(103, -7), Vector2i(10, -6), Vector2i(11, -6), Vector2i(12, -6), Vector2i(13, -6), Vector2i(14, -6), Vector2i(15, -6), Vector2i(16, -6), Vector2i(17, -6), Vector2i(18, -6), Vector2i(19, -6), Vector2i(20, -6), Vector2i(21, -6), Vector2i(22, -6), Vector2i(23, -6), Vector2i(24, -6), Vector2i(25, -6), Vector2i(26, -6), Vector2i(27, -6), Vector2i(28, -6), Vector2i(29, -6), Vector2i(30, -6), Vector2i(31, -6), Vector2i(32, -6), Vector2i(33, -6), Vector2i(34, -6), Vector2i(35, -6), Vector2i(36, -6), Vector2i(37, -6), Vector2i(38, -6), Vector2i(39, -6), Vector2i(40, -6), Vector2i(41, -6), Vector2i(42, -6), Vector2i(43, -6), Vector2i(44, -6), Vector2i(45, -6), Vector2i(46, -6), Vector2i(47, -6), Vector2i(48, -6), Vector2i(49, -6), Vector2i(50, -6), Vector2i(51, -6), Vector2i(52, -6), Vector2i(53, -6), Vector2i(54, -6), Vector2i(55, -6), Vector2i(56, -6), Vector2i(57, -6), Vector2i(58, -6), Vector2i(59, -6), Vector2i(60, -6), Vector2i(61, -6), Vector2i(62, -6), Vector2i(63, -6), Vector2i(64, -6), Vector2i(65, -6), Vector2i(66, -6), Vector2i(67, -6), Vector2i(68, -6), Vector2i(69, -6), Vector2i(70, -6), Vector2i(71, -6), Vector2i(72, -6), Vector2i(73, -6), Vector2i(74, -6), Vector2i(75, -6), Vector2i(76, -6), Vector2i(77, -6), Vector2i(78, -6), Vector2i(79, -6), Vector2i(80, -6), Vector2i(81, -6), Vector2i(82, -6), Vector2i(83, -6), Vector2i(84, -6), Vector2i(85, -6), Vector2i(86, -6), Vector2i(87, -6), Vector2i(88, -6), Vector2i(89, -6), Vector2i(90, -6), Vector2i(91, -6), Vector2i(92, -6), Vector2i(93, -6), Vector2i(94, -6), Vector2i(95, -6), Vector2i(96, -6), Vector2i(97, -6), Vector2i(98, -6), Vector2i(99, -6), Vector2i(100, -6), Vector2i(101, -6), Vector2i(102, -6), Vector2i(103, -6), Vector2i(10, -5), Vector2i(11, -5), Vector2i(12, -5), Vector2i(13, -5), Vector2i(14, -5), Vector2i(15, -5), Vector2i(16, -5), Vector2i(17, -5), Vector2i(18, -5), Vector2i(19, -5), Vector2i(20, -5), Vector2i(21, -5), Vector2i(22, -5), Vector2i(23, -5), Vector2i(24, -5), Vector2i(25, -5), Vector2i(26, -5), Vector2i(27, -5), Vector2i(28, -5), Vector2i(29, -5), Vector2i(30, -5), Vector2i(31, -5), Vector2i(32, -5), Vector2i(33, -5), Vector2i(34, -5), Vector2i(35, -5), Vector2i(36, -5), Vector2i(37, -5), Vector2i(38, -5), Vector2i(39, -5), Vector2i(40, -5), Vector2i(41, -5), Vector2i(42, -5), Vector2i(43, -5), Vector2i(44, -5), Vector2i(45, -5), Vector2i(46, -5), Vector2i(47, -5), Vector2i(48, -5), Vector2i(49, -5), Vector2i(50, -5), Vector2i(51, -5), Vector2i(52, -5), Vector2i(53, -5), Vector2i(54, -5), Vector2i(55, -5), Vector2i(56, -5), Vector2i(57, -5), Vector2i(58, -5), Vector2i(59, -5), Vector2i(60, -5), Vector2i(61, -5), Vector2i(62, -5), Vector2i(63, -5), Vector2i(64, -5), Vector2i(65, -5), Vector2i(66, -5), Vector2i(67, -5), Vector2i(68, -5), Vector2i(69, -5), Vector2i(70, -5), Vector2i(71, -5), Vector2i(72, -5), Vector2i(73, -5), Vector2i(74, -5), Vector2i(75, -5), Vector2i(76, -5), Vector2i(77, -5), Vector2i(78, -5), Vector2i(79, -5), Vector2i(80, -5), Vector2i(81, -5), Vector2i(82, -5), Vector2i(83, -5), Vector2i(84, -5), Vector2i(85, -5), Vector2i(86, -5), Vector2i(87, -5), Vector2i(88, -5), Vector2i(89, -5), Vector2i(90, -5), Vector2i(91, -5), Vector2i(92, -5), Vector2i(93, -5), Vector2i(94, -5), Vector2i(95, -5), Vector2i(96, -5), Vector2i(97, -5), Vector2i(98, -5), Vector2i(99, -5), Vector2i(100, -5), Vector2i(101, -5), Vector2i(102, -5), Vector2i(103, -5), Vector2i(10, -4), Vector2i(11, -4), Vector2i(12, -4), Vector2i(13, -4), Vector2i(14, -4), Vector2i(15, -4), Vector2i(16, -4), Vector2i(17, -4), Vector2i(18, -4), Vector2i(19, -4), Vector2i(20, -4), Vector2i(21, -4), Vector2i(22, -4), Vector2i(23, -4), Vector2i(24, -4), Vector2i(25, -4), Vector2i(26, -4), Vector2i(27, -4), Vector2i(28, -4), Vector2i(29, -4), Vector2i(30, -4), Vector2i(31, -4), Vector2i(32, -4), Vector2i(33, -4), Vector2i(34, -4), Vector2i(35, -4), Vector2i(36, -4), Vector2i(37, -4), Vector2i(38, -4), Vector2i(39, -4), Vector2i(40, -4), Vector2i(41, -4), Vector2i(42, -4), Vector2i(43, -4), Vector2i(44, -4), Vector2i(45, -4), Vector2i(46, -4), Vector2i(47, -4), Vector2i(48, -4), Vector2i(49, -4), Vector2i(50, -4), Vector2i(51, -4), Vector2i(52, -4), Vector2i(53, -4), Vector2i(54, -4), Vector2i(55, -4), Vector2i(56, -4), Vector2i(57, -4), Vector2i(58, -4), Vector2i(59, -4), Vector2i(60, -4), Vector2i(61, -4), Vector2i(62, -4), Vector2i(63, -4), Vector2i(64, -4), Vector2i(65, -4), Vector2i(66, -4), Vector2i(67, -4), Vector2i(68, -4), Vector2i(69, -4), Vector2i(70, -4), Vector2i(71, -4), Vector2i(72, -4), Vector2i(73, -4), Vector2i(74, -4), Vector2i(75, -4), Vector2i(76, -4), Vector2i(77, -4), Vector2i(78, -4), Vector2i(79, -4), Vector2i(80, -4), Vector2i(81, -4), Vector2i(82, -4), Vector2i(83, -4), Vector2i(84, -4), Vector2i(85, -4), Vector2i(86, -4), Vector2i(87, -4), Vector2i(88, -4), Vector2i(89, -4), Vector2i(90, -4), Vector2i(91, -4), Vector2i(92, -4), Vector2i(93, -4), Vector2i(94, -4), Vector2i(95, -4), Vector2i(96, -4), Vector2i(97, -4), Vector2i(98, -4), Vector2i(99, -4), Vector2i(100, -4), Vector2i(101, -4), Vector2i(102, -4), Vector2i(103, -4), Vector2i(10, -3), Vector2i(11, -3), Vector2i(12, -3), Vector2i(13, -3), Vector2i(14, -3), Vector2i(15, -3), Vector2i(16, -3), Vector2i(17, -3), Vector2i(18, -3), Vector2i(19, -3), Vector2i(20, -3), Vector2i(21, -3), Vector2i(22, -3), Vector2i(23, -3), Vector2i(24, -3), Vector2i(25, -3), Vector2i(26, -3), Vector2i(27, -3), Vector2i(28, -3), Vector2i(29, -3), Vector2i(30, -3), Vector2i(31, -3), Vector2i(32, -3), Vector2i(33, -3), Vector2i(34, -3), Vector2i(35, -3), Vector2i(36, -3), Vector2i(37, -3), Vector2i(38, -3), Vector2i(39, -3), Vector2i(40, -3), Vector2i(41, -3), Vector2i(42, -3), Vector2i(43, -3), Vector2i(44, -3), Vector2i(45, -3), Vector2i(46, -3), Vector2i(47, -3), Vector2i(48, -3), Vector2i(49, -3), Vector2i(50, -3), Vector2i(51, -3), Vector2i(52, -3), Vector2i(53, -3), Vector2i(54, -3), Vector2i(55, -3), Vector2i(56, -3), Vector2i(57, -3), Vector2i(58, -3), Vector2i(59, -3), Vector2i(60, -3), Vector2i(61, -3), Vector2i(62, -3), Vector2i(63, -3), Vector2i(64, -3), Vector2i(65, -3), Vector2i(66, -3), Vector2i(67, -3), Vector2i(68, -3), Vector2i(69, -3), Vector2i(70, -3), Vector2i(71, -3), Vector2i(72, -3), Vector2i(73, -3), Vector2i(74, -3), Vector2i(75, -3), Vector2i(76, -3), Vector2i(77, -3), Vector2i(78, -3), Vector2i(79, -3), Vector2i(80, -3), Vector2i(81, -3), Vector2i(82, -3), Vector2i(83, -3), Vector2i(84, -3), Vector2i(85, -3), Vector2i(86, -3), Vector2i(87, -3), Vector2i(88, -3), Vector2i(89, -3), Vector2i(90, -3), Vector2i(91, -3), Vector2i(92, -3), Vector2i(93, -3), Vector2i(94, -3), Vector2i(95, -3), Vector2i(96, -3), Vector2i(97, -3), Vector2i(98, -3), Vector2i(99, -3), Vector2i(100, -3), Vector2i(101, -3), Vector2i(102, -3), Vector2i(103, -3), Vector2i(10, -2), Vector2i(11, -2), Vector2i(12, -2), Vector2i(13, -2), Vector2i(14, -2), Vector2i(15, -2), Vector2i(16, -2), Vector2i(17, -2), Vector2i(18, -2), Vector2i(19, -2), Vector2i(20, -2), Vector2i(21, -2), Vector2i(22, -2), Vector2i(23, -2), Vector2i(24, -2), Vector2i(25, -2), Vector2i(26, -2), Vector2i(27, -2), Vector2i(28, -2), Vector2i(29, -2), Vector2i(30, -2), Vector2i(31, -2), Vector2i(32, -2), Vector2i(33, -2), Vector2i(34, -2), Vector2i(35, -2), Vector2i(36, -2), Vector2i(37, -2), Vector2i(38, -2), Vector2i(39, -2), Vector2i(40, -2), Vector2i(41, -2), Vector2i(42, -2), Vector2i(43, -2), Vector2i(44, -2), Vector2i(45, -2), Vector2i(46, -2), Vector2i(47, -2), Vector2i(48, -2), Vector2i(49, -2), Vector2i(50, -2), Vector2i(51, -2), Vector2i(52, -2), Vector2i(53, -2), Vector2i(54, -2), Vector2i(55, -2), Vector2i(56, -2), Vector2i(57, -2), Vector2i(58, -2), Vector2i(59, -2), Vector2i(60, -2), Vector2i(61, -2), Vector2i(62, -2), Vector2i(63, -2), Vector2i(64, -2), Vector2i(65, -2), Vector2i(66, -2), Vector2i(67, -2), Vector2i(68, -2), Vector2i(69, -2), Vector2i(70, -2), Vector2i(71, -2), Vector2i(72, -2), Vector2i(73, -2), Vector2i(74, -2), Vector2i(75, -2), Vector2i(76, -2), Vector2i(77, -2), Vector2i(78, -2), Vector2i(79, -2), Vector2i(80, -2), Vector2i(81, -2), Vector2i(82, -2), Vector2i(83, -2), Vector2i(84, -2), Vector2i(85, -2), Vector2i(86, -2), Vector2i(87, -2), Vector2i(88, -2), Vector2i(89, -2), Vector2i(90, -2), Vector2i(91, -2), Vector2i(92, -2), Vector2i(93, -2), Vector2i(94, -2), Vector2i(95, -2), Vector2i(96, -2), Vector2i(97, -2), Vector2i(98, -2), Vector2i(99, -2), Vector2i(100, -2), Vector2i(101, -2), Vector2i(102, -2), Vector2i(103, -2), Vector2i(10, -1), Vector2i(11, -1), Vector2i(12, -1), Vector2i(13, -1), Vector2i(14, -1), Vector2i(15, -1), Vector2i(16, -1), Vector2i(17, -1), Vector2i(18, -1), Vector2i(19, -1), Vector2i(20, -1), Vector2i(21, -1), Vector2i(22, -1), Vector2i(23, -1), Vector2i(24, -1), Vector2i(25, -1), Vector2i(26, -1), Vector2i(27, -1), Vector2i(28, -1), Vector2i(29, -1), Vector2i(30, -1), Vector2i(31, -1), Vector2i(32, -1), Vector2i(33, -1), Vector2i(34, -1), Vector2i(35, -1), Vector2i(36, -1), Vector2i(37, -1), Vector2i(38, -1), Vector2i(39, -1), Vector2i(40, -1), Vector2i(41, -1), Vector2i(42, -1), Vector2i(43, -1), Vector2i(44, -1), Vector2i(45, -1), Vector2i(46, -1), Vector2i(47, -1), Vector2i(48, -1), Vector2i(49, -1), Vector2i(50, -1), Vector2i(51, -1), Vector2i(52, -1), Vector2i(53, -1), Vector2i(54, -1), Vector2i(55, -1), Vector2i(56, -1), Vector2i(57, -1), Vector2i(58, -1), Vector2i(59, -1), Vector2i(60, -1), Vector2i(61, -1), Vector2i(62, -1), Vector2i(63, -1), Vector2i(64, -1), Vector2i(65, -1), Vector2i(66, -1), Vector2i(67, -1), Vector2i(68, -1), Vector2i(69, -1), Vector2i(70, -1), Vector2i(71, -1), Vector2i(72, -1), Vector2i(73, -1), Vector2i(74, -1), Vector2i(75, -1), Vector2i(76, -1), Vector2i(77, -1), Vector2i(78, -1), Vector2i(79, -1), Vector2i(80, -1), Vector2i(81, -1), Vector2i(82, -1), Vector2i(83, -1), Vector2i(84, -1), Vector2i(85, -1), Vector2i(86, -1), Vector2i(87, -1), Vector2i(88, -1), Vector2i(89, -1), Vector2i(90, -1), Vector2i(91, -1), Vector2i(92, -1), Vector2i(93, -1), Vector2i(94, -1), Vector2i(95, -1), Vector2i(96, -1), Vector2i(97, -1), Vector2i(98, -1), Vector2i(99, -1), Vector2i(100, -1), Vector2i(101, -1), Vector2i(102, -1), Vector2i(103, -1)])
 material = ExtResource("6_tm5nq")
 
-[node name="Column" type="StaticBody3D" parent="Cross" unique_id=1660781254]
+[node name="Column" type="StaticBody3D" parent="Cross" unique_id=124357438]
 transform = Transform3D(0.962632, 0, -0.27081296, 0, 1, 0, 0.27081296, 0, 0.962632, 0.5, 0, -0.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Column2" type="StaticBody3D" parent="Cross" unique_id=1779412716]
+[node name="Column2" type="StaticBody3D" parent="Cross" unique_id=519086396]
 transform = Transform3D(-0.9972113, 0, 0.074630104, 0, 1, 0, -0.074630104, 0, -0.9972113, 9.5, 0, -0.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Column3" type="StaticBody3D" parent="Cross" unique_id=65210993]
+[node name="Column3" type="StaticBody3D" parent="Cross" unique_id=854584558]
 transform = Transform3D(0.9655462, 0, 0.26023176, 0, 1, 0, -0.26023176, 0, 0.9655462, 0.5, 0, -9.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Column4" type="StaticBody3D" parent="Cross" unique_id=808075386]
+[node name="Column4" type="StaticBody3D" parent="Cross" unique_id=1276812824]
 transform = Transform3D(0.5296978, 0, -0.84818643, 0, 1, 0, 0.84818643, 0, 0.5296978, 9.5, 0, -9.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Arch" type="StaticBody3D" parent="Cross" unique_id=139085931]
+[node name="Arch" type="StaticBody3D" parent="Cross" unique_id=2118880635]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -0.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="Arch2" type="StaticBody3D" parent="Cross" unique_id=1927629203]
+[node name="Arch2" type="StaticBody3D" parent="Cross" unique_id=1020467201]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -9.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="Arch3" type="StaticBody3D" parent="Cross" unique_id=84146848]
+[node name="Arch3" type="StaticBody3D" parent="Cross" unique_id=59641891]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.5, 0, -5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="Arch4" type="StaticBody3D" parent="Cross" unique_id=1558207473]
+[node name="Arch4" type="StaticBody3D" parent="Cross" unique_id=1153820300]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.5, 0, -5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="Column5" type="StaticBody3D" parent="Cross" unique_id=1728895329]
+[node name="Column5" type="StaticBody3D" parent="Cross" unique_id=1301757144]
 transform = Transform3D(0.46337298, 0, -0.88616335, 0, 1, 0, 0.88616335, 0, 0.46337298, 0.5, 0, -18.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Column6" type="StaticBody3D" parent="Cross" unique_id=909436217]
+[node name="Column6" type="StaticBody3D" parent="Cross" unique_id=399728542]
 transform = Transform3D(-0.8455813, 0, 0.5338466, 0, 1, 0, -0.5338466, 0, -0.8455813, 9.5, 0, -18.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Arch5" type="StaticBody3D" parent="Cross" unique_id=725570866]
+[node name="Arch5" type="StaticBody3D" parent="Cross" unique_id=1425967010]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -18.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="ShadowFloor" type="MeshInstance3D" parent="." unique_id=1842594739]
+[node name="ShadowFloor" type="MeshInstance3D" parent="." unique_id=413412102]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, -0.012, -20)
 layers = 4
 material_override = ExtResource("10_nptjq")
 cast_shadow = 0
 mesh = SubResource("PlaneMesh_ufrgc")
 
-[node name="Mirror" type="Node3D" parent="." unique_id=1736618274]
+[node name="Mirror" type="Node3D" parent="." unique_id=816801595]
 script = ExtResource("11_5o788")
 materials = Array[ShaderMaterial]([ExtResource("6_tm5nq"), ExtResource("10_nptjq")])
 
-[node name="Grid" type="Node" parent="." unique_id=1051830064 groups=["grid"]]
+[node name="Grid" type="Node" parent="." unique_id=330266526 groups=["grid"]]
 script = ExtResource("12_fd5do")
 
-[node name="West" type="Node3D" parent="." unique_id=1924733359]
+[node name="West" type="Node3D" parent="." unique_id=1606873132]
 
-[node name="Column" type="StaticBody3D" parent="West" unique_id=1165552029]
+[node name="Column" type="StaticBody3D" parent="West" unique_id=1090167610]
 transform = Transform3D(0.9730458, 0, -0.23061179, 0, 1, 0, 0.23061179, 0, 0.9730458, -8.5, 0, -0.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Column2" type="StaticBody3D" parent="West" unique_id=1570295118]
+[node name="Column2" type="StaticBody3D" parent="West" unique_id=21697482]
 transform = Transform3D(0.95232856, 0, 0.30507421, 0, 1, 0, -0.30507421, 0, 0.95232856, -8.5, 0, -9.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Arch" type="StaticBody3D" parent="West" unique_id=444979287]
+[node name="Arch" type="StaticBody3D" parent="West" unique_id=1324542417]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8.5, 0, -5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="Column3" type="StaticBody3D" parent="West" unique_id=85777917]
+[node name="Column3" type="StaticBody3D" parent="West" unique_id=1404317448]
 transform = Transform3D(0.9835708, 0, 0.18052286, 0, 1, 0, -0.18052286, 0, 0.9835708, -17.5, 0, -0.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Column4" type="StaticBody3D" parent="West" unique_id=200372296]
+[node name="Column4" type="StaticBody3D" parent="West" unique_id=1874554649]
 transform = Transform3D(0.31305093, 0, -0.94973636, 0, 1, 0, 0.94973636, 0, 0.31305093, -17.5, 0, -9.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Arch2" type="StaticBody3D" parent="West" unique_id=1232781963]
+[node name="Arch2" type="StaticBody3D" parent="West" unique_id=1360070900]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -17.5, 0, -5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="Column5" type="StaticBody3D" parent="West" unique_id=158817915]
+[node name="Column5" type="StaticBody3D" parent="West" unique_id=82164405]
 transform = Transform3D(0.78463453, 0, 0.6199586, 0, 1, 0, -0.6199586, 0, 0.78463453, -26.5, 0, -0.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Stump" type="StaticBody3D" parent="West" unique_id=1260247244]
+[node name="Stump" type="StaticBody3D" parent="West" unique_id=1923818456]
 transform = Transform3D(0.76604444, 0, 0.6427876, 0, 1, 0, -0.6427876, 0, 0.76604444, -26.5, 0, -9.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("13_8mg8x")
 surf = "granite"
 
-[node name="ArchStub" type="StaticBody3D" parent="West" unique_id=207405497]
+[node name="ArchStub" type="StaticBody3D" parent="West" unique_id=1334432050]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -26.5, 0, -5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("14_vqr73")
 surf = "granite"
 
-[node name="Court" type="StaticBody3D" parent="West" unique_id=989533026]
+[node name="Court" type="StaticBody3D" parent="West" unique_id=2050252617]
 script = ExtResource("5_2n0ms")
 cells = Array[Vector2i]([Vector2i(-38, -13), Vector2i(-37, -13), Vector2i(-36, -13), Vector2i(-35, -13), Vector2i(-34, -13), Vector2i(-33, -13), Vector2i(-32, -13), Vector2i(-31, -13), Vector2i(-39, -12), Vector2i(-38, -12), Vector2i(-37, -12), Vector2i(-36, -12), Vector2i(-35, -12), Vector2i(-34, -12), Vector2i(-33, -12), Vector2i(-32, -12), Vector2i(-31, -12), Vector2i(-30, -12), Vector2i(-29, -12), Vector2i(-41, -11), Vector2i(-40, -11), Vector2i(-39, -11), Vector2i(-38, -11), Vector2i(-37, -11), Vector2i(-36, -11), Vector2i(-35, -11), Vector2i(-34, -11), Vector2i(-33, -11), Vector2i(-32, -11), Vector2i(-31, -11), Vector2i(-30, -11), Vector2i(-29, -11), Vector2i(-42, -10), Vector2i(-41, -10), Vector2i(-40, -10), Vector2i(-39, -10), Vector2i(-38, -10), Vector2i(-37, -10), Vector2i(-36, -10), Vector2i(-35, -10), Vector2i(-34, -10), Vector2i(-33, -10), Vector2i(-32, -10), Vector2i(-31, -10), Vector2i(-30, -10), Vector2i(-29, -10), Vector2i(-28, -10), Vector2i(-42, -9), Vector2i(-41, -9), Vector2i(-40, -9), Vector2i(-39, -9), Vector2i(-38, -9), Vector2i(-37, -9), Vector2i(-36, -9), Vector2i(-35, -9), Vector2i(-34, -9), Vector2i(-33, -9), Vector2i(-32, -9), Vector2i(-31, -9), Vector2i(-30, -9), Vector2i(-29, -9), Vector2i(-28, -9), Vector2i(-42, -8), Vector2i(-41, -8), Vector2i(-40, -8), Vector2i(-39, -8), Vector2i(-38, -8), Vector2i(-37, -8), Vector2i(-36, -8), Vector2i(-35, -8), Vector2i(-34, -8), Vector2i(-33, -8), Vector2i(-32, -8), Vector2i(-31, -8), Vector2i(-30, -8), Vector2i(-29, -8), Vector2i(-28, -8), Vector2i(-42, -7), Vector2i(-41, -7), Vector2i(-40, -7), Vector2i(-39, -7), Vector2i(-38, -7), Vector2i(-37, -7), Vector2i(-36, -7), Vector2i(-35, -7), Vector2i(-34, -7), Vector2i(-33, -7), Vector2i(-32, -7), Vector2i(-31, -7), Vector2i(-30, -7), Vector2i(-29, -7), Vector2i(-28, -7), Vector2i(-42, -6), Vector2i(-41, -6), Vector2i(-40, -6), Vector2i(-39, -6), Vector2i(-38, -6), Vector2i(-37, -6), Vector2i(-36, -6), Vector2i(-35, -6), Vector2i(-34, -6), Vector2i(-33, -6), Vector2i(-32, -6), Vector2i(-31, -6), Vector2i(-30, -6), Vector2i(-29, -6), Vector2i(-28, -6), Vector2i(-42, -5), Vector2i(-41, -5), Vector2i(-40, -5), Vector2i(-39, -5), Vector2i(-38, -5), Vector2i(-37, -5), Vector2i(-36, -5), Vector2i(-35, -5), Vector2i(-34, -5), Vector2i(-33, -5), Vector2i(-32, -5), Vector2i(-31, -5), Vector2i(-30, -5), Vector2i(-29, -5), Vector2i(-28, -5), Vector2i(-42, -4), Vector2i(-41, -4), Vector2i(-40, -4), Vector2i(-39, -4), Vector2i(-38, -4), Vector2i(-37, -4), Vector2i(-36, -4), Vector2i(-35, -4), Vector2i(-34, -4), Vector2i(-33, -4), Vector2i(-32, -4), Vector2i(-31, -4), Vector2i(-30, -4), Vector2i(-29, -4), Vector2i(-28, -4), Vector2i(-42, -3), Vector2i(-41, -3), Vector2i(-40, -3), Vector2i(-39, -3), Vector2i(-38, -3), Vector2i(-37, -3), Vector2i(-36, -3), Vector2i(-35, -3), Vector2i(-34, -3), Vector2i(-33, -3), Vector2i(-32, -3), Vector2i(-31, -3), Vector2i(-30, -3), Vector2i(-29, -3), Vector2i(-28, -3), Vector2i(-42, -2), Vector2i(-41, -2), Vector2i(-40, -2), Vector2i(-39, -2), Vector2i(-38, -2), Vector2i(-37, -2), Vector2i(-36, -2), Vector2i(-35, -2), Vector2i(-34, -2), Vector2i(-33, -2), Vector2i(-32, -2), Vector2i(-31, -2), Vector2i(-30, -2), Vector2i(-29, -2), Vector2i(-28, -2), Vector2i(-41, -1), Vector2i(-40, -1), Vector2i(-39, -1), Vector2i(-38, -1), Vector2i(-37, -1), Vector2i(-36, -1), Vector2i(-35, -1), Vector2i(-34, -1), Vector2i(-33, -1), Vector2i(-32, -1), Vector2i(-31, -1), Vector2i(-30, -1), Vector2i(-29, -1), Vector2i(-28, -1), Vector2i(-41, 0), Vector2i(-40, 0), Vector2i(-39, 0), Vector2i(-38, 0), Vector2i(-37, 0), Vector2i(-36, 0), Vector2i(-35, 0), Vector2i(-34, 0), Vector2i(-33, 0), Vector2i(-32, 0), Vector2i(-31, 0), Vector2i(-30, 0), Vector2i(-29, 0), Vector2i(-40, 1), Vector2i(-39, 1), Vector2i(-38, 1), Vector2i(-37, 1), Vector2i(-36, 1), Vector2i(-35, 1), Vector2i(-34, 1), Vector2i(-33, 1), Vector2i(-32, 1), Vector2i(-31, 1), Vector2i(-30, 1), Vector2i(-38, 2), Vector2i(-37, 2), Vector2i(-36, 2), Vector2i(-35, 2), Vector2i(-34, 2), Vector2i(-33, 2), Vector2i(-32, 2), Vector2i(-31, 2), Vector2i(-35, 3), Vector2i(-34, 3)])
 material = ExtResource("6_tm5nq")
 
-[node name="GreatHand" type="StaticBody3D" parent="West" unique_id=932099225]
+[node name="GreatHand" type="StaticBody3D" parent="West" unique_id=1470867111]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34, 0, -5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("15_b8037")
 surf = "metal"
 
-[node name="Rubble" type="StaticBody3D" parent="West" unique_id=1593003214]
+[node name="Rubble" type="StaticBody3D" parent="West" unique_id=1189750096]
 transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, -38.6, -0.05, -10.4)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("16_nm710")
 
-[node name="Stump2" type="StaticBody3D" parent="West" unique_id=488414420]
+[node name="Stump2" type="StaticBody3D" parent="West" unique_id=1437430273]
 transform = Transform3D(0.34202015, 0, 0.9396926, 0, 1, 0, -0.9396926, 0, 0.34202015, -39.5, 0, -0.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("17_ttrev")
 surf = "granite"
 
-[node name="Stump3" type="StaticBody3D" parent="West" unique_id=1920754389]
+[node name="Stump3" type="StaticBody3D" parent="West" unique_id=588093622]
 transform = Transform3D(-0.9396926, 0, 0.3420202, 0, 1, 0, -0.3420202, 0, -0.9396926, -29, 0, 1.2)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("18_bxpw5")
 surf = "granite"
 
-[node name="Drum" type="StaticBody3D" parent="West" unique_id=309116196]
+[node name="Drum" type="StaticBody3D" parent="West" unique_id=1635027165]
 transform = Transform3D(0.90630776, 0.42261827, -1.8473232e-08, 0, -4.371139e-08, -1, -0.42261827, 0.90630776, -3.961597e-08, -36.4, 0.265, 1.6)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("19_8foc5")
 surf = "granite"
 
-[node name="Beyond" type="Node3D" parent="." unique_id=1350704021]
+[node name="Beyond" type="Node3D" parent="." unique_id=1945672530]
 process_mode = 4
 visible = false
 
-[node name="IX" type="Node3D" parent="Beyond" unique_id=452063972]
+[node name="IX" type="Node3D" parent="Beyond" unique_id=1015539500]
 
-[node name="Floor" type="StaticBody3D" parent="Beyond/IX" unique_id=1870763322]
+[node name="Floor" type="StaticBody3D" parent="Beyond/IX" unique_id=1789686250]
 script = ExtResource("5_2n0ms")
 cells = Array[Vector2i]([Vector2i(-62, -24), Vector2i(-61, -24), Vector2i(-60, -24), Vector2i(-59, -24), Vector2i(-58, -24), Vector2i(-57, -24), Vector2i(-56, -24), Vector2i(-64, -23), Vector2i(-63, -23), Vector2i(-62, -23), Vector2i(-61, -23), Vector2i(-60, -23), Vector2i(-59, -23), Vector2i(-58, -23), Vector2i(-57, -23), Vector2i(-56, -23), Vector2i(-64, -22), Vector2i(-63, -22), Vector2i(-62, -22), Vector2i(-61, -22), Vector2i(-60, -22), Vector2i(-59, -22), Vector2i(-58, -22), Vector2i(-57, -22), Vector2i(-56, -22), Vector2i(-63, -21), Vector2i(-62, -21), Vector2i(-61, -21), Vector2i(-60, -21), Vector2i(-59, -21), Vector2i(-58, -21), Vector2i(-57, -21), Vector2i(-56, -21), Vector2i(-55, -21), Vector2i(-64, -20), Vector2i(-63, -20), Vector2i(-62, -20), Vector2i(-61, -20), Vector2i(-60, -20), Vector2i(-59, -20), Vector2i(-58, -20), Vector2i(-57, -20), Vector2i(-56, -20), Vector2i(-64, -19), Vector2i(-63, -19), Vector2i(-62, -19), Vector2i(-61, -19), Vector2i(-60, -19), Vector2i(-59, -19), Vector2i(-58, -19), Vector2i(-57, -19), Vector2i(-56, -19), Vector2i(-64, -18), Vector2i(-63, -18), Vector2i(-62, -18), Vector2i(-61, -18), Vector2i(-60, -18), Vector2i(-59, -18), Vector2i(-58, -18), Vector2i(-57, -18), Vector2i(-56, -18), Vector2i(-63, -17), Vector2i(-62, -17), Vector2i(-61, -17), Vector2i(-60, -17), Vector2i(-59, -17), Vector2i(-58, -17), Vector2i(-57, -17), Vector2i(-56, -17), Vector2i(-63, -16), Vector2i(-62, -16), Vector2i(-61, -16), Vector2i(-60, -16), Vector2i(-59, -16), Vector2i(-58, -16), Vector2i(-57, -16), Vector2i(-56, -16)])
 material = ExtResource("6_tm5nq")
 
-[node name="Numeral" type="StaticBody3D" parent="Beyond/IX" unique_id=1833890609]
+[node name="Numeral" type="StaticBody3D" parent="Beyond/IX" unique_id=730336521]
 transform = Transform3D(0.49999997, 0, 0.86602545, 0, 1, 0, -0.86602545, 0, 0.49999997, -62.14583, 0, -21.25)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("20_6j7av")
 surf = "metal"
 
-[node name="Tock" type="CharacterBody3D" parent="Beyond/IX" unique_id=840572512]
+[node name="Tock" type="CharacterBody3D" parent="Beyond/IX" unique_id=19845463]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -59.5, 0, -17.5)
 script = ExtResource("21_y65qf")
 awake = true
 
-[node name="Tock2" type="CharacterBody3D" parent="Beyond/IX" unique_id=461240263]
+[node name="Tock2" type="CharacterBody3D" parent="Beyond/IX" unique_id=429124633]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -57.5, 0, -21.5)
 script = ExtResource("21_y65qf")
 awake = true
 
-[node name="Pickup_winding_key" type="Node3D" parent="Beyond/IX" unique_id=1787001808]
+[node name="Pickup_winding_key" type="Node3D" parent="Beyond/IX" unique_id=8033143]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60.15397, 0, -20.1)
 script = ExtResource("22_f6240")
 kind = "item"
@@ -461,44 +461,44 @@ item = "winding_key"
 mesh_node = "it_winding_key"
 size = 2.0
 
-[node name="Pickup_rays" type="Node3D" parent="Beyond/IX" unique_id=725965288]
+[node name="Pickup_rays" type="Node3D" parent="Beyond/IX" unique_id=183080987]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60.58794, 0, -17.348335)
 script = ExtResource("22_f6240")
 
-[node name="Pickup_antialias" type="Node3D" parent="Beyond/IX" unique_id=155683519]
+[node name="Pickup_antialias" type="Node3D" parent="Beyond/IX" unique_id=1565231020]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -58.334354, 0, -22.051664)
 script = ExtResource("22_f6240")
 kind = "antialias"
 
-[node name="XII" type="Node3D" parent="Beyond" unique_id=841855879]
+[node name="XII" type="Node3D" parent="Beyond" unique_id=458540397]
 
-[node name="Floor" type="StaticBody3D" parent="Beyond/XII" unique_id=787058722]
+[node name="Floor" type="StaticBody3D" parent="Beyond/XII" unique_id=701647320]
 script = ExtResource("5_2n0ms")
 cells = Array[Vector2i]([Vector2i(-37, -39), Vector2i(-36, -39), Vector2i(-35, -39), Vector2i(-34, -39), Vector2i(-33, -39), Vector2i(-38, -38), Vector2i(-37, -38), Vector2i(-36, -38), Vector2i(-35, -38), Vector2i(-34, -38), Vector2i(-33, -38), Vector2i(-32, -38), Vector2i(-31, -38), Vector2i(-39, -37), Vector2i(-38, -37), Vector2i(-37, -37), Vector2i(-36, -37), Vector2i(-35, -37), Vector2i(-34, -37), Vector2i(-33, -37), Vector2i(-32, -37), Vector2i(-31, -37), Vector2i(-30, -37), Vector2i(-39, -36), Vector2i(-38, -36), Vector2i(-37, -36), Vector2i(-36, -36), Vector2i(-35, -36), Vector2i(-34, -36), Vector2i(-33, -36), Vector2i(-32, -36), Vector2i(-31, -36), Vector2i(-30, -36), Vector2i(-38, -35), Vector2i(-37, -35), Vector2i(-36, -35), Vector2i(-35, -35), Vector2i(-34, -35), Vector2i(-33, -35), Vector2i(-32, -35), Vector2i(-31, -35), Vector2i(-30, -35), Vector2i(-39, -34), Vector2i(-38, -34), Vector2i(-37, -34), Vector2i(-36, -34), Vector2i(-35, -34), Vector2i(-34, -34), Vector2i(-33, -34), Vector2i(-32, -34), Vector2i(-31, -34), Vector2i(-38, -33), Vector2i(-37, -33), Vector2i(-36, -33), Vector2i(-35, -33), Vector2i(-34, -33), Vector2i(-33, -33), Vector2i(-32, -33), Vector2i(-31, -33), Vector2i(-39, -32), Vector2i(-38, -32), Vector2i(-37, -32), Vector2i(-36, -32), Vector2i(-35, -32), Vector2i(-34, -32), Vector2i(-33, -32), Vector2i(-32, -32), Vector2i(-31, -32), Vector2i(-30, -32), Vector2i(-38, -31), Vector2i(-37, -31), Vector2i(-36, -31), Vector2i(-35, -31), Vector2i(-34, -31), Vector2i(-33, -31), Vector2i(-32, -31), Vector2i(-31, -31), Vector2i(-38, -30), Vector2i(-37, -30), Vector2i(-35, -30), Vector2i(-34, -30)])
 material = ExtResource("6_tm5nq")
 
-[node name="Numeral" type="StaticBody3D" parent="Beyond/XII" unique_id=617711773]
+[node name="Numeral" type="StaticBody3D" parent="Beyond/XII" unique_id=1010528043]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34, 0, -37.7)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("23_h2owv")
 surf = "metal"
 
-[node name="Tock" type="CharacterBody3D" parent="Beyond/XII" unique_id=1494523949]
+[node name="Tock" type="CharacterBody3D" parent="Beyond/XII" unique_id=600555148]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -35.5, 0, -33.5)
 script = ExtResource("21_y65qf")
 awake = true
 
-[node name="Tock2" type="CharacterBody3D" parent="Beyond/XII" unique_id=842730284]
+[node name="Tock2" type="CharacterBody3D" parent="Beyond/XII" unique_id=438940944]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.5, 0, -35.5)
 script = ExtResource("21_y65qf")
 awake = true
 
-[node name="Tock3" type="CharacterBody3D" parent="Beyond/XII" unique_id=1245747851]
+[node name="Tock3" type="CharacterBody3D" parent="Beyond/XII" unique_id=710361427]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33.5, 0, -31.5)
 script = ExtResource("21_y65qf")
 awake = true
 
-[node name="Pickup_tessellator" type="Node3D" parent="Beyond/XII" unique_id=1704657133]
+[node name="Pickup_tessellator" type="Node3D" parent="Beyond/XII" unique_id=1153610173]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34, 0, -35)
 script = ExtResource("22_f6240")
 kind = "weapon"
@@ -509,135 +509,135 @@ lift = 0.9
 size = 2.0
 glow = Color(0.4, 1, 0.8, 1)
 
-[node name="Pickup_tris" type="Node3D" parent="Beyond/XII" unique_id=650311907]
+[node name="Pickup_tris" type="Node3D" parent="Beyond/XII" unique_id=629029431]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -36.4, 0, -34)
 script = ExtResource("22_f6240")
 kind = "tris"
 
-[node name="Pickup_tris2" type="Node3D" parent="Beyond/XII" unique_id=892767394]
+[node name="Pickup_tris2" type="Node3D" parent="Beyond/XII" unique_id=562365853]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.6, 0, -34.4)
 script = ExtResource("22_f6240")
 kind = "tris"
 
-[node name="Pickup_prim_cone" type="Node3D" parent="Beyond/XII" unique_id=1073916942]
+[node name="Pickup_prim_cone" type="Node3D" parent="Beyond/XII" unique_id=76884200]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33.4, 0, -38.4)
 script = ExtResource("22_f6240")
 kind = "item"
 item = "prim_cone"
 mesh_node = "prim_cone"
 
-[node name="VI_morning" type="Node3D" parent="Beyond" unique_id=1071822020]
+[node name="VI_morning" type="Node3D" parent="Beyond" unique_id=642901925]
 
-[node name="Floor" type="StaticBody3D" parent="Beyond/VI_morning" unique_id=2096688140]
+[node name="Floor" type="StaticBody3D" parent="Beyond/VI_morning" unique_id=170929199]
 script = ExtResource("5_2n0ms")
 cells = Array[Vector2i]([Vector2i(-62, 5), Vector2i(-61, 5), Vector2i(-60, 5), Vector2i(-59, 5), Vector2i(-58, 5), Vector2i(-63, 6), Vector2i(-62, 6), Vector2i(-61, 6), Vector2i(-60, 6), Vector2i(-59, 6), Vector2i(-58, 6), Vector2i(-57, 6), Vector2i(-63, 7), Vector2i(-62, 7), Vector2i(-61, 7), Vector2i(-60, 7), Vector2i(-59, 7), Vector2i(-58, 7), Vector2i(-57, 7), Vector2i(-56, 7), Vector2i(-64, 8), Vector2i(-63, 8), Vector2i(-62, 8), Vector2i(-61, 8), Vector2i(-60, 8), Vector2i(-59, 8), Vector2i(-58, 8), Vector2i(-57, 8), Vector2i(-56, 8), Vector2i(-63, 9), Vector2i(-62, 9), Vector2i(-61, 9), Vector2i(-60, 9), Vector2i(-59, 9), Vector2i(-58, 9), Vector2i(-57, 9), Vector2i(-56, 9), Vector2i(-63, 10), Vector2i(-62, 10), Vector2i(-61, 10), Vector2i(-60, 10), Vector2i(-59, 10), Vector2i(-58, 10), Vector2i(-57, 10), Vector2i(-56, 10), Vector2i(-63, 11), Vector2i(-62, 11), Vector2i(-61, 11), Vector2i(-60, 11), Vector2i(-59, 11), Vector2i(-58, 11), Vector2i(-57, 11), Vector2i(-56, 11), Vector2i(-63, 12), Vector2i(-62, 12), Vector2i(-61, 12), Vector2i(-60, 12), Vector2i(-59, 12), Vector2i(-58, 12), Vector2i(-57, 12), Vector2i(-56, 12), Vector2i(-63, 13), Vector2i(-61, 13), Vector2i(-60, 13), Vector2i(-59, 13), Vector2i(-58, 13), Vector2i(-56, 13)])
 material = ExtResource("6_tm5nq")
 
-[node name="Numeral" type="StaticBody3D" parent="Beyond/VI_morning" unique_id=802336156]
+[node name="Numeral" type="StaticBody3D" parent="Beyond/VI_morning" unique_id=19201581]
 transform = Transform3D(-0.50000006, 0, 0.8660254, 0, 1, 0, -0.8660254, 0, -0.50000006, -61.972622, 0, 11.15)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("24_mjbt7")
 surf = "metal"
 
-[node name="Pickup_prim_sphere" type="Node3D" parent="Beyond/VI_morning" unique_id=417960384]
+[node name="Pickup_prim_sphere" type="Node3D" parent="Beyond/VI_morning" unique_id=34592655]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60.15397, 0, 10.1)
 script = ExtResource("22_f6240")
 kind = "item"
 item = "prim_sphere"
 mesh_node = "prim_sphere"
 
-[node name="Pickup_antialias" type="Node3D" parent="Beyond/VI_morning" unique_id=768413134]
+[node name="Pickup_antialias" type="Node3D" parent="Beyond/VI_morning" unique_id=548083723]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -58.13794, 0, 11.591859)
 script = ExtResource("22_f6240")
 kind = "antialias"
 
-[node name="Pickup_rays" type="Node3D" parent="Beyond/VI_morning" unique_id=307269354]
+[node name="Pickup_rays" type="Node3D" parent="Beyond/VI_morning" unique_id=682839257]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60.437943, 0, 7.608142)
 script = ExtResource("22_f6240")
 
-[node name="III" type="Node3D" parent="Beyond" unique_id=1520188421]
+[node name="III" type="Node3D" parent="Beyond" unique_id=2135629803]
 
-[node name="Floor" type="StaticBody3D" parent="Beyond/III" unique_id=1279233988]
+[node name="Floor" type="StaticBody3D" parent="Beyond/III" unique_id=548534918]
 script = ExtResource("5_2n0ms")
 cells = Array[Vector2i]([Vector2i(-12, -23), Vector2i(-11, -23), Vector2i(-10, -23), Vector2i(-9, -23), Vector2i(-8, -23), Vector2i(-7, -23), Vector2i(-6, -23), Vector2i(-12, -22), Vector2i(-11, -22), Vector2i(-10, -22), Vector2i(-9, -22), Vector2i(-8, -22), Vector2i(-7, -22), Vector2i(-12, -21), Vector2i(-11, -21), Vector2i(-10, -21), Vector2i(-9, -21), Vector2i(-8, -21), Vector2i(-7, -21), Vector2i(-6, -21), Vector2i(-12, -20), Vector2i(-11, -20), Vector2i(-10, -20), Vector2i(-9, -20), Vector2i(-8, -20), Vector2i(-7, -20), Vector2i(-6, -20), Vector2i(-12, -19), Vector2i(-11, -19), Vector2i(-10, -19), Vector2i(-9, -19), Vector2i(-8, -19), Vector2i(-7, -19), Vector2i(-13, -18), Vector2i(-12, -18), Vector2i(-11, -18), Vector2i(-10, -18), Vector2i(-9, -18), Vector2i(-8, -18), Vector2i(-7, -18), Vector2i(-6, -18), Vector2i(-11, -17), Vector2i(-10, -17), Vector2i(-9, -17), Vector2i(-8, -17), Vector2i(-7, -17), Vector2i(-6, -17)])
 material = ExtResource("6_tm5nq")
 
-[node name="Numeral" type="StaticBody3D" parent="Beyond/III" unique_id=1303741460]
+[node name="Numeral" type="StaticBody3D" parent="Beyond/III" unique_id=1870929587]
 transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, -6.546995, 0, -20.85)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("25_1bqt6")
 surf = "metal"
 
-[node name="Pickup_tris" type="Node3D" parent="Beyond/III" unique_id=1170631272]
+[node name="Pickup_tris" type="Node3D" parent="Beyond/III" unique_id=2010173239]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.965649, 0, -20.83923)
 script = ExtResource("22_f6240")
 kind = "tris"
 
-[node name="Pickup_antialias_small" type="Node3D" parent="Beyond/III" unique_id=940912055]
+[node name="Pickup_antialias_small" type="Node3D" parent="Beyond/III" unique_id=2019804968]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.838855, 0, -18.487566)
 script = ExtResource("22_f6240")
 kind = "antialias_small"
 
-[node name="VI_evening" type="Node3D" parent="Beyond" unique_id=765713358]
+[node name="VI_evening" type="Node3D" parent="Beyond" unique_id=1638699743]
 
-[node name="Floor" type="StaticBody3D" parent="Beyond/VI_evening" unique_id=1335408691]
+[node name="Floor" type="StaticBody3D" parent="Beyond/VI_evening" unique_id=473799515]
 script = ExtResource("5_2n0ms")
 cells = Array[Vector2i]([Vector2i(-10, 7), Vector2i(-9, 7), Vector2i(-8, 7), Vector2i(-7, 7), Vector2i(-10, 8), Vector2i(-9, 8), Vector2i(-8, 8), Vector2i(-7, 8), Vector2i(-6, 8), Vector2i(-11, 9), Vector2i(-10, 9), Vector2i(-9, 9), Vector2i(-8, 9), Vector2i(-7, 9), Vector2i(-6, 9), Vector2i(-11, 10), Vector2i(-10, 10), Vector2i(-9, 10), Vector2i(-8, 10), Vector2i(-7, 10), Vector2i(-6, 10), Vector2i(-5, 10), Vector2i(-10, 11), Vector2i(-9, 11), Vector2i(-8, 11), Vector2i(-7, 11), Vector2i(-6, 11), Vector2i(-10, 12), Vector2i(-9, 12), Vector2i(-8, 12), Vector2i(-7, 12), Vector2i(-6, 12), Vector2i(-10, 13), Vector2i(-7, 13)])
 material = ExtResource("6_tm5nq")
 
-[node name="Numeral" type="StaticBody3D" parent="Beyond/VI_evening" unique_id=1422993360]
+[node name="Numeral" type="StaticBody3D" parent="Beyond/VI_evening" unique_id=1430682740]
 transform = Transform3D(-0.50000006, 0, -0.8660254, 0, 1, 0, 0.8660254, 0, -0.50000006, -5.7675724, 0, 11.3)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("24_mjbt7")
 surf = "metal"
 
-[node name="Pickup_rays" type="Node3D" parent="Beyond/VI_evening" unique_id=862081767]
+[node name="Pickup_rays" type="Node3D" parent="Beyond/VI_evening" unique_id=1081463424]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.9862256, 0, 9.21077)
 script = ExtResource("22_f6240")
 
-[node name="Pickup_antialias" type="Node3D" parent="Beyond/VI_evening" unique_id=1936775774]
+[node name="Pickup_antialias" type="Node3D" parent="Beyond/VI_evening" unique_id=165665647]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.186226, 0, 11.28923)
 script = ExtResource("22_f6240")
 kind = "antialias"
 
-[node name="Ledge" type="Node3D" parent="Beyond" unique_id=1346277477]
+[node name="Ledge" type="Node3D" parent="Beyond" unique_id=218463984]
 
-[node name="Floor" type="StaticBody3D" parent="Beyond/Ledge" unique_id=1731917076]
+[node name="Floor" type="StaticBody3D" parent="Beyond/Ledge" unique_id=1656594452]
 script = ExtResource("5_2n0ms")
 cells = Array[Vector2i]([Vector2i(1, -66), Vector2i(2, -66), Vector2i(4, -66), Vector2i(5, -66), Vector2i(8, -66), Vector2i(9, -66), Vector2i(0, -65), Vector2i(1, -65), Vector2i(2, -65), Vector2i(3, -65), Vector2i(4, -65), Vector2i(5, -65), Vector2i(7, -65), Vector2i(0, -64), Vector2i(1, -64), Vector2i(2, -64), Vector2i(3, -64), Vector2i(4, -64), Vector2i(5, -64), Vector2i(6, -64), Vector2i(7, -64), Vector2i(8, -64), Vector2i(9, -64), Vector2i(0, -63), Vector2i(1, -63), Vector2i(2, -63), Vector2i(3, -63), Vector2i(4, -63), Vector2i(5, -63), Vector2i(6, -63), Vector2i(7, -63), Vector2i(8, -63), Vector2i(9, -63), Vector2i(0, -62), Vector2i(1, -62), Vector2i(2, -62), Vector2i(3, -62), Vector2i(4, -62), Vector2i(5, -62), Vector2i(6, -62), Vector2i(7, -62), Vector2i(8, -62), Vector2i(9, -62), Vector2i(0, -61), Vector2i(1, -61), Vector2i(2, -61), Vector2i(3, -61), Vector2i(4, -61), Vector2i(5, -61), Vector2i(6, -61), Vector2i(7, -61), Vector2i(8, -61), Vector2i(9, -61), Vector2i(0, -60), Vector2i(1, -60), Vector2i(2, -60), Vector2i(3, -60), Vector2i(4, -60), Vector2i(5, -60), Vector2i(6, -60), Vector2i(7, -60), Vector2i(8, -60), Vector2i(9, -60), Vector2i(0, -59), Vector2i(1, -59), Vector2i(2, -59), Vector2i(3, -59), Vector2i(4, -59), Vector2i(5, -59), Vector2i(6, -59), Vector2i(7, -59), Vector2i(8, -59), Vector2i(9, -59), Vector2i(0, -58), Vector2i(1, -58), Vector2i(2, -58), Vector2i(3, -58), Vector2i(4, -58), Vector2i(5, -58), Vector2i(6, -58), Vector2i(7, -58), Vector2i(8, -58), Vector2i(9, -58), Vector2i(0, -57), Vector2i(1, -57), Vector2i(2, -57), Vector2i(3, -57), Vector2i(4, -57), Vector2i(5, -57), Vector2i(6, -57), Vector2i(7, -57), Vector2i(8, -57), Vector2i(9, -57), Vector2i(0, -56), Vector2i(1, -56), Vector2i(2, -56), Vector2i(3, -56), Vector2i(4, -56), Vector2i(5, -56), Vector2i(6, -56), Vector2i(7, -56), Vector2i(8, -56), Vector2i(9, -56)])
 material = ExtResource("6_tm5nq")
 
-[node name="Column" type="StaticBody3D" parent="Beyond/Ledge" unique_id=1605762432]
+[node name="Column" type="StaticBody3D" parent="Beyond/Ledge" unique_id=653054841]
 transform = Transform3D(-0.39011613, 0, 0.92076564, 0, 1, 0, -0.92076564, 0, -0.39011613, 0.5, 0, -59.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Column2" type="StaticBody3D" parent="Beyond/Ledge" unique_id=1841724299]
+[node name="Column2" type="StaticBody3D" parent="Beyond/Ledge" unique_id=1582457484]
 transform = Transform3D(0.9841702, 0, 0.17722587, 0, 1, 0, -0.17722587, 0, 0.9841702, 9.5, 0, -59.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Arch" type="StaticBody3D" parent="Beyond/Ledge" unique_id=1904988426]
+[node name="Arch" type="StaticBody3D" parent="Beyond/Ledge" unique_id=982612325]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -59.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="Stump" type="StaticBody3D" parent="Beyond/Ledge" unique_id=291250487]
+[node name="Stump" type="StaticBody3D" parent="Beyond/Ledge" unique_id=877387157]
 transform = Transform3D(0.9396926, 0, 0.34202012, 0, 1, 0, -0.34202012, 0, 0.9396926, 1.6, 0, -63.4)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("18_bxpw5")
 surf = "granite"
 
-[node name="Twin" type="Node3D" parent="Beyond/Ledge" unique_id=68433705 node_paths=PackedStringArray("master")]
+[node name="Twin" type="Node3D" parent="Beyond/Ledge" unique_id=1750747762 node_paths=PackedStringArray("master")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6, 0, -58.2)
 script = ExtResource("26_gpsox")
 small = true
 master = NodePath("../../../Hourglass")
 
-[node name="Pickup_pendulum" type="Node3D" parent="Beyond/Ledge" unique_id=900443372]
+[node name="Pickup_pendulum" type="Node3D" parent="Beyond/Ledge" unique_id=1559937389]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -61.8)
 script = ExtResource("22_f6240")
 kind = "item"
@@ -647,36 +647,36 @@ mesh_node = "clock_pendulum"
 lift = 1.65
 size = 0.8
 
-[node name="Pickup_rays" type="Node3D" parent="Beyond/Ledge" unique_id=223585530]
+[node name="Pickup_rays" type="Node3D" parent="Beyond/Ledge" unique_id=245271604]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -58.4)
 script = ExtResource("22_f6240")
 
-[node name="Pickup_antialias" type="Node3D" parent="Beyond/Ledge" unique_id=1239314937]
+[node name="Pickup_antialias" type="Node3D" parent="Beyond/Ledge" unique_id=577433823]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.3, 0, -62.8)
 script = ExtResource("22_f6240")
 kind = "antialias"
 
-[node name="Pickup_missing_second" type="Node3D" parent="Beyond/Ledge" unique_id=1912590231]
+[node name="Pickup_missing_second" type="Node3D" parent="Beyond/Ledge" unique_id=1583589423]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 8.95, -59.5)
 script = ExtResource("22_f6240")
 kind = "item"
 item = "missing_second"
 mesh_node = "it_missing_second"
 show_pad = false
-lift = 0.45
-size = 1.6
+lift = 0.9
+size = 1.8
 glow = Color(1, 0.3, 0.2, 1)
 
-[node name="Note_c_second" type="Area3D" parent="Beyond/Ledge" unique_id=619697135]
+[node name="Note_c_second" type="Area3D" parent="Beyond/Ledge" unique_id=24170951]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.55, -59.18)
 script = ExtResource("27_khdua")
 note = "c_second"
 size = Vector2(0.15, 0.15)
 
-[node name="Unfall" type="Node3D" parent="." unique_id=1098061622]
+[node name="Unfall" type="Node3D" parent="." unique_id=1678161627]
 script = ExtResource("28_ueh4v")
 
-[node name="Piece16" type="AnimatableBody3D" parent="Unfall" unique_id=648039628]
+[node name="Piece16" type="AnimatableBody3D" parent="Unfall" unique_id=83608838]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -52)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(-3, -3), Vector2i(-2, -3), Vector2i(-1, -3), Vector2i(0, -3), Vector2i(1, -3), Vector2i(-3, -2), Vector2i(-2, -2), Vector2i(-1, -2), Vector2i(0, -2), Vector2i(1, -2), Vector2i(-3, -1), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(2, -1), Vector2i(-3, 0), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0)])
@@ -685,7 +685,7 @@ material = ExtResource("6_tm5nq")
 metadata/order = 16
 metadata/away = Transform3D(0.3284663, 0.35839346, -0.8738787, -0.24107659, 0.9263805, 0.28931153, 0.9132316, 0.115642615, 0.39068505, 6.314877, -30.22804, -51.449104)
 
-[node name="Piece17" type="AnimatableBody3D" parent="Unfall" unique_id=943913482]
+[node name="Piece17" type="AnimatableBody3D" parent="Unfall" unique_id=2088358551]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, -53)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(-3, -2), Vector2i(-2, -2), Vector2i(-1, -2), Vector2i(0, -2), Vector2i(1, -2), Vector2i(-3, -1), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(-2, 1), Vector2i(-1, 1), Vector2i(0, 1), Vector2i(1, 1)])
@@ -694,7 +694,7 @@ material = ExtResource("6_tm5nq")
 metadata/order = 17
 metadata/away = Transform3D(0.8727229, 0.48800755, 0.014258198, -0.42176083, 0.76831824, -0.48146123, -0.24591155, 0.41416872, 0.8763514, 4.6631956, -28.343407, -56.945175)
 
-[node name="Piece14" type="AnimatableBody3D" parent="Unfall" unique_id=51275894]
+[node name="Piece14" type="AnimatableBody3D" parent="Unfall" unique_id=197814593]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -50)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(-4, -1), Vector2i(-3, -1), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(-4, 0), Vector2i(-3, 0), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(-4, 1), Vector2i(-3, 1), Vector2i(-2, 1), Vector2i(-1, 1), Vector2i(0, 1), Vector2i(1, 1)])
@@ -703,7 +703,7 @@ material = ExtResource("6_tm5nq")
 metadata/order = 14
 metadata/away = Transform3D(0.3724188, -0.7206084, 0.5848314, 0.15022701, 0.66865987, 0.7282347, -0.9158254, -0.18335082, 0.35727632, 3.6084619, -26.496078, -46.05273)
 
-[node name="Piece15" type="AnimatableBody3D" parent="Unfall" unique_id=1863481010]
+[node name="Piece15" type="AnimatableBody3D" parent="Unfall" unique_id=1978466468]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, -49)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(-2, -2), Vector2i(-1, -2), Vector2i(0, -2), Vector2i(1, -2), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(-1, 1), Vector2i(0, 1), Vector2i(1, 1)])
@@ -712,7 +712,7 @@ material = ExtResource("6_tm5nq")
 metadata/order = 15
 metadata/away = Transform3D(0.63546747, 0.76434207, -0.109372266, -0.56427807, 0.55641085, 0.6099158, 0.5270402, -0.32586524, 0.7848824, 13.281319, -23.71339, -46.359406)
 
-[node name="Piece12" type="AnimatableBody3D" parent="Unfall" unique_id=268046738]
+[node name="Piece12" type="AnimatableBody3D" parent="Unfall" unique_id=223897676]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -46)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(-3, -2), Vector2i(-2, -2), Vector2i(-1, -2), Vector2i(0, -2), Vector2i(1, -2), Vector2i(-3, -1), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(-3, 0), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(-3, 1), Vector2i(-2, 1), Vector2i(-1, 1), Vector2i(0, 1), Vector2i(1, 1), Vector2i(-3, 2), Vector2i(-2, 2), Vector2i(-1, 2), Vector2i(0, 2), Vector2i(1, 2)])
@@ -721,7 +721,7 @@ material = ExtResource("6_tm5nq")
 metadata/order = 12
 metadata/away = Transform3D(0.67020464, -0.40260708, 0.62348473, -0.4438336, 0.45588994, 0.77147657, -0.5948424, -0.79377073, 0.12684903, 7.9901185, -24.959406, -42.767292)
 
-[node name="Piece13" type="AnimatableBody3D" parent="Unfall" unique_id=262237687]
+[node name="Piece13" type="AnimatableBody3D" parent="Unfall" unique_id=1083080044]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -46)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(-2, -2), Vector2i(-1, -2), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(2, -1), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0), Vector2i(-2, 1), Vector2i(-1, 1), Vector2i(0, 1), Vector2i(1, 1), Vector2i(2, 1), Vector2i(-2, 2), Vector2i(-1, 2), Vector2i(0, 2), Vector2i(1, 2), Vector2i(2, 2)])
@@ -730,7 +730,7 @@ material = ExtResource("6_tm5nq")
 metadata/order = 13
 metadata/away = Transform3D(0.4852308, 0.36207306, 0.7958984, 0.15984036, 0.85816854, -0.48785022, -0.8596524, 0.36393663, 0.35853592, 4.477236, -19.933666, -48.19512)
 
-[node name="Piece10" type="AnimatableBody3D" parent="Unfall" unique_id=103199232]
+[node name="Piece10" type="AnimatableBody3D" parent="Unfall" unique_id=723494200]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -40)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(-3, -3), Vector2i(-2, -3), Vector2i(-1, -3), Vector2i(0, -3), Vector2i(1, -3), Vector2i(-3, -2), Vector2i(-2, -2), Vector2i(-1, -2), Vector2i(0, -2), Vector2i(1, -2), Vector2i(-3, -1), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(-3, 0), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(-1, 1), Vector2i(0, 1), Vector2i(1, 1)])
@@ -739,7 +739,7 @@ material = ExtResource("6_tm5nq")
 metadata/order = 10
 metadata/away = Transform3D(0.6719704, -0.73302114, -0.105525576, 0.40958267, 0.4865618, -0.77168626, 0.617007, 0.47532892, 0.62718797, 3.4968216, -22.22105, -45.14698)
 
-[node name="Piece11" type="AnimatableBody3D" parent="Unfall" unique_id=485964782]
+[node name="Piece11" type="AnimatableBody3D" parent="Unfall" unique_id=751524504]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -41)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(-2, -2), Vector2i(-1, -2), Vector2i(0, -2), Vector2i(1, -2), Vector2i(2, -2), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(2, -1), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0), Vector2i(-2, 1), Vector2i(-1, 1), Vector2i(0, 1), Vector2i(1, 1), Vector2i(2, 1)])
@@ -748,7 +748,7 @@ material = ExtResource("6_tm5nq")
 metadata/order = 11
 metadata/away = Transform3D(0.90126675, -0.14143288, 0.40953016, 0.37855726, 0.71681815, -0.5855477, -0.21074297, 0.68276525, 0.69958484, 7.7835493, -20.597244, -36.228313)
 
-[node name="Piece08" type="AnimatableBody3D" parent="Unfall" unique_id=1509516106]
+[node name="Piece08" type="AnimatableBody3D" parent="Unfall" unique_id=948113746]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -37)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(-2, -2), Vector2i(-1, -2), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(-2, 1), Vector2i(-1, 1), Vector2i(0, 1), Vector2i(1, 1), Vector2i(2, 1), Vector2i(-2, 2), Vector2i(-1, 2)])
@@ -757,7 +757,7 @@ material = ExtResource("6_tm5nq")
 metadata/order = 8
 metadata/away = Transform3D(0.9874579, -0.13941896, 0.074090496, 0.08548814, 0.8666751, 0.4914937, -0.13273594, -0.47899544, 0.8677238, -1.7605436, -20.711273, -32.707386)
 
-[node name="Piece09" type="AnimatableBody3D" parent="Unfall" unique_id=1486807589]
+[node name="Piece09" type="AnimatableBody3D" parent="Unfall" unique_id=1510479393]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -38)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(2, -1), Vector2i(-3, 0), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0), Vector2i(-3, 1), Vector2i(-2, 1), Vector2i(-1, 1), Vector2i(0, 1), Vector2i(1, 1), Vector2i(2, 1), Vector2i(-2, 2), Vector2i(-1, 2), Vector2i(0, 2), Vector2i(1, 2), Vector2i(2, 2)])
@@ -766,7 +766,7 @@ material = ExtResource("6_tm5nq")
 metadata/order = 9
 metadata/away = Transform3D(0.735773, 0.59959596, 0.3148376, -0.61943156, 0.78375816, -0.0450303, -0.27375653, -0.16188826, 0.9480768, 13.860321, -17.3655, -39.501266)
 
-[node name="Piece06" type="AnimatableBody3D" parent="Unfall" unique_id=1198246267]
+[node name="Piece06" type="AnimatableBody3D" parent="Unfall" unique_id=1364190605]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -33)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(-1, -2), Vector2i(0, -2), Vector2i(1, -2), Vector2i(-3, -1), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(-3, 0), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(-3, 1), Vector2i(-2, 1), Vector2i(-1, 1), Vector2i(0, 1), Vector2i(1, 1), Vector2i(-1, 2), Vector2i(0, 2), Vector2i(1, 2)])
@@ -775,7 +775,7 @@ material = ExtResource("6_tm5nq")
 metadata/order = 6
 metadata/away = Transform3D(0.26683587, -0.2008527, 0.9425799, -0.3166579, 0.90546787, 0.28258756, -0.9102343, -0.37387985, 0.1780097, 9.317116, -20.784048, -36.530094)
 
-[node name="Piece07" type="AnimatableBody3D" parent="Unfall" unique_id=173049684]
+[node name="Piece07" type="AnimatableBody3D" parent="Unfall" unique_id=358956852]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -32)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(-2, -3), Vector2i(-1, -3), Vector2i(0, -3), Vector2i(1, -3), Vector2i(2, -3), Vector2i(-2, -2), Vector2i(-1, -2), Vector2i(0, -2), Vector2i(1, -2), Vector2i(2, -2), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(2, -1), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0), Vector2i(-2, 1), Vector2i(-1, 1), Vector2i(0, 1)])
@@ -784,7 +784,7 @@ material = ExtResource("6_tm5nq")
 metadata/order = 7
 metadata/away = Transform3D(0.5023253, -0.601423, -0.6212565, 0.3245346, 0.79709125, -0.50923747, 0.8014653, 0.054183602, 0.59558165, 12.1946125, -15.595306, -34.14386)
 
-[node name="Piece04" type="AnimatableBody3D" parent="Unfall" unique_id=795874987]
+[node name="Piece04" type="AnimatableBody3D" parent="Unfall" unique_id=766233240]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -28)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(-2, -3), Vector2i(-1, -3), Vector2i(-2, -2), Vector2i(-1, -2), Vector2i(0, -2), Vector2i(1, -2), Vector2i(2, -2), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(2, -1), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0), Vector2i(-2, 1), Vector2i(-1, 1), Vector2i(0, 1)])
@@ -793,7 +793,7 @@ material = ExtResource("6_tm5nq")
 metadata/order = 4
 metadata/away = Transform3D(0.16988537, -0.17064396, -0.97057694, 0.1264969, 0.98052186, -0.150251, 0.97731143, -0.09724952, 0.18816225, 1.6389828, -15.18744, -26.422552)
 
-[node name="Piece05" type="AnimatableBody3D" parent="Unfall" unique_id=1144323126]
+[node name="Piece05" type="AnimatableBody3D" parent="Unfall" unique_id=1996094039]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, -28)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(0, -3), Vector2i(1, -3), Vector2i(-3, -2), Vector2i(-2, -2), Vector2i(-1, -2), Vector2i(0, -2), Vector2i(1, -2), Vector2i(-3, -1), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(-3, 0), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(-3, 1), Vector2i(-2, 1), Vector2i(-1, 1), Vector2i(0, 1), Vector2i(1, 1)])
@@ -802,7 +802,7 @@ material = ExtResource("6_tm5nq")
 metadata/order = 5
 metadata/away = Transform3D(0.9265402, 0.032206148, 0.37481466, 0.051415715, 0.9761384, -0.21097463, -0.37266564, 0.21474785, 0.9027756, 6.9118576, -11.713637, -24.667961)
 
-[node name="Piece02" type="AnimatableBody3D" parent="Unfall" unique_id=837286914]
+[node name="Piece02" type="AnimatableBody3D" parent="Unfall" unique_id=1730396342]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -24)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(1, -3), Vector2i(2, -3), Vector2i(-2, -2), Vector2i(-1, -2), Vector2i(0, -2), Vector2i(1, -2), Vector2i(2, -2), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(2, -1), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0), Vector2i(-1, 1), Vector2i(0, 1), Vector2i(1, 1), Vector2i(2, 1)])
@@ -811,7 +811,7 @@ material = ExtResource("6_tm5nq")
 metadata/order = 2
 metadata/away = Transform3D(0.7929501, 0.13662136, 0.59377164, -0.26276234, 0.95593256, 0.13095376, -0.54971457, -0.25986063, 0.7939058, -4.2222333, -14.911692, -21.36102)
 
-[node name="Piece03" type="AnimatableBody3D" parent="Unfall" unique_id=1498929]
+[node name="Piece03" type="AnimatableBody3D" parent="Unfall" unique_id=850798298]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, -24)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(-3, -2), Vector2i(-2, -2), Vector2i(-1, -2), Vector2i(0, -2), Vector2i(1, -2), Vector2i(-3, -1), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(-3, 0), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(-3, 1), Vector2i(-2, 1), Vector2i(-1, 1), Vector2i(0, 1), Vector2i(1, 1)])
@@ -820,7 +820,7 @@ material = ExtResource("6_tm5nq")
 metadata/order = 3
 metadata/away = Transform3D(0.74185765, 0.46787882, -0.48035055, -0.55468154, 0.8307048, -0.04751852, 0.3767966, 0.30169356, 0.8757884, 9.237966, -12.718747, -26.725052)
 
-[node name="Piece00" type="AnimatableBody3D" parent="Unfall" unique_id=536804969]
+[node name="Piece00" type="AnimatableBody3D" parent="Unfall" unique_id=1558960453]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -20)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(-2, -3), Vector2i(-2, -2), Vector2i(-1, -2), Vector2i(0, -2), Vector2i(1, -2), Vector2i(2, -2), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(2, -1), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0)])
@@ -829,7 +829,7 @@ material = ExtResource("6_tm5nq")
 metadata/order = 0
 metadata/away = Transform3D(0.97707385, -0.05708377, -0.20510508, -0.025940668, 0.9242861, -0.38081792, 0.21131428, 0.3774078, 0.901615, -0.7755215, -14.909298, -19.216915)
 
-[node name="Piece01" type="AnimatableBody3D" parent="Unfall" unique_id=323121527]
+[node name="Piece01" type="AnimatableBody3D" parent="Unfall" unique_id=1010578596]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, -20)
 script = ExtResource("29_xuypi")
 cells = Array[Vector2i]([Vector2i(-3, -2), Vector2i(-2, -2), Vector2i(-1, -2), Vector2i(0, -2), Vector2i(1, -2), Vector2i(-3, -1), Vector2i(-2, -1), Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(-3, 0), Vector2i(-2, 0), Vector2i(-1, 0), Vector2i(0, 0), Vector2i(1, 0)])
@@ -838,451 +838,451 @@ material = ExtResource("6_tm5nq")
 metadata/order = 1
 metadata/away = Transform3D(0.24404904, -0.4960189, 0.8333099, 0.4164482, 0.82963085, 0.37186497, -0.8757916, 0.25627708, 0.4090368, 4.1234455, -8.337989, -22.315084)
 
-[node name="hoop_column" type="AnimatableBody3D" parent="Unfall" unique_id=774341427]
+[node name="hoop_column" type="AnimatableBody3D" parent="Unfall" unique_id=720751036]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, -27.5)
 metadata/order = 4
 metadata/surf = "granite"
 metadata/away = Transform3D(0.5155114, 0.1483598, -0.84394157, -0.70539975, 0.6326301, -0.3196723, 0.48647633, 0.76011086, 0.43078104, -0.74485266, -12.675876, -31.834793)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/hoop_column" unique_id=906654624]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/hoop_column" unique_id=558621823]
 mesh = ExtResource("8_p13go")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/hoop_column" unique_id=1592643027]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/hoop_column" unique_id=694972133]
 shape = SubResource("ConcavePolygonShape3D_gplsj")
 
-[node name="hoop_column2" type="AnimatableBody3D" parent="Unfall" unique_id=681446153]
+[node name="hoop_column2" type="AnimatableBody3D" parent="Unfall" unique_id=323382622]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.5, 0, -27.5)
 metadata/order = 4
 metadata/surf = "granite"
 metadata/away = Transform3D(0.547182, 0.35203555, 0.7593832, 0.03845009, 0.89572346, -0.44294593, -0.8361301, 0.27157038, 0.47658795, 12.1314125, -14.352385, -31.384878)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/hoop_column2" unique_id=774079063]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/hoop_column2" unique_id=725723714]
 mesh = ExtResource("8_p13go")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/hoop_column2" unique_id=2044175052]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/hoop_column2" unique_id=174181556]
 shape = SubResource("ConcavePolygonShape3D_ss3of")
 
-[node name="arch_piece_a" type="AnimatableBody3D" parent="Unfall" unique_id=1402060865]
+[node name="arch_piece_a" type="AnimatableBody3D" parent="Unfall" unique_id=1375488746]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -27.5)
 metadata/order = 6
 metadata/surf = "granite"
 metadata/away = Transform3D(0.28124225, -0.5230582, -0.80455756, 0.756452, 0.6367285, -0.14952295, 0.5904939, -0.56655705, 0.5747434, 0.97332287, -12.466995, -23.260372)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_a" unique_id=839283163]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_a" unique_id=918785234]
 mesh = ExtResource("14_vqr73")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_a" unique_id=1001968956]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_a" unique_id=1443297566]
 shape = SubResource("ConcavePolygonShape3D_cqpt2")
 
-[node name="arch_piece_d" type="AnimatableBody3D" parent="Unfall" unique_id=69955375]
+[node name="arch_piece_d" type="AnimatableBody3D" parent="Unfall" unique_id=1961818617]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -27.5)
 metadata/order = 6
 metadata/surf = "granite"
 metadata/away = Transform3D(0.9992511, 0.03732234, -0.010211567, -0.036811195, 0.8356039, -0.54809767, -0.011923462, 0.54806316, 0.836352, 7.330391, -17.140068, -23.72093)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_d" unique_id=1219184785]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_d" unique_id=1784611478]
 mesh = ExtResource("30_36jkx")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_d" unique_id=207882698]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_d" unique_id=1758368556]
 shape = SubResource("ConcavePolygonShape3D_uxrq8")
 
-[node name="arch_piece_b" type="AnimatableBody3D" parent="Unfall" unique_id=981253429]
+[node name="arch_piece_b" type="AnimatableBody3D" parent="Unfall" unique_id=1575728452]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -27.5)
 metadata/order = 7
 metadata/surf = "granite"
 metadata/away = Transform3D(0.669192, 0.67544335, -0.30977124, -0.69912684, 0.7135454, 0.04554781, 0.2518008, 0.18608917, 0.9497195, 4.7730384, -19.675526, -24.264027)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_b" unique_id=268450545]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_b" unique_id=528037859]
 mesh = ExtResource("31_qwx7r")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_b" unique_id=405610709]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_b" unique_id=698246660]
 shape = SubResource("ConcavePolygonShape3D_tpy2j")
 
-[node name="arch_piece_c" type="AnimatableBody3D" parent="Unfall" unique_id=1103983030]
+[node name="arch_piece_c" type="AnimatableBody3D" parent="Unfall" unique_id=760318790]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -27.5)
 metadata/order = 7
 metadata/surf = "granite"
 metadata/away = Transform3D(0.40288216, 0.4944788, -0.7701797, -0.029240336, 0.84801906, 0.5291584, 0.9147846, -0.19066817, 0.35611048, 6.8120294, -13.859835, -30.9995)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_c" unique_id=1796576466]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_c" unique_id=1328657344]
 mesh = ExtResource("32_khhbc")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_c" unique_id=1281291497]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_c" unique_id=483203413]
 shape = SubResource("ConcavePolygonShape3D_w6mr4")
 
-[node name="hoop_column3" type="AnimatableBody3D" parent="Unfall" unique_id=1276168226]
+[node name="hoop_column3" type="AnimatableBody3D" parent="Unfall" unique_id=270345280]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, -36.5)
 metadata/order = 9
 metadata/surf = "granite"
 metadata/away = Transform3D(0.22665782, -0.6846766, 0.6927079, 0.5570257, 0.6745483, 0.48446566, -0.79896724, 0.27604812, 0.5342741, 1.1165484, -22.68954, -39.83932)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/hoop_column3" unique_id=1801667294]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/hoop_column3" unique_id=1259548162]
 mesh = ExtResource("8_p13go")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/hoop_column3" unique_id=699767744]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/hoop_column3" unique_id=1025664170]
 shape = SubResource("ConcavePolygonShape3D_n300s")
 
-[node name="hoop_column4" type="AnimatableBody3D" parent="Unfall" unique_id=1487732607]
+[node name="hoop_column4" type="AnimatableBody3D" parent="Unfall" unique_id=539032261]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.5, 0, -36.5)
 metadata/order = 9
 metadata/surf = "granite"
 metadata/away = Transform3D(0.92512, 0.10095407, -0.36600724, 0.17114408, 0.7496274, 0.63935, 0.33891404, -0.6541154, 0.6762176, 10.766347, -17.28002, -40.69601)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/hoop_column4" unique_id=1774337973]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/hoop_column4" unique_id=1033048981]
 mesh = ExtResource("8_p13go")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/hoop_column4" unique_id=1806090080]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/hoop_column4" unique_id=215181002]
 shape = SubResource("ConcavePolygonShape3D_d7ird")
 
-[node name="arch_piece_a2" type="AnimatableBody3D" parent="Unfall" unique_id=960087757]
+[node name="arch_piece_a2" type="AnimatableBody3D" parent="Unfall" unique_id=1413648253]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -36.5)
 metadata/order = 11
 metadata/surf = "granite"
 metadata/away = Transform3D(0.27158806, 0.14242943, 0.9518161, -0.48083884, 0.87678844, 0.0059986506, -0.83368695, -0.45929927, 0.30661088, 6.9325175, -25.460745, -32.117607)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_a2" unique_id=1005335138]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_a2" unique_id=1932571959]
 mesh = ExtResource("14_vqr73")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_a2" unique_id=1368183066]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_a2" unique_id=183680989]
 shape = SubResource("ConcavePolygonShape3D_pbyns")
 
-[node name="arch_piece_d2" type="AnimatableBody3D" parent="Unfall" unique_id=1681776874]
+[node name="arch_piece_d2" type="AnimatableBody3D" parent="Unfall" unique_id=2091158597]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -36.5)
 metadata/order = 11
 metadata/surf = "granite"
 metadata/away = Transform3D(0.2572471, -0.8029202, 0.5377202, 0.5976231, 0.5694615, 0.56441134, -0.7593883, 0.17616084, 0.62633604, -1.2811766, -24.836983, -39.493824)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_d2" unique_id=28249256]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_d2" unique_id=869586810]
 mesh = ExtResource("30_36jkx")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_d2" unique_id=1089104206]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_d2" unique_id=37305354]
 shape = SubResource("ConcavePolygonShape3D_4g4a2")
 
-[node name="arch_piece_b2" type="AnimatableBody3D" parent="Unfall" unique_id=1960967040]
+[node name="arch_piece_b2" type="AnimatableBody3D" parent="Unfall" unique_id=1118281494]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -36.5)
 metadata/order = 12
 metadata/surf = "granite"
 metadata/away = Transform3D(0.5674528, 0.697545, 0.43752512, -0.33180082, 0.6800196, -0.6538207, -0.75359505, 0.22584116, 0.61732507, 6.8523974, -19.810295, -37.486076)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_b2" unique_id=621103481]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_b2" unique_id=1303754622]
 mesh = ExtResource("31_qwx7r")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_b2" unique_id=1936132946]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_b2" unique_id=1841477930]
 shape = SubResource("ConcavePolygonShape3D_2rqyr")
 
-[node name="arch_piece_c2" type="AnimatableBody3D" parent="Unfall" unique_id=738783716]
+[node name="arch_piece_c2" type="AnimatableBody3D" parent="Unfall" unique_id=1987082189]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -36.5)
 metadata/order = 12
 metadata/surf = "granite"
 metadata/away = Transform3D(0.3901641, -0.09575794, -0.91575235, -0.2868059, 0.9324559, -0.2197007, 0.87493676, 0.3483625, 0.3363469, 8.621963, -20.803446, -33.70983)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_c2" unique_id=1093950590]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_c2" unique_id=376804780]
 mesh = ExtResource("32_khhbc")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_c2" unique_id=391445422]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_c2" unique_id=2087232961]
 shape = SubResource("ConcavePolygonShape3D_d31te")
 
-[node name="hoop_column5" type="AnimatableBody3D" parent="Unfall" unique_id=79410576]
+[node name="hoop_column5" type="AnimatableBody3D" parent="Unfall" unique_id=313324599]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, -45.5)
 metadata/order = 14
 metadata/surf = "granite"
 metadata/away = Transform3D(0.4115585, -0.57952315, 0.7034007, 0.13533056, 0.8020978, 0.5816569, -0.90127975, -0.14419422, 0.4085374, -2.4839098, -21.208014, -42.78319)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/hoop_column5" unique_id=1970910763]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/hoop_column5" unique_id=774566351]
 mesh = ExtResource("8_p13go")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/hoop_column5" unique_id=1465235273]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/hoop_column5" unique_id=313281557]
 shape = SubResource("ConcavePolygonShape3D_payg8")
 
-[node name="hoop_column6" type="AnimatableBody3D" parent="Unfall" unique_id=62315256]
+[node name="hoop_column6" type="AnimatableBody3D" parent="Unfall" unique_id=225421853]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.5, 0, -45.5)
 metadata/order = 14
 metadata/surf = "granite"
 metadata/away = Transform3D(0.65092564, -0.6120192, 0.44914195, 0.14664778, 0.68187433, 0.71661836, -0.7448425, -0.40059957, 0.5336007, 14.496107, -20.307838, -47.696434)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/hoop_column6" unique_id=1105870006]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/hoop_column6" unique_id=2113290254]
 mesh = ExtResource("8_p13go")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/hoop_column6" unique_id=1851530846]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/hoop_column6" unique_id=63740705]
 shape = SubResource("ConcavePolygonShape3D_pdjfn")
 
-[node name="arch_piece_a3" type="AnimatableBody3D" parent="Unfall" unique_id=1809262005]
+[node name="arch_piece_a3" type="AnimatableBody3D" parent="Unfall" unique_id=1917283216]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -45.5)
 metadata/order = 16
 metadata/surf = "granite"
 metadata/away = Transform3D(0.35669208, -0.15574206, 0.92114884, 0.5568297, 0.8271639, -0.075766854, -0.7501409, 0.53994846, 0.38176462, 9.165636, -26.624773, -42.66879)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_a3" unique_id=2052101974]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_a3" unique_id=1676312507]
 mesh = ExtResource("14_vqr73")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_a3" unique_id=956440608]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_a3" unique_id=78262261]
 shape = SubResource("ConcavePolygonShape3D_r70sh")
 
-[node name="arch_piece_d3" type="AnimatableBody3D" parent="Unfall" unique_id=2056805097]
+[node name="arch_piece_d3" type="AnimatableBody3D" parent="Unfall" unique_id=787302599]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -45.5)
 metadata/order = 16
 metadata/surf = "granite"
 metadata/away = Transform3D(0.42239827, 0.1952509, -0.885131, 0.40749407, 0.83136934, 0.3778541, 0.8096471, -0.5202905, 0.27160537, 8.41689, -21.875364, -46.29078)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_d3" unique_id=1355017710]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_d3" unique_id=1255829936]
 mesh = ExtResource("30_36jkx")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_d3" unique_id=419725315]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_d3" unique_id=1432164212]
 shape = SubResource("ConcavePolygonShape3D_qln6v")
 
-[node name="arch_piece_b3" type="AnimatableBody3D" parent="Unfall" unique_id=1711633333]
+[node name="arch_piece_b3" type="AnimatableBody3D" parent="Unfall" unique_id=260828399]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -45.5)
 metadata/order = 17
 metadata/surf = "granite"
 metadata/away = Transform3D(0.7697981, 0.004476242, 0.6382717, -0.0927859, 0.9901382, 0.104962066, -0.6315074, -0.14002222, 0.7626219, 8.426108, -25.368404, -45.425606)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_b3" unique_id=1110253938]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_b3" unique_id=367886684]
 mesh = ExtResource("31_qwx7r")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_b3" unique_id=1839442009]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_b3" unique_id=1824154681]
 shape = SubResource("ConcavePolygonShape3D_aeamq")
 
-[node name="arch_piece_c3" type="AnimatableBody3D" parent="Unfall" unique_id=456203044]
+[node name="arch_piece_c3" type="AnimatableBody3D" parent="Unfall" unique_id=1049139316]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -45.5)
 metadata/order = 17
 metadata/surf = "granite"
 metadata/away = Transform3D(0.7608667, 0.6464668, 0.05623656, -0.58546597, 0.72126937, -0.37013513, -0.27984178, 0.24869892, 0.92727417, -0.4399128, -29.93973, -43.99824)
 
-[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_c3" unique_id=2043127202]
+[node name="Mesh" type="MeshInstance3D" parent="Unfall/arch_piece_c3" unique_id=105741883]
 mesh = ExtResource("32_khhbc")
 
-[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_c3" unique_id=1878193655]
+[node name="Shape" type="CollisionShape3D" parent="Unfall/arch_piece_c3" unique_id=1944364082]
 shape = SubResource("ConcavePolygonShape3D_1f6hs")
 
-[node name="Arcade" type="Node3D" parent="." unique_id=723658314]
+[node name="Arcade" type="Node3D" parent="." unique_id=1117221764]
 
-[node name="Column" type="StaticBody3D" parent="Arcade" unique_id=1634793222]
+[node name="Column" type="StaticBody3D" parent="Arcade" unique_id=564470004]
 transform = Transform3D(0.9469042, 0, -0.3215159, 0, 1, 0, 0.3215159, 0, 0.9469042, 18.5, 0, -0.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Column2" type="StaticBody3D" parent="Arcade" unique_id=1933946893]
+[node name="Column2" type="StaticBody3D" parent="Arcade" unique_id=2128340791]
 transform = Transform3D(0.4585925, 0, 0.88864666, 0, 1, 0, -0.88864666, 0, 0.4585925, 18.5, 0, -9.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Arch" type="StaticBody3D" parent="Arcade" unique_id=366112172]
+[node name="Arch" type="StaticBody3D" parent="Arcade" unique_id=565279835]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 18.5, 0, -5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="Column3" type="StaticBody3D" parent="Arcade" unique_id=2016409892]
+[node name="Column3" type="StaticBody3D" parent="Arcade" unique_id=1038816678]
 transform = Transform3D(0.17824128, 0, 0.9839868, 0, 1, 0, -0.9839868, 0, 0.17824128, 27.5, 0, -0.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Column4" type="StaticBody3D" parent="Arcade" unique_id=686690056]
+[node name="Column4" type="StaticBody3D" parent="Arcade" unique_id=1279685352]
 transform = Transform3D(0.4480772, 0, 0.89399487, 0, 1, 0, -0.89399487, 0, 0.4480772, 27.5, 0, -9.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Arch2" type="StaticBody3D" parent="Arcade" unique_id=2078291623]
+[node name="Arch2" type="StaticBody3D" parent="Arcade" unique_id=1557920244]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 27.5, 0, -5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="Column5" type="StaticBody3D" parent="Arcade" unique_id=2100722221]
+[node name="Column5" type="StaticBody3D" parent="Arcade" unique_id=1077603730]
 transform = Transform3D(-0.1809821, 0, 0.9834864, 0, 1, 0, -0.9834864, 0, -0.1809821, 36.5, 0, -0.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Column6" type="StaticBody3D" parent="Arcade" unique_id=1356841685]
+[node name="Column6" type="StaticBody3D" parent="Arcade" unique_id=786169742]
 transform = Transform3D(0.629474, 0, 0.7770215, 0, 1, 0, -0.7770215, 0, 0.629474, 36.5, 0, -9.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Arch3" type="StaticBody3D" parent="Arcade" unique_id=840972190]
+[node name="Arch3" type="StaticBody3D" parent="Arcade" unique_id=755710656]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 36.5, 0, -5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="Column7" type="StaticBody3D" parent="Arcade" unique_id=128686996]
+[node name="Column7" type="StaticBody3D" parent="Arcade" unique_id=2136355638]
 transform = Transform3D(0.22591053, 0, -0.97414804, 0, 1, 0, 0.97414804, 0, 0.22591053, 45.5, 0, -0.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Column8" type="StaticBody3D" parent="Arcade" unique_id=1047397841]
+[node name="Column8" type="StaticBody3D" parent="Arcade" unique_id=51242237]
 transform = Transform3D(-0.9412928, 0, 0.3375912, 0, 1, 0, -0.3375912, 0, -0.9412928, 45.5, 0, -9.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Arch4" type="StaticBody3D" parent="Arcade" unique_id=1558426940]
+[node name="Arch4" type="StaticBody3D" parent="Arcade" unique_id=350006182]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 45.5, 0, -5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="Column9" type="StaticBody3D" parent="Arcade" unique_id=1164687970]
+[node name="Column9" type="StaticBody3D" parent="Arcade" unique_id=722439281]
 transform = Transform3D(0.6840383, 0, -0.7294461, 0, 1, 0, 0.7294461, 0, 0.6840383, 54.5, 0, -0.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Column10" type="StaticBody3D" parent="Arcade" unique_id=403153522]
+[node name="Column10" type="StaticBody3D" parent="Arcade" unique_id=756500306]
 transform = Transform3D(-0.11973528, 0, -0.99280584, 0, 1, 0, 0.99280584, 0, -0.11973528, 54.5, 0, -9.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Arch5" type="StaticBody3D" parent="Arcade" unique_id=168959850]
+[node name="Arch5" type="StaticBody3D" parent="Arcade" unique_id=1344913809]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 54.5, 0, -5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="Column11" type="StaticBody3D" parent="Arcade" unique_id=886203757]
+[node name="Column11" type="StaticBody3D" parent="Arcade" unique_id=446620095]
 transform = Transform3D(-0.08615082, 0, 0.9962821, 0, 1, 0, -0.9962821, 0, -0.08615082, 63.5, 0, -0.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Column12" type="StaticBody3D" parent="Arcade" unique_id=851775630]
+[node name="Column12" type="StaticBody3D" parent="Arcade" unique_id=1968373516]
 transform = Transform3D(0.033894256, 0, -0.9994254, 0, 1, 0, 0.9994254, 0, 0.033894256, 63.5, 0, -9.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Arch6" type="StaticBody3D" parent="Arcade" unique_id=1547335432]
+[node name="Arch6" type="StaticBody3D" parent="Arcade" unique_id=2039162843]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 63.5, 0, -5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="Column13" type="StaticBody3D" parent="Arcade" unique_id=1744117382]
+[node name="Column13" type="StaticBody3D" parent="Arcade" unique_id=979691654]
 transform = Transform3D(-0.8152504, 0, 0.57910866, 0, 1, 0, -0.57910866, 0, -0.8152504, 72.5, 0, -0.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Column14" type="StaticBody3D" parent="Arcade" unique_id=1338041178]
+[node name="Column14" type="StaticBody3D" parent="Arcade" unique_id=2107724522]
 transform = Transform3D(-0.9943603, 0, 0.10605466, 0, 1, 0, -0.10605466, 0, -0.9943603, 72.5, 0, -9.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Arch7" type="StaticBody3D" parent="Arcade" unique_id=1719271505]
+[node name="Arch7" type="StaticBody3D" parent="Arcade" unique_id=33575648]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 72.5, 0, -5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="Column15" type="StaticBody3D" parent="Arcade" unique_id=95859403]
+[node name="Column15" type="StaticBody3D" parent="Arcade" unique_id=1904589668]
 transform = Transform3D(-0.67390984, 0, -0.73881364, 0, 1, 0, 0.73881364, 0, -0.67390984, 81.5, 0, -0.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Column16" type="StaticBody3D" parent="Arcade" unique_id=1919829858]
+[node name="Column16" type="StaticBody3D" parent="Arcade" unique_id=1579406859]
 transform = Transform3D(0.053827498, 0, -0.99855024, 0, 1, 0, 0.99855024, 0, 0.053827498, 81.5, 0, -9.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Arch8" type="StaticBody3D" parent="Arcade" unique_id=748232080]
+[node name="Arch8" type="StaticBody3D" parent="Arcade" unique_id=866753835]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 81.5, 0, -5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="Column17" type="StaticBody3D" parent="Arcade" unique_id=1492425098]
+[node name="Column17" type="StaticBody3D" parent="Arcade" unique_id=947501547]
 transform = Transform3D(-0.21518406, 0, -0.9765735, 0, 1, 0, 0.9765735, 0, -0.21518406, 90.5, 0, -0.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Column18" type="StaticBody3D" parent="Arcade" unique_id=903063402]
+[node name="Column18" type="StaticBody3D" parent="Arcade" unique_id=1816691704]
 transform = Transform3D(0.4867887, 0, 0.8735198, 0, 1, 0, -0.8735198, 0, 0.4867887, 90.5, 0, -9.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Arch9" type="StaticBody3D" parent="Arcade" unique_id=752029986]
+[node name="Arch9" type="StaticBody3D" parent="Arcade" unique_id=1180549604]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 90.5, 0, -5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="Column19" type="StaticBody3D" parent="Arcade" unique_id=2109494211]
+[node name="Column19" type="StaticBody3D" parent="Arcade" unique_id=207642865]
 transform = Transform3D(0.4213289, 0, 0.9069079, 0, 1, 0, -0.9069079, 0, 0.4213289, 99.5, 0, -0.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Column20" type="StaticBody3D" parent="Arcade" unique_id=1861919246]
+[node name="Column20" type="StaticBody3D" parent="Arcade" unique_id=1100728215]
 transform = Transform3D(0.5764842, 0, 0.8171083, 0, 1, 0, -0.8171083, 0, 0.5764842, 99.5, 0, -9.5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("8_p13go")
 surf = "granite"
 
-[node name="Arch10" type="StaticBody3D" parent="Arcade" unique_id=196919612]
+[node name="Arch10" type="StaticBody3D" parent="Arcade" unique_id=1086952923]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 99.5, 0, -5)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("9_xgbd0")
 surf = "granite"
 
-[node name="EndCap" type="Node3D" parent="." unique_id=1635892967]
+[node name="EndCap" type="Node3D" parent="." unique_id=523884433]
 
-[node name="Floor" type="StaticBody3D" parent="EndCap" unique_id=1522708185]
+[node name="Floor" type="StaticBody3D" parent="EndCap" unique_id=1952924624]
 script = ExtResource("5_2n0ms")
 cells = Array[Vector2i]([Vector2i(104, -10), Vector2i(105, -10), Vector2i(106, -10), Vector2i(107, -10), Vector2i(108, -10), Vector2i(109, -10), Vector2i(110, -10), Vector2i(111, -10), Vector2i(112, -10), Vector2i(113, -10), Vector2i(114, -10), Vector2i(115, -10), Vector2i(116, -10), Vector2i(117, -10), Vector2i(118, -10), Vector2i(119, -10), Vector2i(120, -10), Vector2i(121, -10), Vector2i(122, -10), Vector2i(123, -10), Vector2i(124, -10), Vector2i(125, -10), Vector2i(126, -10), Vector2i(127, -10), Vector2i(128, -10), Vector2i(129, -10), Vector2i(130, -10), Vector2i(131, -10), Vector2i(132, -10), Vector2i(133, -10), Vector2i(134, -10), Vector2i(135, -10), Vector2i(136, -10), Vector2i(137, -10), Vector2i(138, -10), Vector2i(139, -10), Vector2i(140, -10), Vector2i(141, -10), Vector2i(142, -10), Vector2i(143, -10), Vector2i(144, -10), Vector2i(145, -10), Vector2i(146, -10), Vector2i(147, -10), Vector2i(148, -10), Vector2i(149, -10), Vector2i(150, -10), Vector2i(151, -10), Vector2i(152, -10), Vector2i(153, -10), Vector2i(154, -10), Vector2i(155, -10), Vector2i(156, -10), Vector2i(157, -10), Vector2i(158, -10), Vector2i(159, -10), Vector2i(160, -10), Vector2i(161, -10), Vector2i(162, -10), Vector2i(163, -10), Vector2i(164, -10), Vector2i(165, -10), Vector2i(166, -10), Vector2i(167, -10), Vector2i(168, -10), Vector2i(169, -10), Vector2i(170, -10), Vector2i(171, -10), Vector2i(172, -10), Vector2i(173, -10), Vector2i(174, -10), Vector2i(175, -10), Vector2i(176, -10), Vector2i(177, -10), Vector2i(178, -10), Vector2i(179, -10), Vector2i(180, -10), Vector2i(181, -10), Vector2i(182, -10), Vector2i(183, -10), Vector2i(184, -10), Vector2i(185, -10), Vector2i(186, -10), Vector2i(187, -10), Vector2i(188, -10), Vector2i(189, -10), Vector2i(190, -10), Vector2i(191, -10), Vector2i(192, -10), Vector2i(193, -10), Vector2i(194, -10), Vector2i(195, -10), Vector2i(196, -10), Vector2i(197, -10), Vector2i(198, -10), Vector2i(199, -10), Vector2i(200, -10), Vector2i(201, -10), Vector2i(202, -10), Vector2i(203, -10), Vector2i(204, -10), Vector2i(205, -10), Vector2i(206, -10), Vector2i(207, -10), Vector2i(208, -10), Vector2i(209, -10), Vector2i(210, -10), Vector2i(211, -10), Vector2i(212, -10), Vector2i(213, -10), Vector2i(214, -10), Vector2i(215, -10), Vector2i(216, -10), Vector2i(217, -10), Vector2i(218, -10), Vector2i(219, -10), Vector2i(220, -10), Vector2i(221, -10), Vector2i(222, -10), Vector2i(223, -10), Vector2i(224, -10), Vector2i(225, -10), Vector2i(226, -10), Vector2i(227, -10), Vector2i(228, -10), Vector2i(229, -10), Vector2i(230, -10), Vector2i(231, -10), Vector2i(232, -10), Vector2i(233, -10), Vector2i(234, -10), Vector2i(235, -10), Vector2i(236, -10), Vector2i(237, -10), Vector2i(238, -10), Vector2i(239, -10), Vector2i(240, -10), Vector2i(241, -10), Vector2i(242, -10), Vector2i(243, -10), Vector2i(244, -10), Vector2i(245, -10), Vector2i(246, -10), Vector2i(247, -10), Vector2i(248, -10), Vector2i(249, -10), Vector2i(250, -10), Vector2i(251, -10), Vector2i(252, -10), Vector2i(253, -10), Vector2i(254, -10), Vector2i(255, -10), Vector2i(256, -10), Vector2i(257, -10), Vector2i(258, -10), Vector2i(259, -10), Vector2i(260, -10), Vector2i(261, -10), Vector2i(262, -10), Vector2i(263, -10), Vector2i(264, -10), Vector2i(265, -10), Vector2i(266, -10), Vector2i(267, -10), Vector2i(268, -10), Vector2i(269, -10), Vector2i(270, -10), Vector2i(271, -10), Vector2i(272, -10), Vector2i(273, -10), Vector2i(274, -10), Vector2i(275, -10), Vector2i(276, -10), Vector2i(277, -10), Vector2i(278, -10), Vector2i(279, -10), Vector2i(280, -10), Vector2i(281, -10), Vector2i(282, -10), Vector2i(283, -10), Vector2i(284, -10), Vector2i(285, -10), Vector2i(286, -10), Vector2i(287, -10), Vector2i(288, -10), Vector2i(289, -10), Vector2i(290, -10), Vector2i(291, -10), Vector2i(292, -10), Vector2i(293, -10), Vector2i(294, -10), Vector2i(295, -10), Vector2i(296, -10), Vector2i(297, -10), Vector2i(298, -10), Vector2i(299, -10), Vector2i(300, -10), Vector2i(301, -10), Vector2i(302, -10), Vector2i(303, -10), Vector2i(304, -10), Vector2i(305, -10), Vector2i(306, -10), Vector2i(307, -10), Vector2i(308, -10), Vector2i(309, -10), Vector2i(310, -10), Vector2i(311, -10), Vector2i(312, -10), Vector2i(313, -10), Vector2i(314, -10), Vector2i(315, -10), Vector2i(316, -10), Vector2i(317, -10), Vector2i(318, -10), Vector2i(319, -10), Vector2i(320, -10), Vector2i(321, -10), Vector2i(322, -10), Vector2i(323, -10), Vector2i(324, -10), Vector2i(325, -10), Vector2i(326, -10), Vector2i(327, -10), Vector2i(328, -10), Vector2i(329, -10), Vector2i(104, -9), Vector2i(105, -9), Vector2i(106, -9), Vector2i(107, -9), Vector2i(108, -9), Vector2i(109, -9), Vector2i(110, -9), Vector2i(111, -9), Vector2i(112, -9), Vector2i(113, -9), Vector2i(114, -9), Vector2i(115, -9), Vector2i(116, -9), Vector2i(117, -9), Vector2i(118, -9), Vector2i(119, -9), Vector2i(120, -9), Vector2i(121, -9), Vector2i(122, -9), Vector2i(123, -9), Vector2i(124, -9), Vector2i(125, -9), Vector2i(126, -9), Vector2i(127, -9), Vector2i(128, -9), Vector2i(129, -9), Vector2i(130, -9), Vector2i(131, -9), Vector2i(132, -9), Vector2i(133, -9), Vector2i(134, -9), Vector2i(135, -9), Vector2i(136, -9), Vector2i(137, -9), Vector2i(138, -9), Vector2i(139, -9), Vector2i(140, -9), Vector2i(141, -9), Vector2i(142, -9), Vector2i(143, -9), Vector2i(144, -9), Vector2i(145, -9), Vector2i(146, -9), Vector2i(147, -9), Vector2i(148, -9), Vector2i(149, -9), Vector2i(150, -9), Vector2i(151, -9), Vector2i(152, -9), Vector2i(153, -9), Vector2i(154, -9), Vector2i(155, -9), Vector2i(156, -9), Vector2i(157, -9), Vector2i(158, -9), Vector2i(159, -9), Vector2i(160, -9), Vector2i(161, -9), Vector2i(162, -9), Vector2i(163, -9), Vector2i(164, -9), Vector2i(165, -9), Vector2i(166, -9), Vector2i(167, -9), Vector2i(168, -9), Vector2i(169, -9), Vector2i(170, -9), Vector2i(171, -9), Vector2i(172, -9), Vector2i(173, -9), Vector2i(174, -9), Vector2i(175, -9), Vector2i(176, -9), Vector2i(177, -9), Vector2i(178, -9), Vector2i(179, -9), Vector2i(180, -9), Vector2i(181, -9), Vector2i(182, -9), Vector2i(183, -9), Vector2i(184, -9), Vector2i(185, -9), Vector2i(186, -9), Vector2i(187, -9), Vector2i(188, -9), Vector2i(189, -9), Vector2i(190, -9), Vector2i(191, -9), Vector2i(192, -9), Vector2i(193, -9), Vector2i(194, -9), Vector2i(195, -9), Vector2i(196, -9), Vector2i(197, -9), Vector2i(198, -9), Vector2i(199, -9), Vector2i(200, -9), Vector2i(201, -9), Vector2i(202, -9), Vector2i(203, -9), Vector2i(204, -9), Vector2i(205, -9), Vector2i(206, -9), Vector2i(207, -9), Vector2i(208, -9), Vector2i(209, -9), Vector2i(210, -9), Vector2i(211, -9), Vector2i(212, -9), Vector2i(213, -9), Vector2i(214, -9), Vector2i(215, -9), Vector2i(216, -9), Vector2i(217, -9), Vector2i(218, -9), Vector2i(219, -9), Vector2i(220, -9), Vector2i(221, -9), Vector2i(222, -9), Vector2i(223, -9), Vector2i(224, -9), Vector2i(225, -9), Vector2i(226, -9), Vector2i(227, -9), Vector2i(228, -9), Vector2i(229, -9), Vector2i(230, -9), Vector2i(231, -9), Vector2i(232, -9), Vector2i(233, -9), Vector2i(234, -9), Vector2i(235, -9), Vector2i(236, -9), Vector2i(237, -9), Vector2i(238, -9), Vector2i(239, -9), Vector2i(240, -9), Vector2i(241, -9), Vector2i(242, -9), Vector2i(243, -9), Vector2i(244, -9), Vector2i(245, -9), Vector2i(246, -9), Vector2i(247, -9), Vector2i(248, -9), Vector2i(249, -9), Vector2i(250, -9), Vector2i(251, -9), Vector2i(252, -9), Vector2i(253, -9), Vector2i(254, -9), Vector2i(255, -9), Vector2i(256, -9), Vector2i(257, -9), Vector2i(258, -9), Vector2i(259, -9), Vector2i(260, -9), Vector2i(261, -9), Vector2i(262, -9), Vector2i(263, -9), Vector2i(264, -9), Vector2i(265, -9), Vector2i(266, -9), Vector2i(267, -9), Vector2i(268, -9), Vector2i(269, -9), Vector2i(270, -9), Vector2i(271, -9), Vector2i(272, -9), Vector2i(273, -9), Vector2i(274, -9), Vector2i(275, -9), Vector2i(276, -9), Vector2i(277, -9), Vector2i(278, -9), Vector2i(279, -9), Vector2i(280, -9), Vector2i(281, -9), Vector2i(282, -9), Vector2i(283, -9), Vector2i(284, -9), Vector2i(285, -9), Vector2i(286, -9), Vector2i(287, -9), Vector2i(288, -9), Vector2i(289, -9), Vector2i(290, -9), Vector2i(291, -9), Vector2i(292, -9), Vector2i(293, -9), Vector2i(294, -9), Vector2i(295, -9), Vector2i(296, -9), Vector2i(297, -9), Vector2i(298, -9), Vector2i(299, -9), Vector2i(300, -9), Vector2i(301, -9), Vector2i(302, -9), Vector2i(303, -9), Vector2i(304, -9), Vector2i(305, -9), Vector2i(306, -9), Vector2i(307, -9), Vector2i(308, -9), Vector2i(309, -9), Vector2i(310, -9), Vector2i(311, -9), Vector2i(312, -9), Vector2i(313, -9), Vector2i(314, -9), Vector2i(315, -9), Vector2i(316, -9), Vector2i(317, -9), Vector2i(318, -9), Vector2i(319, -9), Vector2i(320, -9), Vector2i(321, -9), Vector2i(322, -9), Vector2i(323, -9), Vector2i(324, -9), Vector2i(325, -9), Vector2i(326, -9), Vector2i(327, -9), Vector2i(328, -9), Vector2i(329, -9), Vector2i(104, -8), Vector2i(105, -8), Vector2i(106, -8), Vector2i(107, -8), Vector2i(108, -8), Vector2i(109, -8), Vector2i(110, -8), Vector2i(111, -8), Vector2i(112, -8), Vector2i(113, -8), Vector2i(114, -8), Vector2i(115, -8), Vector2i(116, -8), Vector2i(117, -8), Vector2i(118, -8), Vector2i(119, -8), Vector2i(120, -8), Vector2i(121, -8), Vector2i(122, -8), Vector2i(123, -8), Vector2i(124, -8), Vector2i(125, -8), Vector2i(126, -8), Vector2i(127, -8), Vector2i(128, -8), Vector2i(129, -8), Vector2i(130, -8), Vector2i(131, -8), Vector2i(132, -8), Vector2i(133, -8), Vector2i(134, -8), Vector2i(135, -8), Vector2i(136, -8), Vector2i(137, -8), Vector2i(138, -8), Vector2i(139, -8), Vector2i(140, -8), Vector2i(141, -8), Vector2i(142, -8), Vector2i(143, -8), Vector2i(144, -8), Vector2i(145, -8), Vector2i(146, -8), Vector2i(147, -8), Vector2i(148, -8), Vector2i(149, -8), Vector2i(150, -8), Vector2i(151, -8), Vector2i(152, -8), Vector2i(153, -8), Vector2i(154, -8), Vector2i(155, -8), Vector2i(156, -8), Vector2i(157, -8), Vector2i(158, -8), Vector2i(159, -8), Vector2i(160, -8), Vector2i(161, -8), Vector2i(162, -8), Vector2i(163, -8), Vector2i(164, -8), Vector2i(165, -8), Vector2i(166, -8), Vector2i(167, -8), Vector2i(168, -8), Vector2i(169, -8), Vector2i(170, -8), Vector2i(171, -8), Vector2i(172, -8), Vector2i(173, -8), Vector2i(174, -8), Vector2i(175, -8), Vector2i(176, -8), Vector2i(177, -8), Vector2i(178, -8), Vector2i(179, -8), Vector2i(180, -8), Vector2i(181, -8), Vector2i(182, -8), Vector2i(183, -8), Vector2i(184, -8), Vector2i(185, -8), Vector2i(186, -8), Vector2i(187, -8), Vector2i(188, -8), Vector2i(189, -8), Vector2i(190, -8), Vector2i(191, -8), Vector2i(192, -8), Vector2i(193, -8), Vector2i(194, -8), Vector2i(195, -8), Vector2i(196, -8), Vector2i(197, -8), Vector2i(198, -8), Vector2i(199, -8), Vector2i(200, -8), Vector2i(201, -8), Vector2i(202, -8), Vector2i(203, -8), Vector2i(204, -8), Vector2i(205, -8), Vector2i(206, -8), Vector2i(207, -8), Vector2i(208, -8), Vector2i(209, -8), Vector2i(210, -8), Vector2i(211, -8), Vector2i(212, -8), Vector2i(213, -8), Vector2i(214, -8), Vector2i(215, -8), Vector2i(216, -8), Vector2i(217, -8), Vector2i(218, -8), Vector2i(219, -8), Vector2i(220, -8), Vector2i(221, -8), Vector2i(222, -8), Vector2i(223, -8), Vector2i(224, -8), Vector2i(225, -8), Vector2i(226, -8), Vector2i(227, -8), Vector2i(228, -8), Vector2i(229, -8), Vector2i(230, -8), Vector2i(231, -8), Vector2i(232, -8), Vector2i(233, -8), Vector2i(234, -8), Vector2i(235, -8), Vector2i(236, -8), Vector2i(237, -8), Vector2i(238, -8), Vector2i(239, -8), Vector2i(240, -8), Vector2i(241, -8), Vector2i(242, -8), Vector2i(243, -8), Vector2i(244, -8), Vector2i(245, -8), Vector2i(246, -8), Vector2i(247, -8), Vector2i(248, -8), Vector2i(249, -8), Vector2i(250, -8), Vector2i(251, -8), Vector2i(252, -8), Vector2i(253, -8), Vector2i(254, -8), Vector2i(255, -8), Vector2i(256, -8), Vector2i(257, -8), Vector2i(258, -8), Vector2i(259, -8), Vector2i(260, -8), Vector2i(261, -8), Vector2i(262, -8), Vector2i(263, -8), Vector2i(264, -8), Vector2i(265, -8), Vector2i(266, -8), Vector2i(267, -8), Vector2i(268, -8), Vector2i(269, -8), Vector2i(270, -8), Vector2i(271, -8), Vector2i(272, -8), Vector2i(273, -8), Vector2i(274, -8), Vector2i(275, -8), Vector2i(276, -8), Vector2i(277, -8), Vector2i(278, -8), Vector2i(279, -8), Vector2i(280, -8), Vector2i(281, -8), Vector2i(282, -8), Vector2i(283, -8), Vector2i(284, -8), Vector2i(285, -8), Vector2i(286, -8), Vector2i(287, -8), Vector2i(288, -8), Vector2i(289, -8), Vector2i(290, -8), Vector2i(291, -8), Vector2i(292, -8), Vector2i(293, -8), Vector2i(294, -8), Vector2i(295, -8), Vector2i(296, -8), Vector2i(297, -8), Vector2i(298, -8), Vector2i(299, -8), Vector2i(300, -8), Vector2i(301, -8), Vector2i(302, -8), Vector2i(303, -8), Vector2i(304, -8), Vector2i(305, -8), Vector2i(306, -8), Vector2i(307, -8), Vector2i(308, -8), Vector2i(309, -8), Vector2i(310, -8), Vector2i(311, -8), Vector2i(312, -8), Vector2i(313, -8), Vector2i(314, -8), Vector2i(315, -8), Vector2i(316, -8), Vector2i(317, -8), Vector2i(318, -8), Vector2i(319, -8), Vector2i(320, -8), Vector2i(321, -8), Vector2i(322, -8), Vector2i(323, -8), Vector2i(324, -8), Vector2i(325, -8), Vector2i(326, -8), Vector2i(327, -8), Vector2i(328, -8), Vector2i(329, -8), Vector2i(104, -7), Vector2i(105, -7), Vector2i(106, -7), Vector2i(107, -7), Vector2i(108, -7), Vector2i(109, -7), Vector2i(110, -7), Vector2i(111, -7), Vector2i(112, -7), Vector2i(113, -7), Vector2i(114, -7), Vector2i(115, -7), Vector2i(116, -7), Vector2i(117, -7), Vector2i(118, -7), Vector2i(119, -7), Vector2i(120, -7), Vector2i(121, -7), Vector2i(122, -7), Vector2i(123, -7), Vector2i(124, -7), Vector2i(125, -7), Vector2i(126, -7), Vector2i(127, -7), Vector2i(128, -7), Vector2i(129, -7), Vector2i(130, -7), Vector2i(131, -7), Vector2i(132, -7), Vector2i(133, -7), Vector2i(134, -7), Vector2i(135, -7), Vector2i(136, -7), Vector2i(137, -7), Vector2i(138, -7), Vector2i(139, -7), Vector2i(140, -7), Vector2i(141, -7), Vector2i(142, -7), Vector2i(143, -7), Vector2i(144, -7), Vector2i(145, -7), Vector2i(146, -7), Vector2i(147, -7), Vector2i(148, -7), Vector2i(149, -7), Vector2i(150, -7), Vector2i(151, -7), Vector2i(152, -7), Vector2i(153, -7), Vector2i(154, -7), Vector2i(155, -7), Vector2i(156, -7), Vector2i(157, -7), Vector2i(158, -7), Vector2i(159, -7), Vector2i(160, -7), Vector2i(161, -7), Vector2i(162, -7), Vector2i(163, -7), Vector2i(164, -7), Vector2i(165, -7), Vector2i(166, -7), Vector2i(167, -7), Vector2i(168, -7), Vector2i(169, -7), Vector2i(170, -7), Vector2i(171, -7), Vector2i(172, -7), Vector2i(173, -7), Vector2i(174, -7), Vector2i(175, -7), Vector2i(176, -7), Vector2i(177, -7), Vector2i(178, -7), Vector2i(179, -7), Vector2i(180, -7), Vector2i(181, -7), Vector2i(182, -7), Vector2i(183, -7), Vector2i(184, -7), Vector2i(185, -7), Vector2i(186, -7), Vector2i(187, -7), Vector2i(188, -7), Vector2i(189, -7), Vector2i(190, -7), Vector2i(191, -7), Vector2i(192, -7), Vector2i(193, -7), Vector2i(194, -7), Vector2i(195, -7), Vector2i(196, -7), Vector2i(197, -7), Vector2i(198, -7), Vector2i(199, -7), Vector2i(200, -7), Vector2i(201, -7), Vector2i(202, -7), Vector2i(203, -7), Vector2i(204, -7), Vector2i(205, -7), Vector2i(206, -7), Vector2i(207, -7), Vector2i(208, -7), Vector2i(209, -7), Vector2i(210, -7), Vector2i(211, -7), Vector2i(212, -7), Vector2i(213, -7), Vector2i(214, -7), Vector2i(215, -7), Vector2i(216, -7), Vector2i(217, -7), Vector2i(218, -7), Vector2i(219, -7), Vector2i(220, -7), Vector2i(221, -7), Vector2i(222, -7), Vector2i(223, -7), Vector2i(224, -7), Vector2i(225, -7), Vector2i(226, -7), Vector2i(227, -7), Vector2i(228, -7), Vector2i(229, -7), Vector2i(230, -7), Vector2i(231, -7), Vector2i(232, -7), Vector2i(233, -7), Vector2i(234, -7), Vector2i(235, -7), Vector2i(236, -7), Vector2i(237, -7), Vector2i(238, -7), Vector2i(239, -7), Vector2i(240, -7), Vector2i(241, -7), Vector2i(242, -7), Vector2i(243, -7), Vector2i(244, -7), Vector2i(245, -7), Vector2i(246, -7), Vector2i(247, -7), Vector2i(248, -7), Vector2i(249, -7), Vector2i(250, -7), Vector2i(251, -7), Vector2i(252, -7), Vector2i(253, -7), Vector2i(254, -7), Vector2i(255, -7), Vector2i(256, -7), Vector2i(257, -7), Vector2i(258, -7), Vector2i(259, -7), Vector2i(260, -7), Vector2i(261, -7), Vector2i(262, -7), Vector2i(263, -7), Vector2i(264, -7), Vector2i(265, -7), Vector2i(266, -7), Vector2i(267, -7), Vector2i(268, -7), Vector2i(269, -7), Vector2i(270, -7), Vector2i(271, -7), Vector2i(272, -7), Vector2i(273, -7), Vector2i(274, -7), Vector2i(275, -7), Vector2i(276, -7), Vector2i(277, -7), Vector2i(278, -7), Vector2i(279, -7), Vector2i(280, -7), Vector2i(281, -7), Vector2i(282, -7), Vector2i(283, -7), Vector2i(284, -7), Vector2i(285, -7), Vector2i(286, -7), Vector2i(287, -7), Vector2i(288, -7), Vector2i(289, -7), Vector2i(290, -7), Vector2i(291, -7), Vector2i(292, -7), Vector2i(293, -7), Vector2i(294, -7), Vector2i(295, -7), Vector2i(296, -7), Vector2i(297, -7), Vector2i(298, -7), Vector2i(299, -7), Vector2i(300, -7), Vector2i(301, -7), Vector2i(302, -7), Vector2i(303, -7), Vector2i(304, -7), Vector2i(305, -7), Vector2i(306, -7), Vector2i(307, -7), Vector2i(308, -7), Vector2i(309, -7), Vector2i(310, -7), Vector2i(311, -7), Vector2i(312, -7), Vector2i(313, -7), Vector2i(314, -7), Vector2i(315, -7), Vector2i(316, -7), Vector2i(317, -7), Vector2i(318, -7), Vector2i(319, -7), Vector2i(320, -7), Vector2i(321, -7), Vector2i(322, -7), Vector2i(323, -7), Vector2i(324, -7), Vector2i(325, -7), Vector2i(326, -7), Vector2i(327, -7), Vector2i(328, -7), Vector2i(329, -7), Vector2i(104, -6), Vector2i(105, -6), Vector2i(106, -6), Vector2i(107, -6), Vector2i(108, -6), Vector2i(109, -6), Vector2i(110, -6), Vector2i(111, -6), Vector2i(112, -6), Vector2i(113, -6), Vector2i(114, -6), Vector2i(115, -6), Vector2i(116, -6), Vector2i(117, -6), Vector2i(118, -6), Vector2i(119, -6), Vector2i(120, -6), Vector2i(121, -6), Vector2i(122, -6), Vector2i(123, -6), Vector2i(124, -6), Vector2i(125, -6), Vector2i(126, -6), Vector2i(127, -6), Vector2i(128, -6), Vector2i(129, -6), Vector2i(130, -6), Vector2i(131, -6), Vector2i(132, -6), Vector2i(133, -6), Vector2i(134, -6), Vector2i(135, -6), Vector2i(136, -6), Vector2i(137, -6), Vector2i(138, -6), Vector2i(139, -6), Vector2i(140, -6), Vector2i(141, -6), Vector2i(142, -6), Vector2i(143, -6), Vector2i(144, -6), Vector2i(145, -6), Vector2i(146, -6), Vector2i(147, -6), Vector2i(148, -6), Vector2i(149, -6), Vector2i(150, -6), Vector2i(151, -6), Vector2i(152, -6), Vector2i(153, -6), Vector2i(154, -6), Vector2i(155, -6), Vector2i(156, -6), Vector2i(157, -6), Vector2i(158, -6), Vector2i(159, -6), Vector2i(160, -6), Vector2i(161, -6), Vector2i(162, -6), Vector2i(163, -6), Vector2i(164, -6), Vector2i(165, -6), Vector2i(166, -6), Vector2i(167, -6), Vector2i(168, -6), Vector2i(169, -6), Vector2i(170, -6), Vector2i(171, -6), Vector2i(172, -6), Vector2i(173, -6), Vector2i(174, -6), Vector2i(175, -6), Vector2i(176, -6), Vector2i(177, -6), Vector2i(178, -6), Vector2i(179, -6), Vector2i(180, -6), Vector2i(181, -6), Vector2i(182, -6), Vector2i(183, -6), Vector2i(184, -6), Vector2i(185, -6), Vector2i(186, -6), Vector2i(187, -6), Vector2i(188, -6), Vector2i(189, -6), Vector2i(190, -6), Vector2i(191, -6), Vector2i(192, -6), Vector2i(193, -6), Vector2i(194, -6), Vector2i(195, -6), Vector2i(196, -6), Vector2i(197, -6), Vector2i(198, -6), Vector2i(199, -6), Vector2i(200, -6), Vector2i(201, -6), Vector2i(202, -6), Vector2i(203, -6), Vector2i(204, -6), Vector2i(205, -6), Vector2i(206, -6), Vector2i(207, -6), Vector2i(208, -6), Vector2i(209, -6), Vector2i(210, -6), Vector2i(211, -6), Vector2i(212, -6), Vector2i(213, -6), Vector2i(214, -6), Vector2i(215, -6), Vector2i(216, -6), Vector2i(217, -6), Vector2i(218, -6), Vector2i(219, -6), Vector2i(220, -6), Vector2i(221, -6), Vector2i(222, -6), Vector2i(223, -6), Vector2i(224, -6), Vector2i(225, -6), Vector2i(226, -6), Vector2i(227, -6), Vector2i(228, -6), Vector2i(229, -6), Vector2i(230, -6), Vector2i(231, -6), Vector2i(232, -6), Vector2i(233, -6), Vector2i(234, -6), Vector2i(235, -6), Vector2i(236, -6), Vector2i(237, -6), Vector2i(238, -6), Vector2i(239, -6), Vector2i(240, -6), Vector2i(241, -6), Vector2i(242, -6), Vector2i(243, -6), Vector2i(244, -6), Vector2i(245, -6), Vector2i(246, -6), Vector2i(247, -6), Vector2i(248, -6), Vector2i(249, -6), Vector2i(250, -6), Vector2i(251, -6), Vector2i(252, -6), Vector2i(253, -6), Vector2i(254, -6), Vector2i(255, -6), Vector2i(256, -6), Vector2i(257, -6), Vector2i(258, -6), Vector2i(259, -6), Vector2i(260, -6), Vector2i(261, -6), Vector2i(262, -6), Vector2i(263, -6), Vector2i(264, -6), Vector2i(265, -6), Vector2i(266, -6), Vector2i(267, -6), Vector2i(268, -6), Vector2i(269, -6), Vector2i(270, -6), Vector2i(271, -6), Vector2i(272, -6), Vector2i(273, -6), Vector2i(274, -6), Vector2i(275, -6), Vector2i(276, -6), Vector2i(277, -6), Vector2i(278, -6), Vector2i(279, -6), Vector2i(280, -6), Vector2i(281, -6), Vector2i(282, -6), Vector2i(283, -6), Vector2i(284, -6), Vector2i(285, -6), Vector2i(286, -6), Vector2i(287, -6), Vector2i(288, -6), Vector2i(289, -6), Vector2i(290, -6), Vector2i(291, -6), Vector2i(292, -6), Vector2i(293, -6), Vector2i(294, -6), Vector2i(295, -6), Vector2i(296, -6), Vector2i(297, -6), Vector2i(298, -6), Vector2i(299, -6), Vector2i(300, -6), Vector2i(301, -6), Vector2i(302, -6), Vector2i(303, -6), Vector2i(304, -6), Vector2i(305, -6), Vector2i(306, -6), Vector2i(307, -6), Vector2i(308, -6), Vector2i(309, -6), Vector2i(310, -6), Vector2i(311, -6), Vector2i(312, -6), Vector2i(313, -6), Vector2i(314, -6), Vector2i(315, -6), Vector2i(316, -6), Vector2i(317, -6), Vector2i(318, -6), Vector2i(319, -6), Vector2i(320, -6), Vector2i(321, -6), Vector2i(322, -6), Vector2i(323, -6), Vector2i(324, -6), Vector2i(325, -6), Vector2i(326, -6), Vector2i(327, -6), Vector2i(328, -6), Vector2i(329, -6), Vector2i(104, -5), Vector2i(105, -5), Vector2i(106, -5), Vector2i(107, -5), Vector2i(108, -5), Vector2i(109, -5), Vector2i(110, -5), Vector2i(111, -5), Vector2i(112, -5), Vector2i(113, -5), Vector2i(114, -5), Vector2i(115, -5), Vector2i(116, -5), Vector2i(117, -5), Vector2i(118, -5), Vector2i(119, -5), Vector2i(120, -5), Vector2i(121, -5), Vector2i(122, -5), Vector2i(123, -5), Vector2i(124, -5), Vector2i(125, -5), Vector2i(126, -5), Vector2i(127, -5), Vector2i(128, -5), Vector2i(129, -5), Vector2i(130, -5), Vector2i(131, -5), Vector2i(132, -5), Vector2i(133, -5), Vector2i(134, -5), Vector2i(135, -5), Vector2i(136, -5), Vector2i(137, -5), Vector2i(138, -5), Vector2i(139, -5), Vector2i(140, -5), Vector2i(141, -5), Vector2i(142, -5), Vector2i(143, -5), Vector2i(144, -5), Vector2i(145, -5), Vector2i(146, -5), Vector2i(147, -5), Vector2i(148, -5), Vector2i(149, -5), Vector2i(150, -5), Vector2i(151, -5), Vector2i(152, -5), Vector2i(153, -5), Vector2i(154, -5), Vector2i(155, -5), Vector2i(156, -5), Vector2i(157, -5), Vector2i(158, -5), Vector2i(159, -5), Vector2i(160, -5), Vector2i(161, -5), Vector2i(162, -5), Vector2i(163, -5), Vector2i(164, -5), Vector2i(165, -5), Vector2i(166, -5), Vector2i(167, -5), Vector2i(168, -5), Vector2i(169, -5), Vector2i(170, -5), Vector2i(171, -5), Vector2i(172, -5), Vector2i(173, -5), Vector2i(174, -5), Vector2i(175, -5), Vector2i(176, -5), Vector2i(177, -5), Vector2i(178, -5), Vector2i(179, -5), Vector2i(180, -5), Vector2i(181, -5), Vector2i(182, -5), Vector2i(183, -5), Vector2i(184, -5), Vector2i(185, -5), Vector2i(186, -5), Vector2i(187, -5), Vector2i(188, -5), Vector2i(189, -5), Vector2i(190, -5), Vector2i(191, -5), Vector2i(192, -5), Vector2i(193, -5), Vector2i(194, -5), Vector2i(195, -5), Vector2i(196, -5), Vector2i(197, -5), Vector2i(198, -5), Vector2i(199, -5), Vector2i(200, -5), Vector2i(201, -5), Vector2i(202, -5), Vector2i(203, -5), Vector2i(204, -5), Vector2i(205, -5), Vector2i(206, -5), Vector2i(207, -5), Vector2i(208, -5), Vector2i(209, -5), Vector2i(210, -5), Vector2i(211, -5), Vector2i(212, -5), Vector2i(213, -5), Vector2i(214, -5), Vector2i(215, -5), Vector2i(216, -5), Vector2i(217, -5), Vector2i(218, -5), Vector2i(219, -5), Vector2i(220, -5), Vector2i(221, -5), Vector2i(222, -5), Vector2i(223, -5), Vector2i(224, -5), Vector2i(225, -5), Vector2i(226, -5), Vector2i(227, -5), Vector2i(228, -5), Vector2i(229, -5), Vector2i(230, -5), Vector2i(231, -5), Vector2i(232, -5), Vector2i(233, -5), Vector2i(234, -5), Vector2i(235, -5), Vector2i(236, -5), Vector2i(237, -5), Vector2i(238, -5), Vector2i(239, -5), Vector2i(240, -5), Vector2i(241, -5), Vector2i(242, -5), Vector2i(243, -5), Vector2i(244, -5), Vector2i(245, -5), Vector2i(246, -5), Vector2i(247, -5), Vector2i(248, -5), Vector2i(249, -5), Vector2i(250, -5), Vector2i(251, -5), Vector2i(252, -5), Vector2i(253, -5), Vector2i(254, -5), Vector2i(255, -5), Vector2i(256, -5), Vector2i(257, -5), Vector2i(258, -5), Vector2i(259, -5), Vector2i(260, -5), Vector2i(261, -5), Vector2i(262, -5), Vector2i(263, -5), Vector2i(264, -5), Vector2i(265, -5), Vector2i(266, -5), Vector2i(267, -5), Vector2i(268, -5), Vector2i(269, -5), Vector2i(270, -5), Vector2i(271, -5), Vector2i(272, -5), Vector2i(273, -5), Vector2i(274, -5), Vector2i(275, -5), Vector2i(276, -5), Vector2i(277, -5), Vector2i(278, -5), Vector2i(279, -5), Vector2i(280, -5), Vector2i(281, -5), Vector2i(282, -5), Vector2i(283, -5), Vector2i(284, -5), Vector2i(285, -5), Vector2i(286, -5), Vector2i(287, -5), Vector2i(288, -5), Vector2i(289, -5), Vector2i(290, -5), Vector2i(291, -5), Vector2i(292, -5), Vector2i(293, -5), Vector2i(294, -5), Vector2i(295, -5), Vector2i(296, -5), Vector2i(297, -5), Vector2i(298, -5), Vector2i(299, -5), Vector2i(300, -5), Vector2i(301, -5), Vector2i(302, -5), Vector2i(303, -5), Vector2i(304, -5), Vector2i(305, -5), Vector2i(306, -5), Vector2i(307, -5), Vector2i(308, -5), Vector2i(309, -5), Vector2i(310, -5), Vector2i(311, -5), Vector2i(312, -5), Vector2i(313, -5), Vector2i(314, -5), Vector2i(315, -5), Vector2i(316, -5), Vector2i(317, -5), Vector2i(318, -5), Vector2i(319, -5), Vector2i(320, -5), Vector2i(321, -5), Vector2i(322, -5), Vector2i(323, -5), Vector2i(324, -5), Vector2i(325, -5), Vector2i(326, -5), Vector2i(327, -5), Vector2i(328, -5), Vector2i(329, -5), Vector2i(104, -4), Vector2i(105, -4), Vector2i(106, -4), Vector2i(107, -4), Vector2i(108, -4), Vector2i(109, -4), Vector2i(110, -4), Vector2i(111, -4), Vector2i(112, -4), Vector2i(113, -4), Vector2i(114, -4), Vector2i(115, -4), Vector2i(116, -4), Vector2i(117, -4), Vector2i(118, -4), Vector2i(119, -4), Vector2i(120, -4), Vector2i(121, -4), Vector2i(122, -4), Vector2i(123, -4), Vector2i(124, -4), Vector2i(125, -4), Vector2i(126, -4), Vector2i(127, -4), Vector2i(128, -4), Vector2i(129, -4), Vector2i(130, -4), Vector2i(131, -4), Vector2i(132, -4), Vector2i(133, -4), Vector2i(134, -4), Vector2i(135, -4), Vector2i(136, -4), Vector2i(137, -4), Vector2i(138, -4), Vector2i(139, -4), Vector2i(140, -4), Vector2i(141, -4), Vector2i(142, -4), Vector2i(143, -4), Vector2i(144, -4), Vector2i(145, -4), Vector2i(146, -4), Vector2i(147, -4), Vector2i(148, -4), Vector2i(149, -4), Vector2i(150, -4), Vector2i(151, -4), Vector2i(152, -4), Vector2i(153, -4), Vector2i(154, -4), Vector2i(155, -4), Vector2i(156, -4), Vector2i(157, -4), Vector2i(158, -4), Vector2i(159, -4), Vector2i(160, -4), Vector2i(161, -4), Vector2i(162, -4), Vector2i(163, -4), Vector2i(164, -4), Vector2i(165, -4), Vector2i(166, -4), Vector2i(167, -4), Vector2i(168, -4), Vector2i(169, -4), Vector2i(170, -4), Vector2i(171, -4), Vector2i(172, -4), Vector2i(173, -4), Vector2i(174, -4), Vector2i(175, -4), Vector2i(176, -4), Vector2i(177, -4), Vector2i(178, -4), Vector2i(179, -4), Vector2i(180, -4), Vector2i(181, -4), Vector2i(182, -4), Vector2i(183, -4), Vector2i(184, -4), Vector2i(185, -4), Vector2i(186, -4), Vector2i(187, -4), Vector2i(188, -4), Vector2i(189, -4), Vector2i(190, -4), Vector2i(191, -4), Vector2i(192, -4), Vector2i(193, -4), Vector2i(194, -4), Vector2i(195, -4), Vector2i(196, -4), Vector2i(197, -4), Vector2i(198, -4), Vector2i(199, -4), Vector2i(200, -4), Vector2i(201, -4), Vector2i(202, -4), Vector2i(203, -4), Vector2i(204, -4), Vector2i(205, -4), Vector2i(206, -4), Vector2i(207, -4), Vector2i(208, -4), Vector2i(209, -4), Vector2i(210, -4), Vector2i(211, -4), Vector2i(212, -4), Vector2i(213, -4), Vector2i(214, -4), Vector2i(215, -4), Vector2i(216, -4), Vector2i(217, -4), Vector2i(218, -4), Vector2i(219, -4), Vector2i(220, -4), Vector2i(221, -4), Vector2i(222, -4), Vector2i(223, -4), Vector2i(224, -4), Vector2i(225, -4), Vector2i(226, -4), Vector2i(227, -4), Vector2i(228, -4), Vector2i(229, -4), Vector2i(230, -4), Vector2i(231, -4), Vector2i(232, -4), Vector2i(233, -4), Vector2i(234, -4), Vector2i(235, -4), Vector2i(236, -4), Vector2i(237, -4), Vector2i(238, -4), Vector2i(239, -4), Vector2i(240, -4), Vector2i(241, -4), Vector2i(242, -4), Vector2i(243, -4), Vector2i(244, -4), Vector2i(245, -4), Vector2i(246, -4), Vector2i(247, -4), Vector2i(248, -4), Vector2i(249, -4), Vector2i(250, -4), Vector2i(251, -4), Vector2i(252, -4), Vector2i(253, -4), Vector2i(254, -4), Vector2i(255, -4), Vector2i(256, -4), Vector2i(257, -4), Vector2i(258, -4), Vector2i(259, -4), Vector2i(260, -4), Vector2i(261, -4), Vector2i(262, -4), Vector2i(263, -4), Vector2i(264, -4), Vector2i(265, -4), Vector2i(266, -4), Vector2i(267, -4), Vector2i(268, -4), Vector2i(269, -4), Vector2i(270, -4), Vector2i(271, -4), Vector2i(272, -4), Vector2i(273, -4), Vector2i(274, -4), Vector2i(275, -4), Vector2i(276, -4), Vector2i(277, -4), Vector2i(278, -4), Vector2i(279, -4), Vector2i(280, -4), Vector2i(281, -4), Vector2i(282, -4), Vector2i(283, -4), Vector2i(284, -4), Vector2i(285, -4), Vector2i(286, -4), Vector2i(287, -4), Vector2i(288, -4), Vector2i(289, -4), Vector2i(290, -4), Vector2i(291, -4), Vector2i(292, -4), Vector2i(293, -4), Vector2i(294, -4), Vector2i(295, -4), Vector2i(296, -4), Vector2i(297, -4), Vector2i(298, -4), Vector2i(299, -4), Vector2i(300, -4), Vector2i(301, -4), Vector2i(302, -4), Vector2i(303, -4), Vector2i(304, -4), Vector2i(305, -4), Vector2i(306, -4), Vector2i(307, -4), Vector2i(308, -4), Vector2i(309, -4), Vector2i(310, -4), Vector2i(311, -4), Vector2i(312, -4), Vector2i(313, -4), Vector2i(314, -4), Vector2i(315, -4), Vector2i(316, -4), Vector2i(317, -4), Vector2i(318, -4), Vector2i(319, -4), Vector2i(320, -4), Vector2i(321, -4), Vector2i(322, -4), Vector2i(323, -4), Vector2i(324, -4), Vector2i(325, -4), Vector2i(326, -4), Vector2i(327, -4), Vector2i(328, -4), Vector2i(329, -4), Vector2i(104, -3), Vector2i(105, -3), Vector2i(106, -3), Vector2i(107, -3), Vector2i(108, -3), Vector2i(109, -3), Vector2i(110, -3), Vector2i(111, -3), Vector2i(112, -3), Vector2i(113, -3), Vector2i(114, -3), Vector2i(115, -3), Vector2i(116, -3), Vector2i(117, -3), Vector2i(118, -3), Vector2i(119, -3), Vector2i(120, -3), Vector2i(121, -3), Vector2i(122, -3), Vector2i(123, -3), Vector2i(124, -3), Vector2i(125, -3), Vector2i(126, -3), Vector2i(127, -3), Vector2i(128, -3), Vector2i(129, -3), Vector2i(130, -3), Vector2i(131, -3), Vector2i(132, -3), Vector2i(133, -3), Vector2i(134, -3), Vector2i(135, -3), Vector2i(136, -3), Vector2i(137, -3), Vector2i(138, -3), Vector2i(139, -3), Vector2i(140, -3), Vector2i(141, -3), Vector2i(142, -3), Vector2i(143, -3), Vector2i(144, -3), Vector2i(145, -3), Vector2i(146, -3), Vector2i(147, -3), Vector2i(148, -3), Vector2i(149, -3), Vector2i(150, -3), Vector2i(151, -3), Vector2i(152, -3), Vector2i(153, -3), Vector2i(154, -3), Vector2i(155, -3), Vector2i(156, -3), Vector2i(157, -3), Vector2i(158, -3), Vector2i(159, -3), Vector2i(160, -3), Vector2i(161, -3), Vector2i(162, -3), Vector2i(163, -3), Vector2i(164, -3), Vector2i(165, -3), Vector2i(166, -3), Vector2i(167, -3), Vector2i(168, -3), Vector2i(169, -3), Vector2i(170, -3), Vector2i(171, -3), Vector2i(172, -3), Vector2i(173, -3), Vector2i(174, -3), Vector2i(175, -3), Vector2i(176, -3), Vector2i(177, -3), Vector2i(178, -3), Vector2i(179, -3), Vector2i(180, -3), Vector2i(181, -3), Vector2i(182, -3), Vector2i(183, -3), Vector2i(184, -3), Vector2i(185, -3), Vector2i(186, -3), Vector2i(187, -3), Vector2i(188, -3), Vector2i(189, -3), Vector2i(190, -3), Vector2i(191, -3), Vector2i(192, -3), Vector2i(193, -3), Vector2i(194, -3), Vector2i(195, -3), Vector2i(196, -3), Vector2i(197, -3), Vector2i(198, -3), Vector2i(199, -3), Vector2i(200, -3), Vector2i(201, -3), Vector2i(202, -3), Vector2i(203, -3), Vector2i(204, -3), Vector2i(205, -3), Vector2i(206, -3), Vector2i(207, -3), Vector2i(208, -3), Vector2i(209, -3), Vector2i(210, -3), Vector2i(211, -3), Vector2i(212, -3), Vector2i(213, -3), Vector2i(214, -3), Vector2i(215, -3), Vector2i(216, -3), Vector2i(217, -3), Vector2i(218, -3), Vector2i(219, -3), Vector2i(220, -3), Vector2i(221, -3), Vector2i(222, -3), Vector2i(223, -3), Vector2i(224, -3), Vector2i(225, -3), Vector2i(226, -3), Vector2i(227, -3), Vector2i(228, -3), Vector2i(229, -3), Vector2i(230, -3), Vector2i(231, -3), Vector2i(232, -3), Vector2i(233, -3), Vector2i(234, -3), Vector2i(235, -3), Vector2i(236, -3), Vector2i(237, -3), Vector2i(238, -3), Vector2i(239, -3), Vector2i(240, -3), Vector2i(241, -3), Vector2i(242, -3), Vector2i(243, -3), Vector2i(244, -3), Vector2i(245, -3), Vector2i(246, -3), Vector2i(247, -3), Vector2i(248, -3), Vector2i(249, -3), Vector2i(250, -3), Vector2i(251, -3), Vector2i(252, -3), Vector2i(253, -3), Vector2i(254, -3), Vector2i(255, -3), Vector2i(256, -3), Vector2i(257, -3), Vector2i(258, -3), Vector2i(259, -3), Vector2i(260, -3), Vector2i(261, -3), Vector2i(262, -3), Vector2i(263, -3), Vector2i(264, -3), Vector2i(265, -3), Vector2i(266, -3), Vector2i(267, -3), Vector2i(268, -3), Vector2i(269, -3), Vector2i(270, -3), Vector2i(271, -3), Vector2i(272, -3), Vector2i(273, -3), Vector2i(274, -3), Vector2i(275, -3), Vector2i(276, -3), Vector2i(277, -3), Vector2i(278, -3), Vector2i(279, -3), Vector2i(280, -3), Vector2i(281, -3), Vector2i(282, -3), Vector2i(283, -3), Vector2i(284, -3), Vector2i(285, -3), Vector2i(286, -3), Vector2i(287, -3), Vector2i(288, -3), Vector2i(289, -3), Vector2i(290, -3), Vector2i(291, -3), Vector2i(292, -3), Vector2i(293, -3), Vector2i(294, -3), Vector2i(295, -3), Vector2i(296, -3), Vector2i(297, -3), Vector2i(298, -3), Vector2i(299, -3), Vector2i(300, -3), Vector2i(301, -3), Vector2i(302, -3), Vector2i(303, -3), Vector2i(304, -3), Vector2i(305, -3), Vector2i(306, -3), Vector2i(307, -3), Vector2i(308, -3), Vector2i(309, -3), Vector2i(310, -3), Vector2i(311, -3), Vector2i(312, -3), Vector2i(313, -3), Vector2i(314, -3), Vector2i(315, -3), Vector2i(316, -3), Vector2i(317, -3), Vector2i(318, -3), Vector2i(319, -3), Vector2i(320, -3), Vector2i(321, -3), Vector2i(322, -3), Vector2i(323, -3), Vector2i(324, -3), Vector2i(325, -3), Vector2i(326, -3), Vector2i(327, -3), Vector2i(328, -3), Vector2i(329, -3), Vector2i(104, -2), Vector2i(105, -2), Vector2i(106, -2), Vector2i(107, -2), Vector2i(108, -2), Vector2i(109, -2), Vector2i(110, -2), Vector2i(111, -2), Vector2i(112, -2), Vector2i(113, -2), Vector2i(114, -2), Vector2i(115, -2), Vector2i(116, -2), Vector2i(117, -2), Vector2i(118, -2), Vector2i(119, -2), Vector2i(120, -2), Vector2i(121, -2), Vector2i(122, -2), Vector2i(123, -2), Vector2i(124, -2), Vector2i(125, -2), Vector2i(126, -2), Vector2i(127, -2), Vector2i(128, -2), Vector2i(129, -2), Vector2i(130, -2), Vector2i(131, -2), Vector2i(132, -2), Vector2i(133, -2), Vector2i(134, -2), Vector2i(135, -2), Vector2i(136, -2), Vector2i(137, -2), Vector2i(138, -2), Vector2i(139, -2), Vector2i(140, -2), Vector2i(141, -2), Vector2i(142, -2), Vector2i(143, -2), Vector2i(144, -2), Vector2i(145, -2), Vector2i(146, -2), Vector2i(147, -2), Vector2i(148, -2), Vector2i(149, -2), Vector2i(150, -2), Vector2i(151, -2), Vector2i(152, -2), Vector2i(153, -2), Vector2i(154, -2), Vector2i(155, -2), Vector2i(156, -2), Vector2i(157, -2), Vector2i(158, -2), Vector2i(159, -2), Vector2i(160, -2), Vector2i(161, -2), Vector2i(162, -2), Vector2i(163, -2), Vector2i(164, -2), Vector2i(165, -2), Vector2i(166, -2), Vector2i(167, -2), Vector2i(168, -2), Vector2i(169, -2), Vector2i(170, -2), Vector2i(171, -2), Vector2i(172, -2), Vector2i(173, -2), Vector2i(174, -2), Vector2i(175, -2), Vector2i(176, -2), Vector2i(177, -2), Vector2i(178, -2), Vector2i(179, -2), Vector2i(180, -2), Vector2i(181, -2), Vector2i(182, -2), Vector2i(183, -2), Vector2i(184, -2), Vector2i(185, -2), Vector2i(186, -2), Vector2i(187, -2), Vector2i(188, -2), Vector2i(189, -2), Vector2i(190, -2), Vector2i(191, -2), Vector2i(192, -2), Vector2i(193, -2), Vector2i(194, -2), Vector2i(195, -2), Vector2i(196, -2), Vector2i(197, -2), Vector2i(198, -2), Vector2i(199, -2), Vector2i(200, -2), Vector2i(201, -2), Vector2i(202, -2), Vector2i(203, -2), Vector2i(204, -2), Vector2i(205, -2), Vector2i(206, -2), Vector2i(207, -2), Vector2i(208, -2), Vector2i(209, -2), Vector2i(210, -2), Vector2i(211, -2), Vector2i(212, -2), Vector2i(213, -2), Vector2i(214, -2), Vector2i(215, -2), Vector2i(216, -2), Vector2i(217, -2), Vector2i(218, -2), Vector2i(219, -2), Vector2i(220, -2), Vector2i(221, -2), Vector2i(222, -2), Vector2i(223, -2), Vector2i(224, -2), Vector2i(225, -2), Vector2i(226, -2), Vector2i(227, -2), Vector2i(228, -2), Vector2i(229, -2), Vector2i(230, -2), Vector2i(231, -2), Vector2i(232, -2), Vector2i(233, -2), Vector2i(234, -2), Vector2i(235, -2), Vector2i(236, -2), Vector2i(237, -2), Vector2i(238, -2), Vector2i(239, -2), Vector2i(240, -2), Vector2i(241, -2), Vector2i(242, -2), Vector2i(243, -2), Vector2i(244, -2), Vector2i(245, -2), Vector2i(246, -2), Vector2i(247, -2), Vector2i(248, -2), Vector2i(249, -2), Vector2i(250, -2), Vector2i(251, -2), Vector2i(252, -2), Vector2i(253, -2), Vector2i(254, -2), Vector2i(255, -2), Vector2i(256, -2), Vector2i(257, -2), Vector2i(258, -2), Vector2i(259, -2), Vector2i(260, -2), Vector2i(261, -2), Vector2i(262, -2), Vector2i(263, -2), Vector2i(264, -2), Vector2i(265, -2), Vector2i(266, -2), Vector2i(267, -2), Vector2i(268, -2), Vector2i(269, -2), Vector2i(270, -2), Vector2i(271, -2), Vector2i(272, -2), Vector2i(273, -2), Vector2i(274, -2), Vector2i(275, -2), Vector2i(276, -2), Vector2i(277, -2), Vector2i(278, -2), Vector2i(279, -2), Vector2i(280, -2), Vector2i(281, -2), Vector2i(282, -2), Vector2i(283, -2), Vector2i(284, -2), Vector2i(285, -2), Vector2i(286, -2), Vector2i(287, -2), Vector2i(288, -2), Vector2i(289, -2), Vector2i(290, -2), Vector2i(291, -2), Vector2i(292, -2), Vector2i(293, -2), Vector2i(294, -2), Vector2i(295, -2), Vector2i(296, -2), Vector2i(297, -2), Vector2i(298, -2), Vector2i(299, -2), Vector2i(300, -2), Vector2i(301, -2), Vector2i(302, -2), Vector2i(303, -2), Vector2i(304, -2), Vector2i(305, -2), Vector2i(306, -2), Vector2i(307, -2), Vector2i(308, -2), Vector2i(309, -2), Vector2i(310, -2), Vector2i(311, -2), Vector2i(312, -2), Vector2i(313, -2), Vector2i(314, -2), Vector2i(315, -2), Vector2i(316, -2), Vector2i(317, -2), Vector2i(318, -2), Vector2i(319, -2), Vector2i(320, -2), Vector2i(321, -2), Vector2i(322, -2), Vector2i(323, -2), Vector2i(324, -2), Vector2i(325, -2), Vector2i(326, -2), Vector2i(327, -2), Vector2i(328, -2), Vector2i(329, -2), Vector2i(104, -1), Vector2i(105, -1), Vector2i(106, -1), Vector2i(107, -1), Vector2i(108, -1), Vector2i(109, -1), Vector2i(110, -1), Vector2i(111, -1), Vector2i(112, -1), Vector2i(113, -1), Vector2i(114, -1), Vector2i(115, -1), Vector2i(116, -1), Vector2i(117, -1), Vector2i(118, -1), Vector2i(119, -1), Vector2i(120, -1), Vector2i(121, -1), Vector2i(122, -1), Vector2i(123, -1), Vector2i(124, -1), Vector2i(125, -1), Vector2i(126, -1), Vector2i(127, -1), Vector2i(128, -1), Vector2i(129, -1), Vector2i(130, -1), Vector2i(131, -1), Vector2i(132, -1), Vector2i(133, -1), Vector2i(134, -1), Vector2i(135, -1), Vector2i(136, -1), Vector2i(137, -1), Vector2i(138, -1), Vector2i(139, -1), Vector2i(140, -1), Vector2i(141, -1), Vector2i(142, -1), Vector2i(143, -1), Vector2i(144, -1), Vector2i(145, -1), Vector2i(146, -1), Vector2i(147, -1), Vector2i(148, -1), Vector2i(149, -1), Vector2i(150, -1), Vector2i(151, -1), Vector2i(152, -1), Vector2i(153, -1), Vector2i(154, -1), Vector2i(155, -1), Vector2i(156, -1), Vector2i(157, -1), Vector2i(158, -1), Vector2i(159, -1), Vector2i(160, -1), Vector2i(161, -1), Vector2i(162, -1), Vector2i(163, -1), Vector2i(164, -1), Vector2i(165, -1), Vector2i(166, -1), Vector2i(167, -1), Vector2i(168, -1), Vector2i(169, -1), Vector2i(170, -1), Vector2i(171, -1), Vector2i(172, -1), Vector2i(173, -1), Vector2i(174, -1), Vector2i(175, -1), Vector2i(176, -1), Vector2i(177, -1), Vector2i(178, -1), Vector2i(179, -1), Vector2i(180, -1), Vector2i(181, -1), Vector2i(182, -1), Vector2i(183, -1), Vector2i(184, -1), Vector2i(185, -1), Vector2i(186, -1), Vector2i(187, -1), Vector2i(188, -1), Vector2i(189, -1), Vector2i(190, -1), Vector2i(191, -1), Vector2i(192, -1), Vector2i(193, -1), Vector2i(194, -1), Vector2i(195, -1), Vector2i(196, -1), Vector2i(197, -1), Vector2i(198, -1), Vector2i(199, -1), Vector2i(200, -1), Vector2i(201, -1), Vector2i(202, -1), Vector2i(203, -1), Vector2i(204, -1), Vector2i(205, -1), Vector2i(206, -1), Vector2i(207, -1), Vector2i(208, -1), Vector2i(209, -1), Vector2i(210, -1), Vector2i(211, -1), Vector2i(212, -1), Vector2i(213, -1), Vector2i(214, -1), Vector2i(215, -1), Vector2i(216, -1), Vector2i(217, -1), Vector2i(218, -1), Vector2i(219, -1), Vector2i(220, -1), Vector2i(221, -1), Vector2i(222, -1), Vector2i(223, -1), Vector2i(224, -1), Vector2i(225, -1), Vector2i(226, -1), Vector2i(227, -1), Vector2i(228, -1), Vector2i(229, -1), Vector2i(230, -1), Vector2i(231, -1), Vector2i(232, -1), Vector2i(233, -1), Vector2i(234, -1), Vector2i(235, -1), Vector2i(236, -1), Vector2i(237, -1), Vector2i(238, -1), Vector2i(239, -1), Vector2i(240, -1), Vector2i(241, -1), Vector2i(242, -1), Vector2i(243, -1), Vector2i(244, -1), Vector2i(245, -1), Vector2i(246, -1), Vector2i(247, -1), Vector2i(248, -1), Vector2i(249, -1), Vector2i(250, -1), Vector2i(251, -1), Vector2i(252, -1), Vector2i(253, -1), Vector2i(254, -1), Vector2i(255, -1), Vector2i(256, -1), Vector2i(257, -1), Vector2i(258, -1), Vector2i(259, -1), Vector2i(260, -1), Vector2i(261, -1), Vector2i(262, -1), Vector2i(263, -1), Vector2i(264, -1), Vector2i(265, -1), Vector2i(266, -1), Vector2i(267, -1), Vector2i(268, -1), Vector2i(269, -1), Vector2i(270, -1), Vector2i(271, -1), Vector2i(272, -1), Vector2i(273, -1), Vector2i(274, -1), Vector2i(275, -1), Vector2i(276, -1), Vector2i(277, -1), Vector2i(278, -1), Vector2i(279, -1), Vector2i(280, -1), Vector2i(281, -1), Vector2i(282, -1), Vector2i(283, -1), Vector2i(284, -1), Vector2i(285, -1), Vector2i(286, -1), Vector2i(287, -1), Vector2i(288, -1), Vector2i(289, -1), Vector2i(290, -1), Vector2i(291, -1), Vector2i(292, -1), Vector2i(293, -1), Vector2i(294, -1), Vector2i(295, -1), Vector2i(296, -1), Vector2i(297, -1), Vector2i(298, -1), Vector2i(299, -1), Vector2i(300, -1), Vector2i(301, -1), Vector2i(302, -1), Vector2i(303, -1), Vector2i(304, -1), Vector2i(305, -1), Vector2i(306, -1), Vector2i(307, -1), Vector2i(308, -1), Vector2i(309, -1), Vector2i(310, -1), Vector2i(311, -1), Vector2i(312, -1), Vector2i(313, -1), Vector2i(314, -1), Vector2i(315, -1), Vector2i(316, -1), Vector2i(317, -1), Vector2i(318, -1), Vector2i(319, -1), Vector2i(320, -1), Vector2i(321, -1), Vector2i(322, -1), Vector2i(323, -1), Vector2i(324, -1), Vector2i(325, -1), Vector2i(326, -1), Vector2i(327, -1), Vector2i(328, -1), Vector2i(329, -1)])
 material = ExtResource("6_tm5nq")
 
-[node name="Columns" type="MultiMeshInstance3D" parent="EndCap" unique_id=1099056456]
+[node name="Columns" type="MultiMeshInstance3D" parent="EndCap" unique_id=1099210477]
 multimesh = SubResource("MultiMesh_vioor")
 
-[node name="Arches" type="MultiMeshInstance3D" parent="EndCap" unique_id=663180508]
+[node name="Arches" type="MultiMeshInstance3D" parent="EndCap" unique_id=430752831]
 multimesh = SubResource("MultiMesh_lon2h")
 
-[node name="LoopArcade" type="Node3D" parent="." unique_id=596220182]
+[node name="LoopArcade" type="Node3D" parent="." unique_id=1644947375]
 script = ExtResource("33_y0pu0")
 
-[node name="LoopOdd" type="Node3D" parent="." unique_id=1142983724]
+[node name="LoopOdd" type="Node3D" parent="." unique_id=242852508]
 
-[node name="Lap5" type="Node3D" parent="LoopOdd" unique_id=295782812]
+[node name="Lap5" type="Node3D" parent="LoopOdd" unique_id=1310042145]
 visible = false
 
-[node name="Drum" type="StaticBody3D" parent="LoopOdd/Lap5" unique_id=104056947]
+[node name="Drum" type="StaticBody3D" parent="LoopOdd/Lap5" unique_id=1232295806]
 transform = Transform3D(0.49999997, 0.86602545, -3.7855173e-08, 0, -4.371139e-08, -1, -0.86602545, 0.49999997, -2.1855692e-08, 88.2, 0.265, -3.4)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("34_vws84")
 surf = "granite"
 
-[node name="Lap8" type="Node3D" parent="LoopOdd" unique_id=969982136]
+[node name="Lap8" type="Node3D" parent="LoopOdd" unique_id=419589403]
 visible = false
 
-[node name="Note_c_loop" type="Area3D" parent="LoopOdd/Lap8" unique_id=799304709]
+[node name="Note_c_loop" type="Area3D" parent="LoopOdd/Lap8" unique_id=252043249]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 90.18, 1.5, -0.5)
 script = ExtResource("27_khdua")
 note = "c_loop"
 size = Vector2(0.16, 0.16)
 
-[node name="Lap12" type="Node3D" parent="LoopOdd" unique_id=1492277211]
+[node name="Lap12" type="Node3D" parent="LoopOdd" unique_id=1020665276]
 process_mode = 4
 visible = false
 
-[node name="Note_c_loop12" type="Area3D" parent="LoopOdd/Lap12" unique_id=1675533216]
+[node name="Note_c_loop12" type="Area3D" parent="LoopOdd/Lap12" unique_id=1149819300]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 90.18, 1.5, -9.5)
 script = ExtResource("27_khdua")
 note = "c_loop12"
 size = Vector2(0.16, 0.16)
 
-[node name="Pickup_prim_torus" type="Node3D" parent="LoopOdd/Lap12" unique_id=1016653991]
+[node name="Pickup_prim_torus" type="Node3D" parent="LoopOdd/Lap12" unique_id=1104701914]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 88, 0, -5)
 script = ExtResource("22_f6240")
 kind = "item"
@@ -1291,245 +1291,245 @@ mesh_node = "prim_torus"
 hidden_until = "never"
 size = 1.3
 
-[node name="Exit" type="Node3D" parent="." unique_id=459410912]
+[node name="Exit" type="Node3D" parent="." unique_id=1957971077]
 process_mode = 4
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 100, 0, -5)
 visible = false
 
-[node name="Frame" type="StaticBody3D" parent="Exit" unique_id=363055142]
+[node name="Frame" type="StaticBody3D" parent="Exit" unique_id=205373451]
 script = ExtResource("7_uow0y")
 mesh = ExtResource("35_68edp")
 surf = "wood"
 
-[node name="Leaf" type="StaticBody3D" parent="Exit" unique_id=2056752189]
+[node name="Leaf" type="StaticBody3D" parent="Exit" unique_id=112138715]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.505, 0, 0)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("36_m0g0g")
 surf = "wood"
 
-[node name="Use" type="Area3D" parent="Exit" unique_id=1699146401]
+[node name="Use" type="Area3D" parent="Exit" unique_id=763761948]
 script = ExtResource("37_kgunm")
 prompt = "Leave the picture"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Exit/Use" unique_id=1669761550]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Exit/Use" unique_id=616015267]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.05, 0)
 shape = SubResource("BoxShape3D_bqqm2")
 
-[node name="Lamp" type="OmniLight3D" parent="Exit" unique_id=482119076]
+[node name="Lamp" type="OmniLight3D" parent="Exit" unique_id=250171287]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.7, 0.8)
 light_color = Color(1, 0.25, 0.16, 1)
 light_energy = 0.8
 light_cull_mask = 1048571
 
-[node name="Sundial" type="Node3D" parent="." unique_id=272814581 node_paths=PackedStringArray("sun")]
+[node name="Sundial" type="Node3D" parent="." unique_id=1343885281 node_paths=PackedStringArray("sun")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0, 4.25)
 script = ExtResource("38_52f5v")
 sun = NodePath("../Sun")
 
-[node name="Hourglass" type="Node3D" parent="." unique_id=2059780663]
+[node name="Hourglass" type="Node3D" parent="." unique_id=678992902]
 transform = Transform3D(0.9781476, 0, 0.2079117, 0, 1, 0, -0.2079117, 0, 0.9781476, 5, 0, -14.4)
 script = ExtResource("26_gpsox")
 run_time = 45.0
 
-[node name="Grandfather" type="Node3D" parent="." unique_id=289450039]
+[node name="Grandfather" type="Node3D" parent="." unique_id=732709315]
 transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 4.75, 0, -5.05)
 script = ExtResource("39_44i5u")
 
-[node name="Enemies" type="Node3D" parent="." unique_id=597456661]
+[node name="Enemies" type="Node3D" parent="." unique_id=298907513]
 
-[node name="Tock0" type="CharacterBody3D" parent="Enemies" unique_id=1583158474]
+[node name="Tock0" type="CharacterBody3D" parent="Enemies" unique_id=181003058]
 transform = Transform3D(0.9958932, 0, -0.090535745, 0, 1, 0, 0.090535745, 0, 0.9958932, -33.5, 0, -10.5)
 script = ExtResource("21_y65qf")
 awake = true
 
-[node name="Tock1" type="CharacterBody3D" parent="Enemies" unique_id=862183569]
+[node name="Tock1" type="CharacterBody3D" parent="Enemies" unique_id=191154242]
 transform = Transform3D(0.8741573, 0, -0.4856429, 0, 1, 0, 0.4856429, 0, 0.8741573, -31.5, 0, -9.5)
 script = ExtResource("21_y65qf")
 awake = true
 
-[node name="Tock2" type="CharacterBody3D" parent="Enemies" unique_id=2114004627]
+[node name="Tock2" type="CharacterBody3D" parent="Enemies" unique_id=1007440854]
 transform = Transform3D(0.48564294, 0, -0.87415725, 0, 1, 0, 0.87415725, 0, 0.48564294, -29.5, 0, -7.5)
 script = ExtResource("21_y65qf")
 awake = true
 
-[node name="Tock4" type="CharacterBody3D" parent="Enemies" unique_id=52958151]
+[node name="Tock4" type="CharacterBody3D" parent="Enemies" unique_id=215595186]
 transform = Transform3D(-0.485643, 0, -0.87415725, 0, 1, 0, 0.87415725, 0, -0.485643, -29.5, 0, -2.5)
 script = ExtResource("21_y65qf")
 awake = true
 
-[node name="Tock5" type="CharacterBody3D" parent="Enemies" unique_id=1031907850]
+[node name="Tock5" type="CharacterBody3D" parent="Enemies" unique_id=258699849]
 transform = Transform3D(-0.87415725, 0, -0.485643, 0, 1, 0, 0.485643, 0, -0.87415725, -31.5, 0, -0.5)
 script = ExtResource("21_y65qf")
 awake = true
 
-[node name="Tock6" type="CharacterBody3D" parent="Enemies" unique_id=997046964]
+[node name="Tock6" type="CharacterBody3D" parent="Enemies" unique_id=1130541192]
 transform = Transform3D(-0.99589324, 0, -0.090535626, 0, 1, 0, 0.090535626, 0, -0.99589324, -33.5, 0, 0.5)
 script = ExtResource("21_y65qf")
 awake = true
 
-[node name="Tock7" type="CharacterBody3D" parent="Enemies" unique_id=257120325]
+[node name="Tock7" type="CharacterBody3D" parent="Enemies" unique_id=2005027429]
 transform = Transform3D(-0.87415725, 0, 0.485643, 0, 1, 0, -0.485643, 0, -0.87415725, -36.5, 0, -0.5)
 script = ExtResource("21_y65qf")
 awake = true
 
-[node name="Tock8" type="CharacterBody3D" parent="Enemies" unique_id=531453694]
+[node name="Tock8" type="CharacterBody3D" parent="Enemies" unique_id=801144240]
 transform = Transform3D(-0.485643, 0, 0.87415725, 0, 1, 0, -0.87415725, 0, -0.485643, -38.5, 0, -2.5)
 script = ExtResource("21_y65qf")
 awake = true
 
-[node name="Tock10" type="CharacterBody3D" parent="Enemies" unique_id=820371579]
+[node name="Tock10" type="CharacterBody3D" parent="Enemies" unique_id=1869528515]
 transform = Transform3D(0.48564294, 0, 0.87415725, 0, 1, 0, -0.87415725, 0, 0.48564294, -38.5, 0, -7.5)
 script = ExtResource("21_y65qf")
 awake = true
 
-[node name="Tock11" type="CharacterBody3D" parent="Enemies" unique_id=2129664499]
+[node name="Tock11" type="CharacterBody3D" parent="Enemies" unique_id=415664802]
 transform = Transform3D(0.8741573, 0, 0.4856429, 0, 1, 0, -0.4856429, 0, 0.8741573, -36.5, 0, -9.5)
 script = ExtResource("21_y65qf")
 awake = true
 
-[node name="TockWalk" type="CharacterBody3D" parent="Enemies" unique_id=1325876163]
+[node name="TockWalk" type="CharacterBody3D" parent="Enemies" unique_id=1725005280]
 transform = Transform3D(0.54595894, 0, 0.83781195, 0, 1, 0, -0.83781195, 0, 0.54595894, -15.5, 0, -6.5)
 script = ExtResource("21_y65qf")
 awake = true
 
-[node name="TockWalk2" type="CharacterBody3D" parent="Enemies" unique_id=656231768]
+[node name="TockWalk2" type="CharacterBody3D" parent="Enemies" unique_id=1071575228]
 transform = Transform3D(0.84777004, 0, 0.530364, 0, 1, 0, -0.530364, 0, 0.84777004, -21.5, 0, -2.5)
 script = ExtResource("21_y65qf")
 awake = true
 
-[node name="Fugit0" type="CharacterBody3D" parent="Enemies" unique_id=866205229 groups=["glass_fugits"]]
+[node name="Fugit0" type="CharacterBody3D" parent="Enemies" unique_id=1021542344 groups=["glass_fugits"]]
 process_mode = 4
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 5.5, -24)
 visible = false
 script = ExtResource("40_52utj")
 
-[node name="Fugit1" type="CharacterBody3D" parent="Enemies" unique_id=791299462 groups=["glass_fugits"]]
+[node name="Fugit1" type="CharacterBody3D" parent="Enemies" unique_id=1578083227 groups=["glass_fugits"]]
 process_mode = 4
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 6.5, -33)
 visible = false
 script = ExtResource("40_52utj")
 
-[node name="Fugit2" type="CharacterBody3D" parent="Enemies" unique_id=1213744475 groups=["glass_fugits"]]
+[node name="Fugit2" type="CharacterBody3D" parent="Enemies" unique_id=2031529800 groups=["glass_fugits"]]
 process_mode = 4
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 7.5, -42)
 visible = false
 script = ExtResource("40_52utj")
 
-[node name="Watcher" type="CharacterBody3D" parent="." unique_id=41956952]
+[node name="Watcher" type="CharacterBody3D" parent="." unique_id=1240227601]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6, 0, -11.6)
 script = ExtResource("41_1vuot")
 
-[node name="Props" type="Node3D" parent="." unique_id=352045840]
+[node name="Props" type="Node3D" parent="." unique_id=1961901043]
 
-[node name="Numeral" type="RigidBody3D" parent="Props" unique_id=1557579336]
+[node name="Numeral" type="RigidBody3D" parent="Props" unique_id=800566270]
 transform = Transform3D(0.9781476, 0, 0.2079117, 0, 1, 0, -0.2079117, 0, 0.9781476, -6.2, 0.62, -7.6)
 mass = 70.0
 script = ExtResource("42_uuqcs")
 surf = "metal"
 label = "the numeral"
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Numeral" unique_id=1342924060]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Numeral" unique_id=362822396]
 layers = 2
 mesh = ExtResource("43_88bw7")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Numeral" unique_id=92154276]
+[node name="Shape" type="CollisionShape3D" parent="Props/Numeral" unique_id=762743884]
 shape = SubResource("ConvexPolygonShape3D_nw0h3")
 
-[node name="Numeral2" type="RigidBody3D" parent="Props" unique_id=1496183933]
+[node name="Numeral2" type="RigidBody3D" parent="Props" unique_id=780165453]
 transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, -19.6, 0.62, -8.2)
 mass = 70.0
 script = ExtResource("42_uuqcs")
 surf = "metal"
 label = "the numeral"
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Numeral2" unique_id=1092642209]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Numeral2" unique_id=335724688]
 layers = 2
 mesh = ExtResource("44_alhcn")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Numeral2" unique_id=2130182106]
+[node name="Shape" type="CollisionShape3D" parent="Props/Numeral2" unique_id=860271791]
 shape = SubResource("ConvexPolygonShape3D_84xpv")
 
-[node name="Numeral3" type="RigidBody3D" parent="Props" unique_id=551393645]
+[node name="Numeral3" type="RigidBody3D" parent="Props" unique_id=654734224]
 transform = Transform3D(0.34202015, -0.9396926, -4.1075268e-08, 0, -4.371139e-08, 1, -0.9396926, -0.34202015, -1.4950176e-08, -12.4, 0.12, -2.1)
 mass = 70.0
 script = ExtResource("42_uuqcs")
 surf = "metal"
 label = "the numeral"
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Numeral3" unique_id=1771624471]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Numeral3" unique_id=572971477]
 layers = 2
 mesh = ExtResource("45_w1aoe")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Numeral3" unique_id=1173296764]
+[node name="Shape" type="CollisionShape3D" parent="Props/Numeral3" unique_id=1358019842]
 shape = SubResource("ConvexPolygonShape3D_3macx")
 
-[node name="Numeral4" type="RigidBody3D" parent="Props" unique_id=1079591206]
+[node name="Numeral4" type="RigidBody3D" parent="Props" unique_id=268765598]
 transform = Transform3D(0.9396926, 0, 0.34202012, 0, 1, 0, -0.34202012, 0, 0.9396926, -30.8, 0.62, 0.8)
 mass = 70.0
 script = ExtResource("42_uuqcs")
 surf = "metal"
 label = "the numeral"
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Numeral4" unique_id=1000037056]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Numeral4" unique_id=2128093317]
 layers = 2
 mesh = ExtResource("45_w1aoe")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Numeral4" unique_id=1487679028]
+[node name="Shape" type="CollisionShape3D" parent="Props/Numeral4" unique_id=344168441]
 shape = SubResource("ConvexPolygonShape3D_81kg3")
 
-[node name="Block" type="RigidBody3D" parent="Props" unique_id=977440127]
+[node name="Block" type="RigidBody3D" parent="Props" unique_id=108058955]
 transform = Transform3D(0.99026805, 0, 0.1391731, 0, 1, 0, -0.1391731, 0, 0.99026805, -24.2, 0.26, -8)
 mass = 160.0
 script = ExtResource("42_uuqcs")
 label = "the block"
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Block" unique_id=1851918069]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Block" unique_id=1380505380]
 layers = 2
 mesh = ExtResource("46_g3cj2")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Block" unique_id=1708998738]
+[node name="Shape" type="CollisionShape3D" parent="Props/Block" unique_id=1562038223]
 shape = SubResource("ConvexPolygonShape3D_d1arj")
 
-[node name="Block2" type="RigidBody3D" parent="Props" unique_id=734362109]
+[node name="Block2" type="RigidBody3D" parent="Props" unique_id=1470018758]
 transform = Transform3D(0.76604444, 0, 0.6427876, 0, 1, 0, -0.6427876, 0, 0.76604444, -23, 0.26, -8.6)
 mass = 160.0
 script = ExtResource("42_uuqcs")
 label = "the block"
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Block2" unique_id=1326978326]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Block2" unique_id=1742422433]
 layers = 2
 mesh = ExtResource("47_1frcb")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Block2" unique_id=1877500743]
+[node name="Shape" type="CollisionShape3D" parent="Props/Block2" unique_id=313015349]
 shape = SubResource("ConvexPolygonShape3D_gyhws")
 
-[node name="Block3" type="RigidBody3D" parent="Props" unique_id=1908430579]
+[node name="Block3" type="RigidBody3D" parent="Props" unique_id=716066167]
 transform = Transform3D(0.90630776, 0, 0.42261827, 0, 1, 0, -0.42261827, 0, 0.90630776, -23.7, 0.77, -8.3)
 mass = 160.0
 script = ExtResource("42_uuqcs")
 label = "the block"
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Block3" unique_id=10233017]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Block3" unique_id=1395389487]
 layers = 2
 mesh = ExtResource("46_g3cj2")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Block3" unique_id=59401240]
+[node name="Shape" type="CollisionShape3D" parent="Props/Block3" unique_id=1428942772]
 shape = SubResource("ConvexPolygonShape3D_e6seu")
 
-[node name="Block4" type="RigidBody3D" parent="Props" unique_id=1264096608]
+[node name="Block4" type="RigidBody3D" parent="Props" unique_id=978399959]
 transform = Transform3D(0.9781476, 0, 0.2079117, 0, 1, 0, -0.2079117, 0, 0.9781476, -41, 0.26, -6.5)
 mass = 160.0
 script = ExtResource("42_uuqcs")
 label = "the block"
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/Block4" unique_id=950133136]
+[node name="Mesh" type="MeshInstance3D" parent="Props/Block4" unique_id=2118896391]
 layers = 2
 mesh = ExtResource("47_1frcb")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/Block4" unique_id=2085724815]
+[node name="Shape" type="CollisionShape3D" parent="Props/Block4" unique_id=421330844]
 shape = SubResource("ConvexPolygonShape3D_poyeb")
 
-[node name="EggTimer" type="RigidBody3D" parent="Props" unique_id=1478063963]
+[node name="EggTimer" type="RigidBody3D" parent="Props" unique_id=1111741895]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.6, 0.09, -8.7)
 mass = 1.2
 script = ExtResource("48_u74i4")
@@ -1537,14 +1537,14 @@ surf = "glass"
 label = "the egg timer"
 hp = 6.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/EggTimer" unique_id=1478156865]
+[node name="Mesh" type="MeshInstance3D" parent="Props/EggTimer" unique_id=1843364594]
 layers = 2
 mesh = ExtResource("49_moof1")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/EggTimer" unique_id=2021257297]
+[node name="Shape" type="CollisionShape3D" parent="Props/EggTimer" unique_id=615423135]
 shape = SubResource("ConvexPolygonShape3D_k5yd4")
 
-[node name="EggTimer2" type="RigidBody3D" parent="Props" unique_id=1032397314]
+[node name="EggTimer2" type="RigidBody3D" parent="Props" unique_id=567230100]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.2, 0.09, -1.4)
 mass = 1.2
 script = ExtResource("48_u74i4")
@@ -1552,14 +1552,14 @@ surf = "glass"
 label = "the egg timer"
 hp = 6.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/EggTimer2" unique_id=1017853082]
+[node name="Mesh" type="MeshInstance3D" parent="Props/EggTimer2" unique_id=974601033]
 layers = 2
 mesh = ExtResource("49_moof1")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/EggTimer2" unique_id=306908863]
+[node name="Shape" type="CollisionShape3D" parent="Props/EggTimer2" unique_id=1763623151]
 shape = SubResource("ConvexPolygonShape3D_yg8oa")
 
-[node name="EggTimer3" type="RigidBody3D" parent="Props" unique_id=342975198]
+[node name="EggTimer3" type="RigidBody3D" parent="Props" unique_id=2079217003]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.8, 0.09, -11.2)
 mass = 1.2
 script = ExtResource("48_u74i4")
@@ -1567,14 +1567,14 @@ surf = "glass"
 label = "the egg timer"
 hp = 6.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/EggTimer3" unique_id=1122987920]
+[node name="Mesh" type="MeshInstance3D" parent="Props/EggTimer3" unique_id=2102158041]
 layers = 2
 mesh = ExtResource("49_moof1")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/EggTimer3" unique_id=960220857]
+[node name="Shape" type="CollisionShape3D" parent="Props/EggTimer3" unique_id=1025588956]
 shape = SubResource("ConvexPolygonShape3D_tqehs")
 
-[node name="AlarmClock" type="RigidBody3D" parent="Props" unique_id=1020147401]
+[node name="AlarmClock" type="RigidBody3D" parent="Props" unique_id=1248872367]
 transform = Transform3D(0.76604444, 0, 0.6427876, 0, 1, 0, -0.6427876, 0, 0.76604444, -20.4, 0.12, -1)
 mass = 1.6
 script = ExtResource("50_pmuud")
@@ -1582,14 +1582,14 @@ surf = "metal"
 label = "the alarm clock"
 hp = 14.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/AlarmClock" unique_id=1887484954]
+[node name="Mesh" type="MeshInstance3D" parent="Props/AlarmClock" unique_id=969780335]
 layers = 2
 mesh = ExtResource("51_6rcd4")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/AlarmClock" unique_id=1002973012]
+[node name="Shape" type="CollisionShape3D" parent="Props/AlarmClock" unique_id=240269448]
 shape = SubResource("ConvexPolygonShape3D_afj5x")
 
-[node name="AlarmClock2" type="RigidBody3D" parent="Props" unique_id=413117851]
+[node name="AlarmClock2" type="RigidBody3D" parent="Props" unique_id=581113516]
 transform = Transform3D(0.76604444, 0, 0.6427876, 0, 1, 0, -0.6427876, 0, 0.76604444, -29.6, 0.12, -9.4)
 mass = 1.6
 script = ExtResource("50_pmuud")
@@ -1597,14 +1597,14 @@ surf = "metal"
 label = "the alarm clock"
 hp = 14.0
 
-[node name="Mesh" type="MeshInstance3D" parent="Props/AlarmClock2" unique_id=811563701]
+[node name="Mesh" type="MeshInstance3D" parent="Props/AlarmClock2" unique_id=119676336]
 layers = 2
 mesh = ExtResource("51_6rcd4")
 
-[node name="Shape" type="CollisionShape3D" parent="Props/AlarmClock2" unique_id=1576760684]
+[node name="Shape" type="CollisionShape3D" parent="Props/AlarmClock2" unique_id=429618219]
 shape = SubResource("ConvexPolygonShape3D_68coc")
 
-[node name="Pickup_raytracer" type="Node3D" parent="Props" unique_id=697756116]
+[node name="Pickup_raytracer" type="Node3D" parent="Props" unique_id=703873340]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5, 0, -5)
 script = ExtResource("22_f6240")
 kind = "weapon"
@@ -1614,7 +1614,7 @@ mesh_node = "rt_body"
 lift = 0.9
 size = 2.4
 
-[node name="Pickup_gizmo" type="Node3D" parent="Props" unique_id=256316814]
+[node name="Pickup_gizmo" type="Node3D" parent="Props" unique_id=361663517]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0.45, 5.35)
 script = ExtResource("22_f6240")
 kind = "weapon"
@@ -1626,42 +1626,42 @@ lift = 0.85
 size = 2.2
 glow = Color(0.5, 0.7, 1, 1)
 
-[node name="Pickup_rays" type="Node3D" parent="Props" unique_id=1850373422]
+[node name="Pickup_rays" type="Node3D" parent="Props" unique_id=2073718183]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -8.6)
 script = ExtResource("22_f6240")
 
-[node name="Pickup_rays2" type="Node3D" parent="Props" unique_id=329459066]
+[node name="Pickup_rays2" type="Node3D" parent="Props" unique_id=840157232]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.6, 0, -12)
 script = ExtResource("22_f6240")
 
-[node name="Pickup_antialias" type="Node3D" parent="Props" unique_id=2141186248]
+[node name="Pickup_antialias" type="Node3D" parent="Props" unique_id=1705246806]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.6, 0, -1.6)
 script = ExtResource("22_f6240")
 kind = "antialias"
 
-[node name="Pickup_antialias_small" type="Node3D" parent="Props" unique_id=1440494287]
+[node name="Pickup_antialias_small" type="Node3D" parent="Props" unique_id=1486873139]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.6, 0, -11.2)
 script = ExtResource("22_f6240")
 kind = "antialias_small"
 hidden_until = "a1_down"
 
-[node name="Pickup_rays3" type="Node3D" parent="Props" unique_id=1440428590]
+[node name="Pickup_rays3" type="Node3D" parent="Props" unique_id=722885314]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 0, -17.6)
 script = ExtResource("22_f6240")
 hidden_until = "a1_down"
 
-[node name="Pickup_rays4" type="Node3D" parent="Props" unique_id=2096864504]
+[node name="Pickup_rays4" type="Node3D" parent="Props" unique_id=130742686]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0, -8.6)
 script = ExtResource("22_f6240")
 hidden_until = "a1_down"
 
-[node name="Pickup_antialias2" type="Node3D" parent="Props" unique_id=2091052461]
+[node name="Pickup_antialias2" type="Node3D" parent="Props" unique_id=1639301488]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31, 0, -1.6)
 script = ExtResource("22_f6240")
 kind = "antialias"
 hidden_until = "a1_down"
 
-[node name="Pickup_prim_cylinder" type="Node3D" parent="Props" unique_id=1601239084]
+[node name="Pickup_prim_cylinder" type="Node3D" parent="Props" unique_id=2065085338]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -39.5, 1.32, -0.5)
 script = ExtResource("22_f6240")
 kind = "item"
@@ -1670,115 +1670,115 @@ mesh_node = "prim_cylinder"
 show_pad = false
 lift = 0.35
 
-[node name="Pickup_prim_cube" type="Node3D" parent="Props" unique_id=957441784]
+[node name="Pickup_prim_cube" type="Node3D" parent="Props" unique_id=142284287]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -41.4, 0, -9)
 script = ExtResource("22_f6240")
 kind = "item"
 item = "prim_cube"
 mesh_node = "prim_cube"
 
-[node name="Note_c_glass" type="Area3D" parent="Props" unique_id=476221758]
+[node name="Note_c_glass" type="Area3D" parent="Props" unique_id=847845362]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 9.18, 1.5, -18.5)
 script = ExtResource("27_khdua")
 note = "c_glass"
 size = Vector2(0.15, 0.15)
 
-[node name="Note_c_ground" type="Area3D" parent="Props" unique_id=1744125141]
+[node name="Note_c_ground" type="Area3D" parent="Props" unique_id=1662884188]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -8.5, 1.45, -0.8)
 script = ExtResource("27_khdua")
 note = "c_ground"
 size = Vector2(0.15, 0.15)
 
-[node name="Note_c_shadow" type="Area3D" parent="Props" unique_id=182171929]
+[node name="Note_c_shadow" type="Area3D" parent="Props" unique_id=798532314]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.5, 1.45, -9.2)
 script = ExtResource("27_khdua")
 note = "c_shadow"
 size = Vector2(0.15, 0.15)
 
-[node name="Note_c_ray" type="Area3D" parent="Props" unique_id=1137944734]
+[node name="Note_c_ray" type="Area3D" parent="Props" unique_id=1833939174]
 transform = Transform3D(0.9396926, -0.34202012, -1.4950174e-08, 0, -4.371139e-08, 1, -0.34202012, -0.9396926, -4.1075268e-08, -7.4, 0.012, -4.2)
 script = ExtResource("27_khdua")
 note = "c_ray"
 size = Vector2(0.17, 0.17)
 curl = false
 
-[node name="Note_c_tocks" type="Area3D" parent="Props" unique_id=1896210199]
+[node name="Note_c_tocks" type="Area3D" parent="Props" unique_id=1093695579]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.5, 1.45, -9.2)
 script = ExtResource("27_khdua")
 note = "c_tocks"
 size = Vector2(0.15, 0.15)
 
-[node name="Note_c_figure" type="Area3D" parent="Props" unique_id=137513726]
+[node name="Note_c_figure" type="Area3D" parent="Props" unique_id=1389323491]
 transform = Transform3D(-0.97814757, 0, -0.20791179, 0, 1, 0, 0.20791179, 0, -0.97814757, 5.62, 1.3, -14.98)
 script = ExtResource("27_khdua")
 note = "c_figure"
 size = Vector2(0.15, 0.15)
 
-[node name="Pillar" type="StaticBody3D" parent="." unique_id=984814780]
+[node name="Pillar" type="StaticBody3D" parent="." unique_id=686088562]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.31, 2.35, 7.71)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("52_40tgw")
 surf = "granite"
 outside = true
 
-[node name="Tripod" type="StaticBody3D" parent="." unique_id=1588191678]
+[node name="Tripod" type="StaticBody3D" parent="." unique_id=1805851790]
 transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, -4.75, 2.35, 8.15)
 script = ExtResource("7_uow0y")
 mesh = ExtResource("53_d37xp")
 surf = "wood"
 outside = true
 
-[node name="Steps" type="Node3D" parent="." unique_id=773648483]
+[node name="Steps" type="Node3D" parent="." unique_id=171123017]
 
-[node name="Block0" type="StaticBody3D" parent="Steps" unique_id=1831064937]
+[node name="Block0" type="StaticBody3D" parent="Steps" unique_id=568467482]
 transform = Transform3D(0.99723023, 0, 0.07437673, 0, 1, 0, -0.07437673, 0, 0.99723023, -5, 1.95, 5.6)
 visible = false
 script = ExtResource("7_uow0y")
 mesh = ExtResource("46_g3cj2")
 outside = true
 
-[node name="Block1" type="StaticBody3D" parent="Steps" unique_id=1139429916]
+[node name="Block1" type="StaticBody3D" parent="Steps" unique_id=1487006868]
 transform = Transform3D(0.9965838, 0, -0.082587525, 0, 1, 0, 0.082587525, 0, 0.9965838, -5.12, 1.645, 4.74)
 visible = false
 script = ExtResource("7_uow0y")
 mesh = ExtResource("47_1frcb")
 outside = true
 
-[node name="Block2" type="StaticBody3D" parent="Steps" unique_id=1449337322]
+[node name="Block2" type="StaticBody3D" parent="Steps" unique_id=125776377]
 transform = Transform3D(0.99810326, 0, -0.061562434, 0, 1, 0, 0.061562434, 0, 0.99810326, -5.24, 1.34, 3.8799999)
 visible = false
 script = ExtResource("7_uow0y")
 mesh = ExtResource("46_g3cj2")
 outside = true
 
-[node name="Block3" type="StaticBody3D" parent="Steps" unique_id=1370015197]
+[node name="Block3" type="StaticBody3D" parent="Steps" unique_id=558206567]
 transform = Transform3D(0.99341655, 0, -0.11455787, 0, 1, 0, 0.11455787, 0, 0.99341655, -5.36, 1.0350001, 3.02)
 visible = false
 script = ExtResource("7_uow0y")
 mesh = ExtResource("47_1frcb")
 outside = true
 
-[node name="Block4" type="StaticBody3D" parent="Steps" unique_id=1734137159]
+[node name="Block4" type="StaticBody3D" parent="Steps" unique_id=1460434278]
 transform = Transform3D(0.9994873, 0, 0.03201765, 0, 1, 0, -0.03201765, 0, 0.9994873, -5.48, 0.73, 2.1599998)
 visible = false
 script = ExtResource("7_uow0y")
 mesh = ExtResource("46_g3cj2")
 outside = true
 
-[node name="Block5" type="StaticBody3D" parent="Steps" unique_id=910235502]
+[node name="Block5" type="StaticBody3D" parent="Steps" unique_id=1447218116]
 transform = Transform3D(0.99016047, 0, -0.13993652, 0, 1, 0, 0.13993652, 0, 0.99016047, -5.6, 0.42500007, 1.2999997)
 visible = false
 script = ExtResource("7_uow0y")
 mesh = ExtResource("47_1frcb")
 outside = true
 
-[node name="Block6" type="StaticBody3D" parent="Steps" unique_id=1174481051]
+[node name="Block6" type="StaticBody3D" parent="Steps" unique_id=116989525]
 transform = Transform3D(0.9962803, 0, -0.086171366, 0, 1, 0, 0.086171366, 0, 0.9962803, -5.7200003, 0.120000005, 0.44000006)
 visible = false
 script = ExtResource("7_uow0y")
 mesh = ExtResource("46_g3cj2")
 outside = true
 
-[node name="Player" type="CharacterBody3D" parent="." unique_id=1811640728]
+[node name="Player" type="CharacterBody3D" parent="." unique_id=626985194]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.31, 2.37, 7.71)
 script = ExtResource("54_squ6y")

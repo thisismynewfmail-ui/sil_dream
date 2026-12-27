@@ -466,7 +466,7 @@ func props() -> void:
 	k.pickup("item", Vector3(5, 0, -61.8), l, {"item": "pendulum", "mesh_file": "clock", "mesh_node": "clock_pendulum", "size": 0.8, "lift": 1.65})
 	k.pickup("rays", Vector3(2.0, 0, -58.4), l)
 	k.pickup("antialias", Vector3(8.3, 0, -62.8), l)
-	k.pickup("item", Vector3(5, 8.95, -59.5), l, {"item": "missing_second", "mesh_node": "it_missing_second", "show_pad": false, "lift": 0.45, "size": 1.6, "glow": Color(1.0, 0.3, 0.2)})
+	k.pickup("item", Vector3(5, 8.95, -59.5), l, {"item": "missing_second", "mesh_node": "it_missing_second", "show_pad": false, "lift": 0.9, "size": 1.8, "glow": Color(1.0, 0.3, 0.2)})
 	k.paper("c_second", Vector3(1.0, 1.55, -59.18), 0, l, {"size": Vector2(0.15, 0.15)})
 	k.paper("c_glass", Vector3(9.18, 1.5, -18.5), -90, g, {"size": Vector2(0.15, 0.15)})
 	k.paper("c_ground", Vector3(-8.5, 1.45, -0.80), 180, g, {"size": Vector2(0.15, 0.15)})

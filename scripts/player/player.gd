@@ -21,8 +21,9 @@ const DUCK_H := 1.0
 const EYE := 1.65
 const EYE_DUCK := 0.88
 const RADIUS := 0.32
-const REACH := 2.5
+const REACH := 2.8
 const FALL_LIMIT := -16.0
+const USE_MASK := 0b11011
 const LAYERS := 0b110111            # world, dynamic, mirror surfaces, viewmodel, sky; never "reflection only"
 
 @export var locked := false         # cutscenes and dialogue
@@ -117,6 +118,7 @@ func _ready() -> void:
 	add_child(hands)
 
 	Game.player = self
+	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	yaw = rotation.y
 	rotation.y = 0.0
 	safe_spot = global_position
@@ -521,22 +523,50 @@ func _find_focus() -> void:
 	var text := ""
 	if not locked and not dead and use_locked_to == null and hands.held == null:
 		var from := camera.global_position
-		var q := PhysicsRayQueryParameters3D.create(from, from + aim() * REACH, 0b11 | (1 << 4) | (1 << 3))
+		var space := get_world_3d().direct_space_state
+		var q := PhysicsRayQueryParameters3D.create(from, from + aim() * (REACH + 1.0), USE_MASK)
 		q.collide_with_areas = true
 		q.exclude = [get_rid()]
-		var h := get_world_3d().direct_space_state.intersect_ray(q)
+		var h := space.intersect_ray(q)
+		var end := from + aim() * REACH
 		if not h.is_empty():
-			var o: Node = h.collider
-			while o and not o.has_method("use_text"):
-				o = o.get_parent() if not o is Window else null
-			if o:
-				text = o.use_text(self)
-				if text != "":
-					t = o
+			end = h.position
+			var far := from.distance_to(end) > REACH
+			t = _usable(h.collider)
+			if t and far and not t.has_meta("far"):
+				t = null
+			if far:
+				end = from + aim() * REACH
+		if t == null:                    # a little forgiveness for small things
+			var sq := PhysicsShapeQueryParameters3D.new()
+			var ball := SphereShape3D.new()
+			ball.radius = 0.24
+			sq.shape = ball
+			sq.transform.origin = end - aim() * 0.12
+			sq.collision_mask = USE_MASK & ~1
+			sq.collide_with_areas = true
+			sq.exclude = [get_rid()]
+			var best := INF
+			for r in space.intersect_shape(sq, 8):
+				var u := _usable(r.collider)
+				if u is Node3D:
+					var c := (r.collider as Node3D).global_position
+					var off := (c - from - aim() * (c - from).dot(aim())).length()
+					if off < best and space.intersect_ray(PhysicsRayQueryParameters3D.create(from, from.lerp(c, 0.93), 1)).is_empty():
+						best = off
+						t = u
+		if t:
+			text = t.use_text(self)
 	if t != focus or text != focus_text:
 		focus = t
 		focus_text = text
 		focus_changed.emit(t, text)
+
+
+func _usable(o: Node) -> Node:
+	while o and not o.has_method("use_text"):
+		o = o.get_parent() if not o is Window else null
+	return o if o and o.use_text(self) != "" else null
 
 
 func _use() -> void:

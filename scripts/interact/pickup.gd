@@ -32,10 +32,12 @@ var _wait := 0.0
 var _light: OmniLight3D
 var _shown := true
 var _beam: MeshInstance3D
+var _called := false
 
 
 func _ready() -> void:
 	add_to_group("persist")
+	add_to_group("pickups")
 	_obj = Node3D.new()
 	add_child(_obj)
 	var n := mesh_node if mesh_node != "" else str(KINDS.get(kind, {}).get("mesh", ""))
@@ -125,10 +127,37 @@ func _process(dt: float) -> void:
 	_t += dt
 	_wait = maxf(0.0, _wait - dt)
 	_obj.rotation.y += dt * 1.1 * spin
-	_obj.position.y = lift + sin(_t * 1.7) * 0.045
+	if not _called:
+		_obj.position.y = lift + sin(_t * 1.7) * 0.045
 	if auto and _wait <= 0.0 and _shown and Game.player and Game.player.global_position.distance_to(global_position) < 0.75:
 		_wait = 0.5
 		_take(Game.player)
+
+
+## Called over by the Gizmo.
+func come_to(p: Player) -> void:
+	if gone or _called:
+		return
+	_called = true
+	var from := _obj.global_position
+	var t := create_tween()
+	t.tween_method(func(x: float) -> void:
+		if is_instance_valid(p) and not gone:
+			_obj.global_position = from.lerp(p.eye_position() - Vector3(0, 0.5, 0), x), 0.0, 1.0, 0.45).set_ease(Tween.EASE_IN).set_trans(Tween.TRANS_QUAD)
+	t.tween_callback(func() -> void:
+		_called = false
+		if not gone:
+			_take(p)
+			if not gone:
+				_obj.global_position = from)
+
+
+func gizmo_text() -> String:
+	return "Call it over"
+
+
+func gizmo_bounds() -> AABB:
+	return AABB(Vector3(-0.22, lift - 0.22, -0.22), Vector3(0.44, 0.44, 0.44))
 
 
 func use_text(_p: Player) -> String:

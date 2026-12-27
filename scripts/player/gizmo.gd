@@ -66,6 +66,12 @@ func secondary(down: bool) -> void:
 		if h.held:
 			h.drop()
 			return
+		var far := _item_ahead()
+		if far:
+			far.come_to(player)
+			Audio.play("gizmo_grab", -6.0)
+			Fx.beam(_tip(), far.global_position + Vector3(0, far.lift, 0), Color(0.35, 0.6, 1.0), 0.05, 0.25, 1.8)
+			return
 		var hit := _probe(RANGE)
 		if hit.is_empty():
 			Audio.play("gizmo_fail", -12.0)
@@ -125,6 +131,26 @@ func _probe(r: float) -> Dictionary:
 	return get_world_3d().direct_space_state.intersect_ray(q)
 
 
+## Small things out of reach can be called over.
+func _item_ahead() -> Pickup:
+	var from := player.eye_position()
+	var best: Pickup = null
+	var bd := 0.12
+	for n in get_tree().get_nodes_in_group("pickups"):
+		var q := n as Pickup
+		if q.gone or not q._shown or not q.is_visible_in_tree():
+			continue
+		var c := q.global_position + Vector3(0, q.lift, 0)
+		var to := c - from
+		if to.length() > RANGE + 1.0 or to.length() < 1.5:
+			continue
+		var a := to.normalized().angle_to(player.aim())
+		if a < bd and get_world_3d().direct_space_state.intersect_ray(PhysicsRayQueryParameters3D.create(from, c, 1)).is_empty():
+			bd = a
+			best = q
+	return best
+
+
 func _climb(n: Node, method: String) -> Node:
 	while n:
 		if n.has_method(method):
@@ -146,7 +172,8 @@ func update(dt: float) -> void:
 			_end_device()
 	elif rig._raise > 0.8:
 		var hit := _probe(RANGE)
-		if not hit.is_empty():
+		target = _item_ahead()
+		if target == null and not hit.is_empty():
 			var d := _climb(hit.collider, "gizmo_begin")
 			var p := _climb(hit.collider, "picked_up") as Prop
 			if d:

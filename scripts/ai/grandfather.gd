@@ -51,6 +51,7 @@ func _ready() -> void:
 		body.add_child(c)
 	add_child(body)
 	_zone = Usable.box(Vector3(1.0, 3.6, 0.7), Vector3(0, 1.8, 0.10), "Speak")
+	_zone.set_meta("far", true)
 	add_child(_zone)
 	_zone.used.connect(func(_p: Player) -> void: speak())
 	_key = (load("res://assets/models/pickups.glb").instantiate() as Node3D)

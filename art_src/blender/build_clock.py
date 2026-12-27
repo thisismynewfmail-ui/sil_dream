@@ -20,7 +20,7 @@ P.append(rect_loft("basecap", .88, .56, [(0, 0), (.02, .012), (.04, .03), (.045,
 # --- trunk: a real box, because you can see into it
 Z0, Z1, TW, TD, T = .96, 2.86, .80, .48, .03
 P += [box("sideL", T, TD, Z1 - Z0, OAK, .004, 1, x=-TW / 2 + T / 2, z=Z0), box("sideR", T, TD, Z1 - Z0, OAK, .004, 1, x=TW / 2 - T / 2, z=Z0),
-      box("back", TW - 2 * T, .02, Z1 - Z0, "velvet_dark", y=TD / 2 - .012, z=Z0), box("floor", TW - 2 * T, TD - .03, .02, "velvet_dark", z=Z0 - .005)]
+      box("back", TW - 2 * T, .02, Z1 - Z0, "velvet_dark", y=TD / 2 - .012, z=Z0), box("floor", TW - 2 * T, TD - .03, .02, "velvet_dark", z=Z0 - .005), box("backo", TW, .02, Z1 - Z0, OAK, .004, 1, y=TD / 2 + .006, z=Z0)]
 for sx in (-1, 1):   # quarter columns on the trunk corners
     P.append(lathe("qc", [(.030, 0), (.036, .01), (.036, .05), (.026, .07), (.024, .10), (.022, 1.70), (.026, 1.73), (.036, 1.75), (.036, 1.79), (.030, 1.80)], GOLD, 16, 40, x=sx * (TW / 2 - .012), y=-TD / 2 + .006, z=Z0 + .05))
 P.append(rect_loft("neck", TW, TD, [(0, 0), (.01, .01), (.035, .04), (.06, .055), (.065, .08), (.05, .095)], OAK, z=2.84))
