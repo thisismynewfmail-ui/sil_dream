@@ -11,5 +11,6 @@ shader = ExtResource("1_oujl8")
 shader_parameter/day_tex = ExtResource("2_nld81")
 shader_parameter/mask_tex = ExtResource("3_k7mho")
 shader_parameter/exposure = null
+shader_parameter/grade = Color(0.74, 0.85, 0.98, 1)
 shader_parameter/cloud_spin = null
 shader_parameter/air = null

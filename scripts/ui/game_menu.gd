@@ -163,6 +163,7 @@ func options(back: Callable) -> void:
 	slider.call("Effects", "sfx", 0.0, 1.0, 0.05)
 	slider.call("Voices", "voice", 0.0, 1.0, 0.05)
 	pick.call("Subtitles", "subtitles", ["On", "Off"], [true, false])
+	pick.call("Hints", "hints", ["On", "Off"], [true, false])
 	pick.call("Difficulty", "difficulty", ["Draft", "Production", "Final"], [0, 1, 2])
 	pick.call("Window", "fullscreen", ["Full screen", "Windowed"], [true, false])
 	pick.call("Vertical sync", "vsync", ["On", "Off"], [true, false])

@@ -10,7 +10,7 @@
 resource_name = "oak_gold"
 render_priority = 0
 shader = ExtResource("1_53ofl")
-shader_parameter/albedo = null
+shader_parameter/albedo = Color(0.972549, 0.8156863, 0.72156864, 1)
 shader_parameter/albedo_tex = ExtResource("2_24ja5")
 shader_parameter/normal_tex = ExtResource("4_yhwfw")
 shader_parameter/normal_strength = 0.5

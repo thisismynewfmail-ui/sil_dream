@@ -38,6 +38,9 @@ func add(id: String, draw := true) -> void:
 	_make(id)
 	if draw:
 		select(id)
+		Hud.hint(id, 0.8)
+		if Game.stats.weapons.size() == 2:
+			Hud.hint("weapons", 1.0)
 
 
 func _make(id: String) -> void:

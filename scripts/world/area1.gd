@@ -90,6 +90,8 @@ func _arrive() -> void:
 	p._fov = fov if fov > 40.0 else float(Settings.v.fov)
 	p.locked = false
 	Hud.objective("UNTITLED, 1993", 6.0)
+	Hud.hint("climb", 5.0)
+	Hud.hint("save", 25.0)
 	_steps_arrive()
 	_presence_goal = 1.0
 	Game.save_game("auto")

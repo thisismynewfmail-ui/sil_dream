@@ -17,7 +17,7 @@ func run(_tree: SceneTree, _args: Array) -> int:
 	root3.name = "Area1"
 	k.root = root3
 	root3.set_script(load("res://scripts/world/area1.gd"))
-	k.space(EARTH_DIR)
+	k.space(EARTH_DIR, Vector3(-8.0, 78.0, -24.0))
 	cross()
 	west()
 	beyond()
@@ -93,7 +93,7 @@ func cross() -> void:
 ## The west walk and its court: a clock face eighteen metres across, with one enormous hand.
 func west() -> void:
 	var g: Node3D = k.group("West")
-	hoop(-8.5, -.5, -9.5, g)
+	hoop(-11.5, -.5, -9.5, g)                # any nearer and its shadow lies across the Grandfather, who is lit in the reference
 	hoop(-17.5, -.5, -9.5, g)
 	column(Vector3(-26.5, 0, -.5), g)
 	k.solid("arcade", "column_stump_c", Vector3(-26.5, 0, -9.5), 40, g, "granite", "Stump")
@@ -412,7 +412,7 @@ func props() -> void:
 	k.pickup("item", Vector3(5, 8.95, -59.5), l, {"item": "missing_second", "mesh_node": "it_missing_second", "show_pad": false, "lift": 0.9, "size": 1.8, "glow": Color(1.0, 0.3, 0.2)})
 	k.paper("c_second", Vector3(1.0, 1.55, -59.18), 0, l, {"size": Vector2(0.15, 0.15)})
 	k.paper("c_glass", Vector3(9.18, 1.5, -18.5), -90, g, {"size": Vector2(0.15, 0.15)})
-	k.paper("c_ground", Vector3(-8.5, 1.45, -0.80), 180, g, {"size": Vector2(0.15, 0.15)})
+	k.paper("c_ground", Vector3(-11.5, 1.45, -0.80), 180, g, {"size": Vector2(0.15, 0.15)})
 	k.paper("c_shadow", Vector3(9.5, 1.45, -9.20), 0, g, {"size": Vector2(0.15, 0.15)})
 	k.paper("c_ray", Vector3(-7.4, 0.012, -4.2), 20, g, {"size": Vector2(0.17, 0.17), "tilt": -90, "curl": false})
 	k.paper("c_tocks", Vector3(-17.5, 1.45, -9.20), 0, g, {"size": Vector2(0.15, 0.15)})

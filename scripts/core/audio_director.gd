@@ -31,6 +31,7 @@ var _voice: AudioStreamPlayer
 var _voice3: AudioStreamPlayer3D
 var _last_pick := {}
 var _old_music: AudioStreamPlayer
+var _duck := 0.0
 
 
 func _ready() -> void:
@@ -220,6 +221,9 @@ func current_set() -> String:
 
 
 func _process(dt: float) -> void:
+	_duck = move_toward(_duck, 1.0 if speaking() else 0.0, dt * (3.5 if speaking() else 0.9))      # people first
+	if _music:
+		_music.volume_db = -6.0 * _duck
 	if _sync:
 		for i in _gain.size():
 			if _gain[i] != _goal[i]:

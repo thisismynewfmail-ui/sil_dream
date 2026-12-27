@@ -61,20 +61,20 @@ func _initialize() -> void:
 		surf("block_" + k, {tex = "marble_" + k, uv = 0.42, mode = 2, rough = 0.16, wear = 0.4, env = 0.35, coat = 0.9})
 	shader("shadowfloor", "sd_shadowfloor", chk)
 	# --- stone
-	surf("granite_cream", {tex = "granite_cream", normal = "granite_cream_n", ns = 0.35, rough = 0.34, wear = 0.35, env = 0.5, coat = 0.7})
+	surf("granite_cream", {color = C.call(226, 216, 214), tex = "granite_cream", normal = "granite_cream_n", ns = 0.35, rough = 0.34, wear = 0.35, env = 0.5, coat = 0.7})
 	surf("granite_cream_raw", {tex = "granite_cream", normal = "granite_cream_n", ns = 1.6, rough = 0.92, color = C.call(205, 190, 180)})
-	surf("granite_rose", {tex = "granite_rose", normal = "granite_rose_n", ns = 0.30, rough = 0.46, spec = 0.30, wear = 0.30, env = 0.35, coat = 0.6})
+	surf("granite_rose", {color = C.call(180, 174, 176), uv = 1.3, tex = "granite_rose", normal = "granite_rose_n", ns = 0.30, rough = 0.46, spec = 0.30, wear = 0.30, env = 0.35, coat = 0.6})
 	surf("granite_rose_raw", {tex = "granite_rose", normal = "granite_rose_n", ns = 1.6, rough = 0.92})
 	surf("marble_dial", {tex = "marble_grey", rough = 0.30, uv = 0.42, wear = 0.4, env = 0.35, coat = 0.8})
 	# --- metal
-	surf("gold", {color = C.call(240, 212, 78), metal = 0.80, rough = 0.24, wear = 0.30, env = 1.0})
+	surf("gold", {color = C.call(248, 226, 98), metal = 0.80, rough = 0.21, wear = 0.30, env = 1.0})
 	surf("brass", {color = C.call(196, 146, 78), metal = 1.0, rough = 0.30, wear = 0.5, env = 0.9})
 	surf("chrome", {color = C.call(222, 224, 232), metal = 1.0, rough = 0.06, wear = 0.15, env = 1.0})
 	surf("iron", {color = C.call(24, 23, 26), metal = 0.6, rough = 0.42, wear = 0.4, env = 0.5})
 	surf("steel_blue", {color = C.call(38, 46, 84), metal = 0.9, rough = 0.25, wear = 0.2, env = 1.1})
 	surf("gilt", {color = C.call(214, 176, 72), metal = 0.55, rough = 0.36, wear = 0.5, env = 0.55})
 	# --- wood, lacquer, cloth
-	surf("oak_gold", {tex = "oak_gold", normal = "oak_gold_n", ns = 0.5, rough = 0.36, uv = 0.9, wear = 0.3, env = 0.35, coat = 0.8})
+	surf("oak_gold", {color = C.call(248, 208, 184), tex = "oak_gold", normal = "oak_gold_n", ns = 0.5, rough = 0.36, uv = 0.9, wear = 0.3, env = 0.35, coat = 0.8})
 	surf("walnut", {tex = "walnut", normal = "walnut_n", ns = 0.5, rough = 0.38, uv = 1.1, wear = 0.3, env = 0.35, coat = 0.8})
 	surf("red_lacquer", {color = C.call(176, 26, 24), rough = 0.25, env = 0.5, coat = 1.0})
 	surf("velvet_dark", {color = C.call(30, 18, 22), rough = 1.0, spec = 0.1, rim = 0.8, double = true})
@@ -118,7 +118,7 @@ func _initialize() -> void:
 	shader("glass_cream", "sd_glass", {"env_tex": "metal_env", "tint_color": Color(0.9, 0.95, 0.95, 0.10), "env_strength": 0.7})
 	shader("glass_lens", "sd_glass", {"env_tex": "metal_env", "tint_color": Color(0.4, 0.8, 1.0, 0.30), "env_strength": 1.6})
 	shader("glass_prism", "sd_glass", {"env_tex": "metal_env", "tint_color": Color(0.80, 0.95, 1.0, 0.16), "env_strength": 2.0, "edge": 1.6})
-	shader("earth", "sd_earth", {"day_tex": "earth_day", "mask_tex": "earth_masks"})
+	shader("earth", "sd_earth", {"day_tex": "earth_day", "mask_tex": "earth_masks", "grade": Color(0.74, 0.85, 0.98)})
 	shader("atmosphere", "sd_atmosphere", {})
 	if ResourceLoader.exists("res://tools/make_materials_hub.gd"):
 		load("res://tools/make_materials_hub.gd").new().build(self)

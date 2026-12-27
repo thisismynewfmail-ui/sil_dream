@@ -1,7 +1,7 @@
 shader_type sky;
 // Vacuum. Resolution-independent stars, plus the faintest dust so black is never dead.
-uniform float star_density : hint_range(0.0, 1.0) = 0.13;
-uniform float star_gain = 0.55;
+uniform float star_density : hint_range(0.0, 1.0) = 0.20;
+uniform float star_gain = 0.72;
 uniform vec3 dust_color : source_color = vec3(0.10, 0.09, 0.20);
 uniform vec3 radiance_top : source_color = vec3(0.03, 0.035, 0.06);
 uniform vec3 radiance_bottom : source_color = vec3(0.07, 0.10, 0.18);

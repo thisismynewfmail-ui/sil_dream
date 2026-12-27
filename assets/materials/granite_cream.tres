@@ -10,7 +10,7 @@
 resource_name = "granite_cream"
 render_priority = 0
 shader = ExtResource("1_lac71")
-shader_parameter/albedo = null
+shader_parameter/albedo = Color(0.8862745, 0.84705883, 0.8392157, 1)
 shader_parameter/albedo_tex = ExtResource("2_iw3ld")
 shader_parameter/normal_tex = ExtResource("4_ufyjm")
 shader_parameter/normal_strength = 0.35

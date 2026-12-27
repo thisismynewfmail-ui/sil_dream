@@ -4,6 +4,7 @@ render_mode unshaded, cull_back, depth_draw_opaque, shadows_disabled, fog_disabl
 uniform sampler2D day_tex : source_color, filter_linear_mipmap_anisotropic, repeat_enable;
 uniform sampler2D mask_tex : filter_linear_mipmap_anisotropic, repeat_enable;   // R cloud, G ocean, B city
 uniform float exposure = 1.0;
+uniform vec3 grade : source_color = vec3(1.0);      // the reference is a colder, darker planet than the real one
 uniform float cloud_spin = 0.0011;
 uniform vec3 air : source_color = vec3(0.23, 0.26, 0.62);
 varying vec3 wn;
@@ -31,5 +32,5 @@ void fragment() {
 	c += m.b * vec3(1.0, 0.66, 0.30) * (1.0 - smoothstep(-0.18, 0.06, nl)) * (1.0 - 0.8 * cl) * 0.85;
 	float limb = pow(1.0 - nv, 2.6);
 	c = mix(c, air * (0.04 + 0.60 * lit), limb * 0.60);
-	ALBEDO = c * exposure;
+	ALBEDO = c * exposure * grade;
 }

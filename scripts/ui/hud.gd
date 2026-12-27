@@ -20,6 +20,10 @@ var _objective: Label
 var _obj_t := 0.0
 var menu: Control
 var _sub_t := 0.0
+var _hints: Array[Dictionary] = []
+var _hint: Label
+var _hint_box: PanelContainer
+var _hint_t := 0.0
 
 
 func _ready() -> void:
@@ -96,6 +100,32 @@ func _ready() -> void:
 	root.add_child(_choices)
 	Game.message.connect(func(t: String, kind: String) -> void: toast(t, kind))
 	Game.note_added.connect(func(id: String) -> void: toast("Note: " + str(Catalog.note(id).title), "note"))
+	_hint_box = PanelContainer.new()
+	_hint_box.position = Vector2(30, 76)
+	_hint_box.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_hint_box.modulate.a = 0.0
+	var hs := StyleBoxFlat.new()
+	hs.bg_color = Color8(255, 255, 225)
+	hs.border_color = Color.BLACK
+	hs.set_border_width_all(1)
+	hs.set_content_margin_all(10)
+	hs.shadow_color = Color(0, 0, 0, 0.45)
+	hs.shadow_size = 3
+	hs.shadow_offset = Vector2(3, 3)
+	_hint_box.add_theme_stylebox_override("panel", hs)
+	_hint = Label.new()
+	_hint.custom_minimum_size = Vector2(400, 0)
+	_hint.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	_hint.add_theme_font_override("font", W95.font("PlexSans"))
+	_hint.add_theme_font_size_override("font_size", 18)
+	_hint.add_theme_color_override("font_color", Color.BLACK)
+	_hint_box.add_child(_hint)
+	root.add_child(_hint_box)
+	Game.flag_changed.connect(func(f: String, v: Variant) -> void:
+		if v and f == "has_hand":
+			hint("hand", 1.0)
+		elif v and f == "a1_seen_under":
+			hint("reflection"))
 	menu = GameMenu.new()
 	add_child(menu)
 
@@ -113,6 +143,8 @@ func _process(dt: float) -> void:
 	root.visible = on
 	if not on:
 		_player = null
+		_hints.clear()
+		_hint_t = 0.0
 		return
 	if _player != p:
 		bind(p)
@@ -143,6 +175,7 @@ func _process(dt: float) -> void:
 		if _sub_t <= 0.0:
 			_sub.text = ""
 	_update_cursor(p)
+	_run_hints(dt)
 	if not _talk.is_empty():
 		_run_talk(dt)
 
@@ -197,6 +230,32 @@ func toast(t: String, kind := "info") -> void:
 func objective(t: String, seconds := 7.0) -> void:
 	_objective.text = t
 	_obj_t = seconds
+
+
+## A tooltip in the corner, the first time something matters and never again.
+func hint(id: String, delay := 0.0) -> void:
+	if not Settings.v.get("hints", true) or Game.flag("hint_" + id) or OS.has_environment("SD_BOT"):
+		return
+	Game.flags["hint_" + id] = true
+	_hints.append({"text": Story.HINTS[id], "wait": delay})
+
+
+func _run_hints(dt: float) -> void:
+	if _hint_t > 0.0:
+		_hint_t -= dt
+		_hint_box.modulate.a = move_toward(_hint_box.modulate.a, 1.0 if _hint_t > 0.5 else 0.0, dt * 3.0)
+		return
+	_hint_box.modulate.a = move_toward(_hint_box.modulate.a, 0.0, dt * 3.0)
+	if _hints.is_empty() or not _talk.is_empty() or Game.player.locked:
+		return
+	_hints[0].wait -= dt
+	if _hints[0].wait > 0.0:
+		return
+	var h: Dictionary = _hints.pop_front()
+	_hint.text = h.text
+	_hint_box.reset_size()
+	_hint_t = 4.5 + str(h.text).length() * 0.055
+	Audio.play("ui_open", -14.0, 1.2, &"UI")
 
 
 func subtitle(who: String, t: String, seconds := 4.0, col := Color(1, 0.88, 0.6)) -> void:

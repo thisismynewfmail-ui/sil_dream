@@ -57,6 +57,7 @@ func _ready() -> void:
 ## One letter after another, a scanline at a time.
 func _render() -> void:
 	_menu.modulate.a = 0.0
+	_menu.visible = false
 	var i := 0
 	for l: MeshInstance3D in letters.get_children():
 		var bb := l.mesh.get_aabb()
@@ -69,7 +70,22 @@ func _render() -> void:
 	Audio.play("render_world", -9.0)
 	await get_tree().create_timer(3.0).timeout
 	Audio.mix({"pad": 1.0, "bells": 1.0}, 3.0)
+	_show_menu()
+
+
+## Appears once the title has been drawn, or as soon as anybody touches anything.
+func _show_menu() -> void:
+	if _shown:
+		return
+	_shown = true
+	_menu.visible = true
 	create_tween().tween_property(_menu, "modulate:a", 1.0, 0.5)
+
+
+func _input(e: InputEvent) -> void:
+	if not _shown and (e is InputEventKey or e is InputEventMouseButton or e is InputEventJoypadButton) and e.is_pressed():
+		_show_menu()
+		get_viewport().set_input_as_handled()
 
 
 func _one(l: MeshInstance3D, wait: float) -> void:
@@ -110,6 +126,7 @@ func _process(dt: float) -> void:
 
 
 var _hot := false
+var _shown := false
 
 
 func _wants() -> float:
@@ -222,11 +239,11 @@ class Banner extends Control:
 		var l := Label.new()
 		l.text = "Silicone Dreams"
 		l.add_theme_font_override("font", W95.font("Cinzel-Bold"))
-		l.add_theme_font_size_override("font_size", 21)
+		l.add_theme_font_size_override("font_size", 17)
 		l.add_theme_color_override("font_color", Color.WHITE)
 		l.rotation = -PI / 2
 		add_child(l)
-		resized.connect(func() -> void: l.position = Vector2(5, size.y - 8))
+		resized.connect(func() -> void: l.position = Vector2(8, size.y - 9))
 
 	func _draw() -> void:
 		var n := 24

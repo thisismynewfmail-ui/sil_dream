@@ -111,7 +111,7 @@ def build(add):
     # telephone table by the foot of the stair, and the floor directory
     add(0, at(join([lathe("t", [(0, 0), (.17, 0), (.17, .02), (.04, .06), (.025, .12), (.025, .66), (.06, .70), (0, .70)], "brass", 24, 40, cap=False), cyl("tt", .24, .03, "walnut", 32, .006, z=.70)], "phone_table"), -4.6, -8.15))
     add(2, join([box("bd", .62, .03, .98, "brass", .008, 2, x=3.1, y=13.96, z=1.35), box("fc", .56, .01, .92, "ht_sign_floors", x=3.1, y=13.938, z=1.38)], "directory"))
-    n1 = sign("HOTEL", "Limelight", .34, "ht_neon_teal", .02, 1.25); move(n1, 0, 9.40, 4.03)
+    n1 = sign("HOTEL", "Limelight", .34, "ht_neon_teal", .02, 1.25); move(n1, 0, 6.50, 4.01)                 # hangs just over the big one, so they never cross from the door
     n2 = sign("RADIOSITY", "Monoton", .80, "ht_neon_pink", .02, 1.02); move(n2, 0, 9.10, 5.05); n2.name = "neon_big"
     add(0, n1)
     a, b = bounds(n2); w = b.x - a.x; move(n2, 0, -9.10, -5.05); move(n2, 0, -6.50, 3.52 + .0)      # hung from the gallery edge, facing the door

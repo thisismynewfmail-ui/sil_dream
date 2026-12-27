@@ -92,6 +92,8 @@ func take_hit(h: Dictionary) -> void:
 	if h.get("bounces", 0) > 0:
 		d *= 1.1
 	pending += d
+	if Clock.stopped():
+		Hud.hint("owed", 0.6)
 	pending_dir = h.dir
 	if h.get("kind") == "push":
 		pending_dir *= 3.0

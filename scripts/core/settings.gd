@@ -5,7 +5,7 @@ signal changed
 
 const PATH := "user://settings.cfg"
 const DEFAULTS := {
-	"sensitivity": 0.22, "invert_y": false, "fov": 80.0, "head_bob": 1.0, "subtitles": true,
+	"sensitivity": 0.22, "invert_y": false, "fov": 80.0, "head_bob": 1.0, "subtitles": true, "hints": true,
 	"master": 0.9, "music": 0.8, "sfx": 0.9, "voice": 1.0,
 	"fullscreen": true, "vsync": true, "mirror": 0.8, "shadows": 2, "msaa": 2, "ssao": true, "render_scale": 1.0,
 	"difficulty": 1,
@@ -36,11 +36,11 @@ func save() -> void:
 
 
 func apply() -> void:
-	for pair: Array in [["Master", "master"], ["Music", "music"], ["SFX", "sfx"], ["Ambience", "sfx"], ["Voice", "voice"], ["UI", "sfx"]]:
+	for pair: Array in [["Master", "master", 0.0], ["Music", "music", -3.0], ["SFX", "sfx", -8.0], ["Ambience", "sfx", -4.0], ["Voice", "voice", -1.5], ["UI", "sfx", -7.0]]:      # bus, slider, place in the mix
 		var i := AudioServer.get_bus_index(pair[0])
 		if i >= 0:
 			var g: float = v[pair[1]]
-			AudioServer.set_bus_volume_db(i, linear_to_db(maxf(g, 0.0001)))
+			AudioServer.set_bus_volume_db(i, linear_to_db(maxf(g, 0.0001)) + float(pair[2]))
 	if DisplayServer.get_name() != "headless" and not OS.has_environment("SHOT"):
 		var full: bool = v.fullscreen
 		var mode := DisplayServer.window_get_mode()

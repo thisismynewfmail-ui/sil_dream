@@ -88,6 +88,8 @@ func _place_player() -> void:
 		p.teleport(Vector3(0, 0.02, 8.4), 0.0, 0.06)
 		await get_tree().create_timer(2.6).timeout
 		Hud.objective("HOTEL RADIOSITY", 5.0)
+		Hud.hint("move", 1.5)
+		Hud.hint("journal", 9.0)
 	Game.save_game("auto")
 
 

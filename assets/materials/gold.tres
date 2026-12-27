@@ -8,9 +8,9 @@
 resource_name = "gold"
 render_priority = 0
 shader = ExtResource("1_whor0")
-shader_parameter/albedo = Color(0.9411765, 0.83137256, 0.30588236, 1)
+shader_parameter/albedo = Color(0.972549, 0.8862745, 0.38431373, 1)
 shader_parameter/normal_strength = null
-shader_parameter/roughness = 0.24
+shader_parameter/roughness = 0.21
 shader_parameter/metallic = 0.8
 shader_parameter/specular = 0.5
 shader_parameter/uv_scale = null

@@ -50,22 +50,23 @@ def marble_rust():
 
 
 def granite_cream():
-    """Column shafts: cream and salmon mottling, drawn out sideways like the reference."""
-    n = N
-    u, v = grid(n)
-    wu, wv = warp(u, v, 0.045, 6, 13, 4)
-    a = norm01(fbm(wu, wv, 5, 6, 23, 0.6, fy=9))
-    b = norm01(fbm(wu, wv, 7, 5, 33, 0.62, fy=16))
-    c = norm01(fbm(u, v, 20, 5, 43, 0.65, fy=34))
-    base = mix(rgb(174, 110, 84), rgb(232, 196, 142), ss(0.30, 0.74, a))
-    base = mix(base, rgb(158, 84, 66), ss(0.48, 0.90, b) * 0.78)
-    base = mix(base, rgb(238, 210, 162), ss(0.66, 0.98, c) * 0.50)
+    """Column shafts: cream, salmon and rose, with olive in the hollows, drawn out along the shaft like the reference."""
+    u, v = grid(N)
+    wu, wv = warp(u, v, 0.028, 9, 13, 4)
+    a = norm01(fbm(wu, wv, 13, 6, 23, 0.58, fy=7))
+    b = norm01(fbm(wu, wv, 17, 5, 33, 0.60, fy=9))
+    c = norm01(fbm(wu, wv, 11, 5, 37, 0.58, fy=6))
+    base = mix(rgb(196, 128, 102), rgb(232, 204, 152), ss(0.42, 0.72, a))          # salmon to cream
+    base = mix(base, rgb(186, 98, 88), ss(0.58, 0.88, b) * 0.78)                   # rose
+    base = mix(base, rgb(128, 118, 90), ss(0.62, 0.92, c) * 0.62)                  # olive in the hollows
+    base = mix(base, rgb(246, 226, 180), ss(0.74, 0.98, norm01(fbm(u, v, 30, 4, 43, 0.62, fy=17))) * 0.55)
     d, i = cells(*warp(u, v, 0.004, 60, 53, 3), 42000, 63)
     r = np.random.default_rng(8).random(42000).astype(F)[i]
     base = base * (0.84 + 0.30 * blur(r, 0.8))[..., None]
-    clump = ss(0.35, 0.8, norm01(fbm(u, v, 9, 4, 57, fy=14)))
-    base = mix(base, rgb(128, 72, 58), blur((r > 0.80).astype(F), 1.2) * 0.75 * clump)
-    base = mix(base, rgb(74, 54, 48), ss(0.45, 1.0, norm01(ridged(*warp(u, v, 0.06, 8, 73), 7, 3, 83, 0.5, 22, fy=15), 5, 99.6)) * 0.34)
+    clump = ss(0.35, 0.8, norm01(fbm(u, v, 14, 4, 57, fy=8)))
+    base = mix(base, rgb(112, 70, 58), blur((r > 0.82).astype(F), 1.1) * 0.70 * clump)
+    vein = norm01(ridged(*warp(u, v, 0.05, 9, 73), 10, 4, 83, 0.55, 20, fy=6), 5, 99.6)
+    base = mix(base, rgb(66, 54, 46), ss(0.40, 1.0, vein) * 0.52)
     h = norm01(fbm(u, v, 40, 4, 93)) * 0.7 + r * 0.3
     save("granite_cream_n", normal_from_height(h, 1.0), 95)
     return save("granite_cream", base)

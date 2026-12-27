@@ -24,6 +24,22 @@ Wheel — make it bigger or smaller        R + mouse — turn it round
 F5 / F9 — quick save and load        Esc — pause"""
 
 
+## Said once each, the first time they matter.
+const HINTS := {
+	"move": "W A S D to walk, Shift to run, Space to jump. E uses whatever the pointer is on.",
+	"journal": "Tab opens your journal: what to do next, everything you have found, and all the controls.",
+	"hand": "You have a hand. E picks things up and puts them down. The left button throws.",
+	"climb": "Hold Space at a ledge to climb. Ctrl to crouch.",
+	"raytracer": "Left button fires. Hold the right button to see where the ray will go. It bounces off anything polished, and hits harder every time it does.",
+	"gizmo": "Hold the right button on a dial, a glass or anything loose, and move the mouse. The wheel changes its size.",
+	"tessellator": "Left button fires a cone of triangles. Very good at close range. Very bad at being precise.",
+	"weapons": "1, 2 and 3 change tools, or roll the wheel.",
+	"reflection": "Something is in the floor and nowhere else. A ray has to bounce before it can touch it.",
+	"owed": "Clocks only exist on the tick. Whatever you do to one between ticks is owed, and paid all at once.",
+	"save": "The game saves at every step that matters. F5 saves by hand, F9 loads.",
+}
+
+
 static func objective() -> String:
 	var g := Game
 	if g.flag("a1_done") and not g.flag("placed_1"):

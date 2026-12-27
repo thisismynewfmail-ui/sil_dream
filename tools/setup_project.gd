@@ -143,9 +143,12 @@ func _buses() -> void:
 	v.wet = 0.09
 	v.dry = 1.0
 	AudioServer.add_bus_effect(AudioServer.get_bus_index("Voice"), v)
-	var l := AudioEffectLimiter.new()
-	l.ceiling_db = -0.8
-	l.threshold_db = -4.0
+	while AudioServer.get_bus_effect_count(0) > 0:
+		AudioServer.remove_bus_effect(0, 0)
+	var l := AudioEffectHardLimiter.new()      # catches the very top and adds nothing; the older Limiter turns everything up
+	l.ceiling_db = -0.6
+	l.pre_gain_db = 0.0
+	l.release = 0.12
 	AudioServer.add_bus_effect(0, l)
 	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path("res://assets/audio"))
 	ResourceSaver.save(AudioServer.generate_bus_layout(), "res://assets/audio/bus_layout.tres")
