@@ -163,6 +163,7 @@ func _physics_process(dt: float) -> void:
 			_seen = 0.0
 			p.damage(6.5, global_position + Vector3(0, 1.5, 0))
 			Audio.play("under_touch", -5.0)
+			Hud.hint("reflection", 0.5)            # only now: finding it by yourself is the good part
 	_pose(clampf(sp / SPEED, 0.0, 1.0))
 
 

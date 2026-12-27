@@ -123,9 +123,7 @@ func _ready() -> void:
 	root.add_child(_hint_box)
 	Game.flag_changed.connect(func(f: String, v: Variant) -> void:
 		if v and f == "has_hand":
-			hint("hand", 1.0)
-		elif v and f == "a1_seen_under":
-			hint("reflection"))
+			hint("hand", 1.0))
 	menu = GameMenu.new()
 	add_child(menu)
 

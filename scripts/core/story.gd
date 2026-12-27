@@ -34,7 +34,7 @@ const HINTS := {
 	"gizmo": "Hold the right button on a dial, a glass or anything loose, and move the mouse. The wheel changes its size.",
 	"tessellator": "Left button fires a cone of triangles. Very good at close range. Very bad at being precise.",
 	"weapons": "1, 2 and 3 change tools, or roll the wheel.",
-	"reflection": "Something is in the floor and nowhere else. A ray has to bounce before it can touch it.",
+	"reflection": "Something is touching you, and there is nobody there. Look at the floor. A ray has to bounce before it can reach a thing like that.",
 	"owed": "Clocks only exist on the tick. Whatever you do to one between ticks is owed, and paid all at once.",
 	"save": "The game saves at every step that matters. F5 saves by hand, F9 loads.",
 }

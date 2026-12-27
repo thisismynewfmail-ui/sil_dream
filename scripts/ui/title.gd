@@ -143,7 +143,7 @@ func _start_menu() -> PanelContainer:
 	p.add_child(h)
 	h.add_child(Banner.new())
 	var v := VBoxContainer.new()
-	v.custom_minimum_size.x = 300
+	v.custom_minimum_size.x = 380
 	v.add_theme_constant_override("separation", 3)
 	h.add_child(v)
 	var s := Game.latest_slot()
