@@ -25,17 +25,8 @@ func _ready() -> void:
 	_liquid = m.get_node("ior_liquid")
 	for x: MeshInstance3D in [_glass, _liquid]:
 		x.layers = 1 << 1
-	_liquid.sorting_offset = -0.5
-	var b := StaticBody3D.new()
-	b.set_meta("surf", "glass")
-	var c := CollisionShape3D.new()
-	var s := CapsuleShape3D.new()
-	s.radius = 0.26
-	s.height = 1.15
-	c.shape = s
-	c.position = Vector3(0, 0.35, 0.05)
-	b.add_child(c)
-	add_child(b)
+	_glass.sorting_offset = -0.5         # the glass bends the room; what he is feeling floats in front of that
+	Hull.on(_glass, "glass", false, true)
 	_zone = Usable.box(Vector3(0.7, 1.5, 0.9), Vector3(0, 0.3, 0.1), "Speak")
 	add_child(_zone)
 	_zone.used.connect(func(_p: Player) -> void: speak())

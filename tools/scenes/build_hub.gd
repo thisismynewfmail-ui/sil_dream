@@ -140,6 +140,18 @@ func glass(n: String, pos: Vector3, yaw: float, size: Vector2, slot: int) -> voi
 	m.shader = load("res://assets/shaders/sd_mirror.gdshader")
 	q.material_override = m
 	k.own(q)
+	var b := StaticBody3D.new()                   # a mirror is a thing, and rays think a great deal of it
+	b.name = "Pane"
+	b.set_meta("surf", "glass")
+	b.set_meta("shiny", true)
+	k.own(b, q)
+	var c := CollisionShape3D.new()
+	c.name = "Shape"
+	var bx := BoxShape3D.new()
+	bx.size = Vector3(size.x, size.y, 0.012)
+	c.shape = bx
+	c.position.z = -0.006
+	k.own(c, b)
 	mirror(n, pos, Vector3(90, yaw, 0), size / 2.0, m, slot, 15.0)
 
 
@@ -156,7 +168,15 @@ func decor(node: String, pos: Vector3, yaw := 0.0, parent: Node = null, file := 
 	m.rotation_degrees.y = yaw
 	m.layers = 1 << 1
 	m.set_instance_shader_parameter("use_probes", 1.0)
-	return k.own(m, parent) as MeshInstance3D
+	k.own(m, parent)
+	if not (node.ends_with("_screen") or node.begins_with("synth_key") or node in ["rt_hand", "breaker_lever"]):
+		var h := Hull.new()                       # if you can see it, you can walk into it
+		h.name = "Hull"
+		h.convex = not node in ["bowl", "synth", "safe_body", "breaker_plate"]
+		h.surf = "glass" if node.begins_with("bottle") or node == "bowl" else ("chrome" if node == "mob_sphere" else ("wood" if node.begins_with("picture") or node in ["register", "book"] else ("metal" if node in ["bell", "chute_door", "safe_body", "safe_door", "breaker_plate", "desk_lamp"] else "plastic")))
+		h.shiny = node == "mob_sphere"
+		k.own(h, m)
+	return m
 
 
 func use(name: String, pos: Vector3, size: Vector3, prompt: String, parent: Node = null, opts := {}) -> Usable:
@@ -187,7 +207,7 @@ func crt(name: String, node: String, pos: Vector3, yaw: float, parent: Node) -> 
 	var g: Node3D = k.group(name, parent, pos)
 	g.rotation_degrees.y = yaw
 	decor(node, Vector3.ZERO, 0, g)
-	var s := decor(node + "_screen", Vector3.ZERO, 0, g)
+	var s := decor(node + "_screen", Vector3(0, 0, 0.0185 if node == "monitor" else 0.0305), 0, g)      # the tube sits proud of its surround
 	s.material_override = load("res://assets/materials/crt_screen.tres")
 	return g
 
@@ -268,7 +288,7 @@ func lobby() -> void:
 	use("Phone", Vector3(-4.6, 0.83, 8.15), Vector3(0.34, 0.26, 0.34), "Pick up the receiver")
 	loose("suitcase", Vector3(2.05, 0.01, 10.9), 14.0, "wood", {"label": "the suitcase", "rot": Vector3(0, 80, 0)})
 	loose("suitcase_small", Vector3(2.05, 0.01, 11.6), 7.0, "wood", {"label": "the case", "rot": Vector3(0, 100, 0)})
-	loose("suitcase", Vector3(2.15, 0.44, 10.95), 14.0, "wood", {"label": "the suitcase", "rot": Vector3(0, 65, 0)})
+	loose("suitcase", Vector3(2.169, 0.107, 11.029), 14.0, "wood", {"label": "the suitcase", "rot": Vector3(90, 88, 0)})       # fell off the pile before you got here
 	loose("vase", Vector3(-8.0, 0.01, -3.7), 3.0, "glass", {"label": "the vase", "hp": 8.0})
 	for q: Array in [[0, Vector3(-9.44, 2.35, -1.1), 90.0], [1, Vector3(-6.68, 2.3, -6.68), 45.0], [2, Vector3(6.68, 2.3, -6.68), -45.0]]:
 		if q[0] != 0:
@@ -287,6 +307,16 @@ func reception() -> void:
 	decor("desk_lamp", Vector3(1.72, 1.115, -11.38))
 	decor("phone", Vector3(-1.92, 1.115, -11.55), 40)
 	decor("handset", Vector3(-1.905, 1.17, -11.60), 40)
+	var board := MeshInstance3D.new()               # the architecture is box-mapped; a sign wants its own corners
+	board.name = "Directory"
+	var bq := QuadMesh.new()
+	bq.size = Vector2(0.56, 0.92)
+	board.mesh = bq
+	board.position = Vector3(3.10, 1.84, -13.929)
+	board.material_override = load("res://assets/materials/ht_sign_floors.tres")
+	board.layers = 1 << 1
+	board.set_instance_shader_parameter("use_probes", 1.0)
+	k.own(board)
 	use("Rules", Vector3(3.10, 1.84, -13.86), Vector3(0.6, 1.0, 0.12), "Read the directory", null, {"cursor": "text"})
 	door("Office", "door_office", Vector3(-3.9, 0.01, -12.21), 90, {"locked": true, "locked_text": "Locked. There is a keypad beside it, and a card: 'Forgotten the code? Ask the gentleman at the bar how bent he is.'"})
 	decor("keypad", Vector3(-3.78, 1.38, -12.02), 90)
@@ -411,7 +441,7 @@ func farm() -> void:
 	label("REALITY", Vector3(-9.045, -3.22, -11.5), 90, 0.075, Color(0.95, 0.80, 0.45), "Michroma", g)
 	var s: Node3D = k.group("SettingsBox", g, Vector3(2.2, -4.08, -15.10))
 	decor("settings_box", Vector3.ZERO, 0, s)
-	var sc := decor("settings_screen", Vector3.ZERO, 0, s)
+	var sc := decor("settings_screen", Vector3(0, 0, 0.012), 0, s)
 	sc.material_override = load("res://assets/materials/crt_screen.tres").duplicate()
 	(sc.material_override as ShaderMaterial).set_shader_parameter("mode", 5)
 	use("Settings", Vector3(2.2, -3.86, -14.95), Vector3(0.7, 0.5, 0.5), "Render Settings")

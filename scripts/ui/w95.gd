@@ -15,8 +15,14 @@ static func box(n: String, pad := 6, k := 2.0) -> StyleBoxTexture:
 	return s
 
 
+static var _fonts := {}
+
+
+## Kept for good: a font nobody holds is freed between draw calls and takes its letters with it.
 static func font(n: String) -> Font:
-	return load("res://assets/fonts/%s.ttf" % n)
+	if not _fonts.has(n):
+		_fonts[n] = load("res://assets/fonts/%s.ttf" % n)
+	return _fonts[n]
 
 
 static func theme() -> Theme:

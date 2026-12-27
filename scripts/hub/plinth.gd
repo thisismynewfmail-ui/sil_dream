@@ -21,18 +21,35 @@ func _ready() -> void:
 	_zone = Usable.box(Vector3(0.8, 1.7, 0.8), Vector3(0, -0.2, 0), "")
 	add_child(_zone)
 	_zone.used.connect(_on_use)
+	var plate := MeshInstance3D.new()
+	var bm := BoxMesh.new()
+	bm.size = Vector3(0.24, 0.145, 0.026)
+	plate.mesh = bm
+	plate.material_override = load("res://assets/materials/brass.tres")
+	plate.layers = 1 << 1
+	plate.set_instance_shader_parameter("use_probes", 1.0)
+	plate.position = Vector3(0, -0.42, 0.230)
+	add_child(plate)
+	_text(["", "I", "II", "III", "IV", "V", "VI"][number], 0.058, Vector3(0, 0.026, 0.0136), "Cinzel-Bold", plate)
+	_text((title.get_slice(". ", 0) if title != "" else "Reserved").to_upper(), 0.0125, Vector3(0, -0.040, 0.0136), "PlexSans-Bold", plate)
+	_refresh()
+
+
+func _text(t: String, h: float, pos: Vector3, font: String, on: Node) -> void:
 	var l := Label3D.new()
-	l.text = ["", "I", "II", "III", "IV", "V", "VI"][number]
-	l.font = load("res://assets/fonts/Cinzel-Bold.ttf")
-	l.font_size = 64
-	l.pixel_size = 0.0011
-	l.modulate = Color(0.22, 0.14, 0.06)
+	l.text = t
+	l.font = load("res://assets/fonts/%s.ttf" % font)
+	l.font_size = 72
+	l.pixel_size = h / 52.0
+	l.width = 0.215 / l.pixel_size
+	l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	l.line_spacing = -12.0
+	l.modulate = Color(0.13, 0.08, 0.03)
 	l.outline_size = 0
 	l.shaded = true
-	l.position = Vector3(0, -0.56, 0.236)
-	l.rotation.x = -0.02
-	add_child(l)
-	_refresh()
+	l.texture_filter = BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC
+	l.position = pos
+	on.add_child(l)
 
 
 func _refresh() -> void:

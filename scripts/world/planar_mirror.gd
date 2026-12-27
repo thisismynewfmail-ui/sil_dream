@@ -33,7 +33,7 @@ func _ready() -> void:
 	viewport = SubViewport.new()
 	viewport.name = "Reflection"
 	viewport.use_hdr_2d = true
-	viewport.msaa_3d = Viewport.MSAA_2X
+	viewport.msaa_3d = Viewport.MSAA_4X
 	viewport.positional_shadow_atlas_size = 2048
 	viewport.render_target_update_mode = SubViewport.UPDATE_DISABLED
 	viewport.audio_listener_enable_3d = false

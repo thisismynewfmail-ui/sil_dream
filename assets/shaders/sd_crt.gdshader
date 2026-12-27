@@ -1,5 +1,5 @@
 shader_type spatial;
-render_mode unshaded, cull_back;
+render_mode unshaded, cull_disabled;
 #include "sd_common.gdshaderinc"
 // Glass, phosphor, 480 lines.
 uniform sampler2D screen : source_color, filter_linear, repeat_disable, hint_default_black;

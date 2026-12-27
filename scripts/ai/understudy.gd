@@ -34,6 +34,7 @@ func _ready() -> void:
 	skeleton = _model.find_children("*", "Skeleton3D", true, false)[0]
 	for m: MeshInstance3D in _model.find_children("*", "MeshInstance3D", true, false):
 		m.layers = PlanarMirror.LAYER_REFLECTION_ONLY
+		m.material_override = load("res://assets/materials/understudy_skin.tres")
 		_meshes.append(m)
 		var s: MeshInstance3D = m.duplicate()      # the shadow is allowed to be real
 		s.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_SHADOWS_ONLY
@@ -93,6 +94,17 @@ func _flash() -> void:
 
 func stand_at(p: Vector3) -> void:
 	_target = p
+
+
+## Marble reflects less the more steeply you look at it, so it has to shine harder the nearer it gets.
+func _process(_dt: float) -> void:
+	var c := get_viewport().get_camera_3d()
+	if c == null:
+		return
+	var near := clampf(1.0 - (c.global_position.distance_to(global_position) - 1.5) / 10.0, 0.0, 1.0)
+	var g := lerpf(0.30, 3.0, near * near) * (0.92 + 0.08 * sin(_walk * 3.0)) * (0.55 if passive else 1.0)
+	for m in _meshes:
+		m.set_instance_shader_parameter("glow", g)
 
 
 func _physics_process(dt: float) -> void:

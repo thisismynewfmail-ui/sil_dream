@@ -59,7 +59,7 @@ func build(g: Object) -> void:
 	S.call("synth_panel", {color = C.call(38, 40, 52), rough = 0.4})
 	for c: Array in [["teal", 0.35, 0.95, 0.88], ["amber", 1.0, 0.66, 0.24], ["rose", 1.0, 0.52, 0.60]]:
 		g.shader("glass_" + c[0], "sd_glass", {"env_tex": "metal_env", "tint_color": Color(c[1], c[2], c[3], 0.42), "edge": 1.6, "env_strength": 0.8})
-	g.shader("glass_ior", "sd_glass", {"env_tex": "metal_env", "tint_color": Color(0.82, 0.93, 1.0, 0.05), "edge": 1.5, "env_strength": 1.2})
+	g.shader("glass_ior", "sd_ior", {"env_tex": "metal_env"})
 	g.shader("liquid_blue", "sd_liquid", {"color": Color(0.16, 0.36, 0.95)})
 	g.shader("crt_screen", "sd_crt", {})
 	S.call("ht_neon_pink", {color = C.call(255, 120, 180), em = C.call(255, 84, 160), em_e = 4.0})

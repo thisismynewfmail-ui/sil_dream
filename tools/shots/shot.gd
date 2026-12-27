@@ -61,4 +61,7 @@ func _go(tree: SceneTree, args: Array) -> void:
 		await RenderingServer.frame_post_draw
 		tree.root.get_texture().get_image().save_png(s.out)
 		print("shot ", s.out)
+		if j.get("info", false):
+			var R := RenderingServer
+			print("   %d draw calls, %.2f M triangles, %d objects, %.0f MB textures, %.0f MB buffers" % [R.get_rendering_info(R.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME), R.get_rendering_info(R.RENDERING_INFO_TOTAL_PRIMITIVES_IN_FRAME) / 1e6, R.get_rendering_info(R.RENDERING_INFO_TOTAL_OBJECTS_IN_FRAME), R.get_rendering_info(R.RENDERING_INFO_TEXTURE_MEM_USED) / 1048576.0, R.get_rendering_info(R.RENDERING_INFO_BUFFER_MEM_USED) / 1048576.0])
 	done.emit()

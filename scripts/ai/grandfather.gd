@@ -39,17 +39,9 @@ func _ready() -> void:
 		_parts[c.name] = c
 	_pend = _parts["clock_pendulum"]
 	_pend.visible = false
-	var body := StaticBody3D.new()
-	body.set_meta("surf", "wood")
-	for b: Array in [[Vector3(1.02, 0.16, 0.70), Vector3(0, 0.08, 0)], [Vector3(0.88, 0.80, 0.57), Vector3(0, 0.55, 0)], [Vector3(0.82, 1.98, 0.50), Vector3(0, 1.90, 0)],
-			[Vector3(0.96, 0.92, 0.60), Vector3(0, 3.36, 0)], [Vector3(1.22, 0.26, 0.86), Vector3(0, 3.96, 0)], [Vector3(0.90, 0.32, 0.12), Vector3(0, 4.24, 0.27)]]:
-		var c := CollisionShape3D.new()
-		var s := BoxShape3D.new()
-		s.size = b[0]
-		c.shape = s
-		c.position = b[1]
-		body.add_child(c)
-	add_child(body)
+	for d: Array in [["clock_case", "wood"], ["clock_door", "wood"], ["clock_dial", "enamel"]]:
+		Hull.on(_parts[d[0]] as MeshInstance3D, d[1])
+	Hull.on(_parts["clock_door"].find_child("clock_door_glass", true, false) as MeshInstance3D, "glass")
 	_zone = Usable.box(Vector3(1.0, 3.6, 0.7), Vector3(0, 1.8, 0.10), "Speak")
 	_zone.set_meta("far", true)
 	add_child(_zone)

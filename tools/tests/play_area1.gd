@@ -73,7 +73,7 @@ func _go(t: SceneTree, args: Array) -> void:
 	await wait(1.5)
 	check(L.dial.hour_name() == "IX", "the dial settles on IX (%s)" % L.dial.hour_name())
 	check(game.flag("a1_sun") and clock.stage == 1, "time starts")
-	var ref := weakref(victim)
+	var ref: WeakRef = weakref(victim)
 	var dead := await until(func() -> bool: return ref.get_ref() == null or ref.get_ref().dead, 5)
 	check(dead, "the statue's debt is paid on the first tick")
 	check(not is_instance_valid(prop) or prop.global_position.y < 0.5, "and the egg timer falls")

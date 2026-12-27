@@ -30,17 +30,12 @@ func _ready() -> void:
 	for x: MeshInstance3D in m.find_children("*", "MeshInstance3D", true, false):
 		x.layers = 1 << 1
 		x.set_instance_shader_parameter("use_probes", 1.0)
-	(_head.get_node("lathe_face") as MeshInstance3D).layers = PlanarMirror.LAYER_REFLECTION_ONLY
-	var b := StaticBody3D.new()
-	b.set_meta("surf", "wood")
-	var c := CollisionShape3D.new()
-	var s := CylinderShape3D.new()
-	s.radius = 0.27
-	s.height = 1.85
-	c.shape = s
-	c.position.y = 0.92
-	b.add_child(c)
-	add_child(b)
+	var f: MeshInstance3D = _head.get_node("lathe_face")      # it is on the back of his head, where only the glass can see it
+	f.layers = PlanarMirror.LAYER_REFLECTION_ONLY
+	f.scale = Vector3(1.19, 1.05, 1.34)                       # proud of the ivory, like a mask that grew there
+	f.material_override = load("res://assets/materials/silicone_hand.tres")
+	Hull.on(_body as MeshInstance3D, "wood")
+	Hull.on(_head as MeshInstance3D, "wood")
 	_zone = Usable.box(Vector3(0.9, 1.9, 0.9), Vector3(0, 1.0, 0.0), "Speak")
 	_zone.set_meta("far", true)
 	add_child(_zone)

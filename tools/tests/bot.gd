@@ -8,6 +8,9 @@ var clock: Node
 var fails := 0
 var checks := 0
 var god := true
+var hurt := 0.0                          # what god mode has been forgiving
+var hits := 0
+var _on: Player
 var log_moves := false
 var shadow_steps := 0
 var t_start := 0
@@ -34,6 +37,10 @@ func check(ok: bool, what: String) -> bool:
 
 
 func say(s: String) -> void:
+	if hurt > 0.0:
+		print("         took %.0f in %d hits" % [hurt, hits])
+		hurt = 0.0
+		hits = 0
 	print("[%5.1fs] %s" % [game.play_time, s])
 
 
@@ -41,6 +48,11 @@ func tick(n := 1) -> void:
 	for i in n:
 		await tree.physics_frame
 		if p() and is_instance_valid(p()):
+			if _on != p():
+				_on = p()
+				_on.hurt.connect(func(a: float, _f: Vector3) -> void:
+					hurt += a
+					hits += 1)
 			if god:
 				p().fidelity = maxf(p().fidelity, 100.0)
 			if p().on_shadow:

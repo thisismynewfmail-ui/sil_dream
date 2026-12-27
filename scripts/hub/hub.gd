@@ -46,6 +46,9 @@ func _ready() -> void:
 	_build_synth()
 	_screen(room_screen, "untitled_after" if Game.flag("a1_done") else "untitled")
 	_tv_set(0)
+	var pc := $Office/PC.find_child("monitor_screen", true, false) as MeshInstance3D
+	_mode(pc, 4)
+	(pc.material_override as ShaderMaterial).set_shader_parameter("phosphor", Color(0.35, 1.0, 0.55))
 	_apply_switches(true)
 	Audio.music("hotel", {}, 0.5)
 	Audio.ambience("hotel", -12.0)

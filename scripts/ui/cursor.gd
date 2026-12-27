@@ -19,7 +19,7 @@ func _ready() -> void:
 	_tex = load("res://assets/ui/cursors.png")
 	texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
-	set_anchors_preset(Control.PRESET_FULL_RECT)
+	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	Clock.tick.connect(func(_c: int) -> void: _beat = 1.0)
 
 

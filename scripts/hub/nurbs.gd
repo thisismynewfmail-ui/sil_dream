@@ -30,6 +30,8 @@ func _ready() -> void:
 	for x: MeshInstance3D in m.find_children("*", "MeshInstance3D", true, false):
 		x.layers = 1 << 1
 		x.set_instance_shader_parameter("use_probes", 1.0)
+		if x.name.contains("body") or x.name.contains("head"):
+			Hull.on(x, "cloth", true)
 	_zone = Usable.box(Vector3(0.36, 0.44, 0.44), Vector3(0, 0.2, 0), "Stroke Nurbs")
 	add_child(_zone)
 	_zone.used.connect(func(_p: Player) -> void: stroke())

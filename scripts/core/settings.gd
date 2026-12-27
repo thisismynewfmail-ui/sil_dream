@@ -7,7 +7,7 @@ const PATH := "user://settings.cfg"
 const DEFAULTS := {
 	"sensitivity": 0.22, "invert_y": false, "fov": 80.0, "head_bob": 1.0, "subtitles": true,
 	"master": 0.9, "music": 0.8, "sfx": 0.9, "voice": 1.0,
-	"fullscreen": true, "vsync": true, "mirror": 0.6, "shadows": 2, "msaa": 2, "ssao": true, "render_scale": 1.0,
+	"fullscreen": true, "vsync": true, "mirror": 0.8, "shadows": 2, "msaa": 2, "ssao": true, "render_scale": 1.0,
 	"difficulty": 1,
 }
 var v: Dictionary = DEFAULTS.duplicate()

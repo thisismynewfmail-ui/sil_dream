@@ -221,8 +221,35 @@ func _begin_strike() -> void:
 		Fx.ring(old_man.global_position + Vector3(0, 0.05, 0), 34.0, Color(1.0, 0.82, 0.45), 2.2, 1.4)
 		Hud.objective(["", "One.", "Two.", "Three.", "Four.", "Five.", "Six.", "Seven.", "Eight.", "Nine.", "Ten.", "Eleven.", "Twelve."][i], 1.6)
 		_wave(i)
+		if i % 2 == 0:
+			_gift(i / 2 - 1)
 		await get_tree().create_timer(4.0).timeout
 	_strike_done()
+
+
+## Every other stroke he lets go of something he was keeping. Whatever you are shortest of.
+func _gift(n: int) -> void:
+	var p := Game.player
+	if p == null:
+		return
+	var at: Array[Vector3] = [Vector3(1.8, 0, -1.8), Vector3(8.2, 0, -8.2), Vector3(8.2, 0, -1.8), Vector3(1.8, 0, -8.2), Vector3(5.0, 0, 1.4), Vector3(5.0, 0, -11.4)]
+	var g := Pickup.new()
+	var rays: int = Game.stats.rays + Game.stats.rays_mag
+	if p.fidelity < 45.0:
+		g.kind = "antialias"
+	elif rays < 30:
+		g.kind = "rays"
+	elif p.fidelity < 75.0:
+		g.kind = "antialias"
+	elif "tessellator" in Game.stats.weapons and Game.stats.tris < 12:
+		g.kind = "tris"
+	else:
+		g.kind = "rays"
+	g.position = at[n % at.size()]
+	g.add_to_group("gifts")
+	add_child(g)
+	g.remove_from_group("persist")
+	Fx.render_in(g, 0.8, Color(1.0, 0.82, 0.45))
 
 
 func _wave(i: int) -> void:

@@ -55,6 +55,7 @@ func _collide(m: MeshInstance3D) -> void:
 		var c := CollisionShape3D.new()
 		var s := ConcavePolygonShape3D.new()
 		s.set_faces(by[k])
+		s.backface_collision = k == "glass"          # a pane has two sides
 		c.shape = s
 		b.add_child(c)
 		m.add_child(b)

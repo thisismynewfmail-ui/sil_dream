@@ -24,6 +24,7 @@ var _ring: MeshInstance3D
 
 func _ready() -> void:
 	add_to_group("persist")
+	add_to_group("gizmo")
 	var m: Node3D = load("res://assets/models/sundial.glb").instantiate()
 	add_child(m)
 	_drum = m.find_child("sundial_drum", true, false)

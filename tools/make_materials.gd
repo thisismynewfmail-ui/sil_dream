@@ -84,6 +84,7 @@ func _initialize() -> void:
 	shader("sand_flow", "sd_sand", {"sand_tex": "sand", "sand_n": "sand_n"})
 	shader("sand_stream", "sd_sandstream", {"sand_tex": "sand"})
 	shader("glass_clear", "sd_glass", {"env_tex": "metal_env", "tint_color": Color(0.8, 0.94, 0.95, 0.03), "env_strength": 0.7, "edge": 0.5})
+	shader("understudy_skin", "sd_understudy", {})
 	shader("glass_hourglass", "sd_glass", {"env_tex": "metal_env", "tint_color": Color(0.62, 0.84, 0.88, 0.07), "edge": 1.1, "env_strength": 1.1})
 	# --- tools, creatures, items
 	surf("gold_old", {color = C.call(206, 164, 72), metal = 0.85, rough = 0.36, wear = 0.8, env = 0.85})

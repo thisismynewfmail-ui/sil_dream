@@ -73,16 +73,16 @@ func secondary(down: bool) -> void:
 			Fx.beam(_tip(), far.global_position + Vector3(0, far.lift, 0), Color(0.35, 0.6, 1.0), 0.05, 0.25, 1.8)
 			return
 		var hit := _probe(RANGE)
-		if hit.is_empty():
+		var d := _device(hit)
+		if hit.is_empty() and d == null:
 			Audio.play("gizmo_fail", -12.0)
 			return
-		var d := _climb(hit.collider, "gizmo_begin")
 		if d and d.gizmo_begin(player):
 			device = d
 			_loop = Audio.play("gizmo_hold", -14.0)
 			Audio.play("gizmo_grab", -6.0)
 			return
-		var p := _climb(hit.collider, "picked_up") as Prop
+		var p: Prop = _climb(hit.collider, "picked_up") as Prop if not hit.is_empty() else null
 		if p and p.liftable and p.mass <= MAX_MASS:
 			h.grab(p, true, clampf(player.eye_position().distance_to(p.global_position), 1.8, 3.4))
 			Audio.play("gizmo_grab", -6.0)
@@ -122,6 +122,28 @@ func wants_mouse(rel: Vector2) -> bool:
 
 func _tip() -> Vector3:
 	return player.camera.global_transform * Vector3(0.14, -0.08, -0.66)
+
+
+## Devices are picked by their bounding box, the way a modelling program does it: pointing through
+## the gap in an hourglass still means the hourglass.
+func _device(hit: Dictionary) -> Node3D:
+	var from := player.eye_position()
+	var to := from + player.aim() * RANGE
+	var limit: float = from.distance_to(hit.position) if not hit.is_empty() else RANGE
+	var best := _climb(hit.collider, "gizmo_begin") as Node3D if not hit.is_empty() else null
+	if best:
+		return best
+	for n: Node3D in get_tree().get_nodes_in_group("gizmo"):
+		if not n.is_visible_in_tree():
+			continue
+		var inv := n.global_transform.affine_inverse()
+		var at: Variant = (n.gizmo_bounds() as AABB).intersects_segment(inv * from, inv * to)
+		if at != null:
+			var d := from.distance_to(n.global_transform * (at as Vector3))
+			if d < limit:
+				limit = d
+				best = n
+	return best
 
 
 func _probe(r: float) -> Dictionary:
@@ -173,9 +195,9 @@ func update(dt: float) -> void:
 	elif rig._raise > 0.8:
 		var hit := _probe(RANGE)
 		target = _item_ahead()
-		if target == null and not hit.is_empty():
-			var d := _climb(hit.collider, "gizmo_begin")
-			var p := _climb(hit.collider, "picked_up") as Prop
+		if target == null:
+			var d := _device(hit)
+			var p: Prop = _climb(hit.collider, "picked_up") as Prop if not hit.is_empty() else null
 			if d:
 				target = d
 			elif p and p.liftable and p.mass <= MAX_MASS:

@@ -343,7 +343,7 @@ func _input(e: InputEvent) -> void:
 # ------------------------------------------------------------ readouts
 class StatPanel extends Control:
 	func _ready() -> void:
-		set_anchors_preset(Control.PRESET_FULL_RECT)
+		set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 		mouse_filter = Control.MOUSE_FILTER_IGNORE
 
 	func _process(_dt: float) -> void:
@@ -380,7 +380,7 @@ class AmmoPanel extends Control:
 	var _last := -1
 
 	func _ready() -> void:
-		set_anchors_preset(Control.PRESET_FULL_RECT)
+		set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 		mouse_filter = Control.MOUSE_FILTER_IGNORE
 
 	func _process(dt: float) -> void:

@@ -27,6 +27,7 @@ var _h := 1.91
 
 func _ready() -> void:
 	add_to_group("persist")
+	add_to_group("gizmo")
 	_pivot = Node3D.new()
 	_pivot.position.y = _h
 	add_child(_pivot)
@@ -36,26 +37,23 @@ func _ready() -> void:
 	_sand_l = _model.find_child("hourglass_sand", true, false)
 	_sand_l.position.y = _h
 	_sand_u = _sand_l.duplicate()
+	_sand_u.name = "hourglass_sand_upper"
 	_sand_l.get_parent().add_child(_sand_u)
 	_sand_u.set_instance_shader_parameter("upper", 1.0)
 	_stream = _model.find_child("hourglass_stream", true, false)
 	for s: MeshInstance3D in [_sand_l, _sand_u, _stream]:
 		s.custom_aabb = AABB(Vector3(-1, -2, -1), Vector3(2, 4, 2))
-	var b := StaticBody3D.new()
-	b.set_meta("surf", "wood")
-	for y: float in [0.05, 3.77]:
-		_cyl(b, 0.875, 0.10, Vector3(0, y, 0))
-	for k in 4:
-		var a := deg_to_rad(45 + 90 * k)
-		_cyl(b, 0.055, 3.62, Vector3(cos(a) * 0.745, 1.91, -sin(a) * 0.745))
-	add_child(b)
-	var g := StaticBody3D.new()
-	g.set_meta("surf", "glass")
-	_cyl(g, 0.60, 1.05, Vector3(0, 0.66, 0))
-	_cyl(g, 0.34, 0.75, Vector3(0, 1.45, 0))
-	_cyl(g, 0.34, 0.75, Vector3(0, 2.37, 0))
-	_cyl(g, 0.60, 1.05, Vector3(0, 3.16, 0))
-	add_child(g)
+	# The solid part does not turn over with the model: it is the same shape either way up, and it
+	# must never sweep anyone off the floor.
+	for d: Array in [["hourglass_frame", "wood"], ["hourglass_glass", "glass"]]:
+		var mi := _model.find_child(d[0], true, false) as MeshInstance3D
+		var b := StaticBody3D.new()
+		b.set_meta("surf", d[1])
+		var c := CollisionShape3D.new()
+		c.shape = Solid.shape_for(mi.mesh)
+		c.transform = mi.transform
+		b.add_child(c)
+		add_child(b)
 	_ring = MeshInstance3D.new()
 	var tm := TorusMesh.new()
 	tm.inner_radius = 2.12
@@ -76,16 +74,6 @@ func _ready() -> void:
 	if small:
 		scale = Vector3.ONE * 0.45
 	_levels()
-
-
-func _cyl(b: Node, r: float, h: float, p: Vector3) -> void:
-	var c := CollisionShape3D.new()
-	var s := CylinderShape3D.new()
-	s.radius = r
-	s.height = h
-	c.shape = s
-	c.position = p
-	b.add_child(c)
 
 
 func source() -> Hourglass:
